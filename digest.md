@@ -1,6 +1,6 @@
 # Weekly paper – story digest
 
-Updated Sat 28 Nov 2026, 23:56 Sydney time. Stories from 21 Nov to 28 Nov. 1280 stories held from 18 of 18 sources.
+Updated Sun 29 Nov 2026, 08:43 Sydney time. Stories from 22 Nov to 29 Nov. 1271 stories held from 18 of 18 sources.
 
 Format: headline — lead outlet (+ other outlets covering it) · date · link, then summary.
 
@@ -26,6 +26,8 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   As Liberal leader Jess Wilson's political prospects firm, the chances of a One Nation wipeout in Victoria's lower house are receding. But pockets of opportunity remain for the resurgent party.
 - Federal court clears way for army to detonate bomb-making chemicals in Iowa — Guardian +2 (BBC, SMH) · 24 Nov · https://www.theguardian.com/us-news/2026/nov/23/iowa-lead-bomb-appeals-court
   Trump, on social media, tried to push responsibility of ‘any and all death or destruction’ on Democratic governor-elect The US army can proceed with detonating several tons of degraded bomb-making…
+- Explosion at Afghanistan school kills seven students, wounds 97 people — ABC +2 (BBC, Guardian) · 28 Nov · https://www.abc.net.au/news/2026-11-28/explosion-at-afghanistan-school/107438626
+  An explosion at a school in Afghanistan has killed seven students and wounded more than 90 people, officials say.
 - Mushroom killer Erin Patterson asks High Court to hear appeal — ABC +2 (BBC, Guardian) · 27 Nov · https://www.abc.net.au/news/2026-11-27/mushroom-killer-erin-patterson-high-court-appeal-bid/107433688
   Lawyers for the triple murderer have lodged the bid on the final day of the appeal window.
 - Red imported fire ants found in Western Sydney — ABC +2 (Guardian, SMH) · 23 Nov · https://www.abc.net.au/news/2026-11-23/red-imported-fire-ants-found-western-sydney/107415336
@@ -48,10 +50,10 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   The UN climate summit collapses as nations fail to agree over whether to mention the fossil fuels that cause global warming in an agreement.
 - Indian Cockroach movement leader asks court for permission to fly to UK — Guardian +1 (BBC) · 25 Nov · https://www.theguardian.com/world/2026/nov/25/indian-cockroach-movement-leader-asks-court-for-permission-to-fly-to-uk
   Officials at Delhi airport stopped Saurav Das from boarding flight to Britain, where students have invited him to speak A leader of India’s youth-led Cockroach movement has asked the Delhi high court…
-- South Korea education minister resigns after AI cheating scandal engulfs university exams — Guardian +1 (BBC) · 22 Nov · https://www.theguardian.com/world/2026/nov/22/south-korea-education-minister-resigns-after-ai-cheating-scandal-engulfs-university-exams
-  Choi Kyo-jin said he ‘failed to prepare adequately’ for entrance exams, which this year had phones banned and checks for cameras hidden in clothing South Korea’s education minister resigned on Sunday…
 - 'Significant concern' as summer bushfire risk grows — ABC +1 (Guardian) · 27 Nov · https://www.abc.net.au/news/2026-11-27/australia-summer-bushfire-risk/107425264
   Fire risk is heightened across several states as the long-range forecast predicts a hot, dry summer for most.
+- South Korea education minister resigns after AI cheating scandal engulfs university exams — Guardian +1 (BBC) · 22 Nov · https://www.theguardian.com/world/2026/nov/22/south-korea-education-minister-resigns-after-ai-cheating-scandal-engulfs-university-exams
+  Choi Kyo-jin said he ‘failed to prepare adequately’ for entrance exams, which this year had phones banned and checks for cameras hidden in clothing South Korea’s education minister resigned on Sunday…
 - US adds Megaspeed, AI firm at center of Nvidia scandal, to trade blacklist — Guardian +1 (BBC) · 24 Nov · https://www.theguardian.com/us-news/2026/nov/23/megaspeed-us-trade-blacklist-nvidia
   Singapore-based company entangled in scandal over alleged spy Alice Huang’s affair with Jensen Huang The US commerce department published an official notice on Monday adding the Singapore-based…
 - Kilmar Ábrego García, man at center of Trump deportation battle, leaving US — Guardian +1 (BBC) · 25 Nov · https://www.theguardian.com/us-news/2026/nov/24/kilmar-abrego-garcia-leaves-us
@@ -60,33 +62,31 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Mahdi Tounsi appeared with visible bruising after being interrogated by police on his association with Israeli-Palestinian organisations Israeli professors, students and rights activists are calling…
 - Russian warship sinks in Benghazi after suspected Ukrainian drone attack — Guardian +1 (SMH) · 23 Nov · https://www.theguardian.com/world/2026/nov/22/blast-russian-ship-suspected-drone-attack-benghazi-libya
   No one has claimed responsibility for the strike on the vessel, which had docked on its way back to Russia A Russian warship docked in the Libyan port city of Benghazi was struck in the early hours…
+- OpenAI countersues Apple for allegedly stealing trade secrets — Guardian +1 (BBC) · 28 Nov · https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets
+  Lawsuit also alleging pressure on hardware suppliers comes after Apple sued OpenAI for allegedly poaching employees OpenAI sued Apple on Friday, accusing the company of ⁠stealing its trade secrets…
+- Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols — Guardian +1 (BBC) · 28 Nov · https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols
+  Closely watched decision exposes tensions between minority rights and the power of government to override those rights Canada’s top court has largely upheld a controversial secularism law in the…
 - California king tides threaten Thanksgiving travel as coastal flooding looms — Guardian +1 (BBC) · 24 Nov · https://www.theguardian.com/weather/2026/nov/24/california-coast-flooding-thanksgiving-travel
   Seasonal high tides and rising ocean levels can disrupt flights and flood roads, with the San Francisco Bay Area facing some of the greatest risks Explainer: What to know about flooding in California…
-- FBI database reportedly hacked — ABC +1 (BBC) · 22 Nov · https://www.abc.net.au/news/2026-11-22/fbi-database-hacked-according-to-media-outlets/107413682
-  The FBI and US Agriculture Department have been targeted in apparent cyber attacks, according to reports from multiple media outlets.
-- Mexico's military captures drug kingpin on FBI's most wanted list — ABC +1 (BBC) · 22 Nov · https://www.abc.net.au/news/2026-11-22/drug-lord-chapo-isidro-captured-by-mexican-military/107413284
-  Meza Flores was one of the FBI's 10 most wanted fugitives and the alleged leader of the Beltran Leyva gang, which is allied with one of two rival factions in the powerful Sinaloa cartel.
+- Israeli air strike on Doctors Without Borders Gaza office kills two — ABC +1 (BBC) · 28 Nov · https://www.abc.net.au/news/2026-11-28/two-killed-israeli-air-strike-gaza-msf/107438266
+  The World Health Organization condemns attacks on health facilities after an Israeli air strike on an MSF building in Gaza killed two people.
 - Russian cargo ship burns in Baltic Sea after drone strike — ABC +1 (BBC) · 22 Nov · https://www.abc.net.au/news/2026-11-22/russian-cargo-ship-burns-in-baltic-sea-after-drone-strike/107413782
   Finland says Ukraine was likely behind an attack on Russian cargo ship Sparta II in the Baltic Sea.
 - Butt of the joke: Trump impersonator mocks president at Canada press dinner — Guardian +1 (BBC) · 24 Nov · https://www.theguardian.com/world/2026/nov/23/canada-trump-impersonator-press-dinner
   Carney watches on as comedian lampoons US leader and his interest in men’s backsides at correspondents’ event Ottawa Canada’s prime minister, Mark Carney, was joined on stage in Ottawa by a Donald…
 - ‘We’ve got to stop the war’: Endurance athlete swims in Strait of Hormuz — ABC +1 (Guardian) · 22 Nov · https://www.abc.net.au/news/2026-11-22/strait-of-hormuz-swimmer-highlights-iran-war-impact-on-wildlife/107414066
   As tankers are attacked and blown up nearby, 56-year-old Englishman Lewis Pugh swims in the Strait of Hormuz to draw attention to how the conflict is threatening the area's habitat and wildlife.
-- Israeli air strike on Doctors Without Borders Gaza office kills two — ABC +1 (BBC) · 28 Nov · https://www.abc.net.au/news/2026-11-28/two-killed-israeli-air-strike-gaza-msf/107438266
-  The World Health Organization condemns attacks on health facilities after an Israeli air strike on an MSF building in Gaza killed two people.
-- Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols — Guardian +1 (BBC) · 28 Nov · https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols
-  Closely watched decision exposes tensions between minority rights and the power of government to override those rights Canada’s top court has largely upheld a controversial secularism law in the…
-- Flinders Island officer was 'ambushed' by man with stolen shotgun, police say — ABC +1 (Guardian) · 23 Nov · https://www.abc.net.au/news/2026-11-23/sergeant-michael-preshaw-flinders-island-police-shooting/107415264
-  Tasmania Police Deputy Commissioner Jonathan Higgins says the gun used to shoot a Flinders Island officer was stolen earlier this month.
-- Princess of Wales speaks about impact of cancer diagnosis in BBC film Heal — Guardian +1 (SMH) · 22 Nov · https://www.theguardian.com/uk-news/2026/nov/21/princess-of-wales-impact-cancer-diagnosis-bbc-film-heal
-  Documentary records Catherine taking on Three Peaks challenge and finding ‘sense of hope alongside uncertainty’ The Princess of Wales has spoken candidly about the impact of her cancer diagnosis in a…
-- OpenAI countersues Apple for allegedly stealing trade secrets — Guardian +1 (BBC) · 28 Nov · https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets
-  Lawsuit also alleging pressure on hardware suppliers comes after Apple sued OpenAI for allegedly poaching employees OpenAI sued Apple on Friday, accusing the company of ⁠stealing its trade secrets…
 - Momentous decision looms after judges call for Netanyahu charges to be dropped — Guardian +1 (BBC) · 27 Nov · https://www.theguardian.com/world/2026/nov/27/israeli-justice-system-judges-call-drop-netanyahu-charges
   Dropping of corruption charges against Israeli PM after unusual intervention could set damaging precedent The Israeli judges presiding over Benjamin Netanyahu’s corruption trial have called on…
+- Flinders Island officer was 'ambushed' by man with stolen shotgun, police say — ABC +1 (Guardian) · 23 Nov · https://www.abc.net.au/news/2026-11-23/sergeant-michael-preshaw-flinders-island-police-shooting/107415264
+  Tasmania Police Deputy Commissioner Jonathan Higgins says the gun used to shoot a Flinders Island officer was stolen earlier this month.
+- Storms clear for first ever postponed Macy’s Thanksgiving Day parade — Guardian +1 (BBC) · 29 Nov · https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york
+  New York tradition kicked off two days late as east coast still recovering from power outages and travel disruptions The rescheduled Macy’s Thanksgiving Day parade kicked off on Saturday in New York…
 - Major Thanksgiving storms inundate US with heavy rain, wind and flooding — ABC +1 (Guardian) · 27 Nov · https://www.abc.net.au/news/2026-11-27/thanksgiving-floods-storms-across-us/107433308
   Nearly 200,000 homes and businesses have lost power in Virginia and another 177,000 in Maryland, with flights also affected.
-(+29 more not listed)
+- Man disappears after jumping into Yarra River from CBD bridge — ABC +1 (SMH) · 22 Nov · https://www.abc.net.au/news/2026-11-22/man-disappears-after-jumping-into-yarra-river-from-bridge/107414220
+  An emergency search is underway in the heart of Melbourne after the man failed to surface after jumping into the Yarra.
+(+26 more not listed)
 
 ## Australian politics and economy – other candidates
 - One Nation downplays Victorian election chances as Pauline Hanson leads ‘Labor party farewell tour’ — Guardian +1 (SMH) · 27 Nov · https://www.theguardian.com/australia-news/2026/nov/27/one-nation-victoria-state-election-pauline-hanson-labor-farewell-tour-ntwnfb
@@ -117,6 +117,12 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Liberal and Nationals’ pre-election policy costings also reveal that ‘air rights’ between Richmond train station and the MCG would be sold Follow our Australia politics live blog for latest updates…
 - Chinese police contacted members of WeChat group after they discussed Melbourne vigil for HungryPanda rider — Guardian · 25 Nov · https://www.theguardian.com/business/2026/nov/25/chinese-police-wechat-group-hungrypanda-delivery-rider-alleged-murder-melbourne-ntwnfb
   Several members of the group chat set up after the alleged murder of Feng Jianming say they or their parents were called by police from their home towns in China Get our breaking news email , free…
+- Victorian election 2026 results LIVE: Jess Wilson takes victory lap; Labor faces Greens challenge after electoral wipeout — SMH · 29 Nov · https://www.smh.com.au/national/victoria/victorian-election-2026-results-live-wilson-takes-victory-lap-labor-faces-greens-challenge-after-electoral-wipeout-20261129-p61i52.html?ref=rss
+  Jess Wilson has become the first woman in Victoria’s history to secure a popular mandate as premier after an unprecedented collapse in support for Labor.
+- Victorian election 2026: Labor suffers historic defeat as Coalition wins majority government — Guardian · 28 Nov · https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results
+  Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Victoria election live results: votes tracker…
+- UN rapporteur Francesca Albanese denied entry at Costa Rica Airport — ABC · 28 Nov · https://www.abc.net.au/news/2026-11-28/francesca-albanese-detained-at-costa-rica-airport/107437818
+  The high-profile independent investigator, who was invited to Costa Rica to receive an honorary degree, is spending her second night stranded at the airport while a petition to enter the country is…
 - Australia poured millions into power stations PNG is now looking to sell — ABC · 28 Nov · https://www.abc.net.au/news/2026-11-28/australia-poured-millions-into-png-power-stations-now-being-sold/107433586
   In announcing the sell-off, Papua New Guinea Prime Minister James Marape said the power stations were putting "financial pressure" on the government.
 - If Australia wants to be a middle power, we have to stand up to the US — ABC · 28 Nov · https://www.abc.net.au/news/2026-11-28/trump-creates-tariff-chaos-but-australia-wont-push-back/107435236
@@ -139,16 +145,10 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   As Victorians head to the polls, experts accuse both major parties of deserting environmental policy Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The…
 - Australia urged to wean off imported fossil fuels amid global supply shocks — Guardian · 23 Nov · https://www.theguardian.com/australia-news/2026/nov/23/australia-urged-to-wean-off-imported-fossil-fuels-amid-global-supply-shocks
   Grattan Institute report calls on government to ‘seize’ opportunity to cap diesel tax credits, introduce EV subsidies for less wealthy’ and build ‘clean’ refineries Get our daily political email…
-- ‘How do you explain that to a 10-year-old?’: racist vandalism almost drove an Indigenous candidate to drop out of the Victorian election — Guardian · 22 Nov · https://www.theguardian.com/australia-news/2026/nov/22/talia-gulpilil-first-nations-victorian-greens-campaign-posters-racism-ntwnfb
-  When swastikas appeared on election posters for the granddaughter of actor David Gulpilil, she reported it; by then her daughter had seen it. She’s not alone in raising concerns Get our breaking news…
-- Inside a room with Trump, there's no mistaking who holds the power — ABC · 22 Nov · https://www.abc.net.au/news/2026-11-22/albanese-trump-quad-xi-putin-summits-analysis/107410572
-  The US president seems to have warmed to Anthony Albanese, but the PM is still learning to navigate his changing rules.
-- Victorian election 2026: Labor suffers historic defeat as Coalition wins majority government — Guardian · 28 Nov · https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results
-  Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Victoria election live results: votes tracker…
-- Victorian election 2026 LIVE updates: Jess Wilson rules out deal with One Nation; Polls point to Coalition victory despite anger over late policy release — SMH · 28 Nov · https://www.smh.com.au/politics/victoria/victorian-election-2026-live-updates-jess-wilson-and-ben-carroll-go-head-to-head-labor-on-track-for-historic-loss-20261128-p61hxg.html?ref=rss
-  With the Coalition in the box seat to form government, Labor has shifted its focus to holding off One Nation in its heartland seats.
-- UN rapporteur Francesca Albanese denied entry at Costa Rica Airport — ABC · 28 Nov · https://www.abc.net.au/news/2026-11-28/francesca-albanese-detained-at-costa-rica-airport/107437818
-  The high-profile independent investigator, who was invited to Costa Rica to receive an honorary degree, is spending her second night stranded at the airport while a petition to enter the country is…
+- Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making — Guardian · 29 Nov · https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb
+  Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success Full report: Victorian Coalition wins majority government as Labor…
+- Election day rescue of hikers trapped in floodwaters at Lerderderg Gorge — ABC · 28 Nov · https://www.abc.net.au/news/2026-11-28/hikers-rescued-lerderderg-gorge-bacchus-marsh/107438542
+  The Victoria Police helicopter crew spotted the hikers trapped in the gorge by rising floodwaters after significant rain across the state on election day.
 - Bomb scare email distribution blasted as 'irresponsible' by criminologist — ABC · 28 Nov · https://www.abc.net.au/news/2026-11-28/nt-government-bomb-threat-media-reaction/107435122
   A bomb threat email was shared with media by the NT government this week, before police had investigated. Some say the move was "irresponsible".
 - Official results of New Zealand's national election announced — ABC · 27 Nov · https://www.abc.net.au/news/2026-11-27/official-results-of-new-zealand-s-national-election-announced/107434326
@@ -169,19 +169,19 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Simplifying your supermarket shop to make healthier choices doesn't need to be overwhelming. Here are some evidence-based tips to make it easier to choose nutritious food and avoid the marketing spin.
 - PBS medicines to cost no more than $25 until end of decade — ABC · 23 Nov · https://www.abc.net.au/news/2026-11-23/albanese-cheaper-medicines-pbs-script-cost-of-living/107415508
   With household budgets under pressure, the federal government has again turned to cheaper medicines to try to cushion against rising costs.
-(+103 more not listed)
+(+104 more not listed)
 
 ## Other prominent general stories – one outlet
-- Man disappears after jumping into Yarra River from CBD bridge — ABC +1 (SMH) · 22 Nov · https://www.abc.net.au/news/2026-11-22/man-disappears-after-jumping-into-yarra-river-from-bridge/107414220
-  An emergency search is underway in the heart of Melbourne after the man failed to surface after jumping into the Yarra.
 - Democrats capture at least 258 House seats in largest sweep since 1992 — Guardian +1 (BBC) · 23 Nov · https://www.theguardian.com/us-news/2026/nov/22/house-democrats-historic-sweep
   Milestone reached Sunday, after Democrat Chuck Hubbard defeated Republican Virginia Foxx in North Carolina House Democrats have secured their best general election result in decades, winning at least…
+- Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says — Guardian +1 (BBC) · 28 Nov · https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike
+  MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City…
+- Adelaide-born WWE wrestler Bronson Reed dies aged 38 — ABC +1 (BBC) · 28 Nov · https://www.abc.net.au/news/2026-11-28/wwe-wrestler-bronson-reed-dies-aged-38/107438016
+  Tributes flow to Adelaide-born wrestler Jermaine Haley, aka Bronson Reed, whose death at the age of 38 has been attributed to medical complications.
 - Twelfth teen charged over alleged group bashing at Gold Coast schoolies — ABC +1 (SMH) · 27 Nov · https://www.abc.net.au/news/2026-11-27/qld-twelfth-charged-schoolies-gold-coast-alleged-bashing/107436214
   A twelfth person has been charged over the alleged group bashing of a 15-year-old during schoolies celebrations on the Gold Coast.
 - EU leaders braced for clashes over Ukraine aid at budget talks — Guardian +1 (BBC) · 26 Nov · https://www.theguardian.com/world/2026/nov/26/eu-leaders-braced-for-clashes-over-ukraine-aid-at-budget-talks
   Slovakia, Hungary and Czechia want to opt out of €45bn Ukraine loan to fill funding black hole caused by Russia’s relentless attacks Europe live – latest updates EU leaders are bracing for a clash…
-- New York City’s Macy’s Thanksgiving Day parade postponed due to weather — Guardian +1 (BBC) · 26 Nov · https://www.theguardian.com/us-news/2026/nov/25/macys-thanksgiving-day-parade-postponed-weather
-  Forecasters say high winds on Thursday may spoil the annual march of huge balloons and have moved the parade to Saturday New York City’s Macy’s Thanksgiving Day parade has been postponed due to…
 - What happened when intruders broke into residence of Prince William and Princess Catherine? — ABC +1 (SMH) · 25 Nov · https://www.abc.net.au/news/2026-11-25/kate-and-will-property-break-in-anmer-hall-norfolk-arrest/107423884
   Two suspects are in custody after an alleged break-in at a residence of the British royal family. Here's what we know.
 - Why Jensen Huang's extraordinary return isn't the end of the Nvidia saga — ABC +1 (BBC) · 24 Nov · https://www.abc.net.au/news/2026-11-24/nvidia-jensen-huang-timeline/107419314
@@ -190,10 +190,10 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Social media companies could face lawsuits from Australian users and significantly higher fines after Labor seals a deal to strengthen its proposed online safety laws.
 - Beau Lamarre-Condon chose ‘long walk’ to witness box rather than silence, his barrister tells court — Guardian +1 (SMH) · 24 Nov · https://www.theguardian.com/australia-news/2026/nov/24/beau-lamarre-condon-trial-barrister-closing-statement-ntwnfb
   Former police officer has pleaded not guilty to murders of Jesse Baird and Luke Davies in Baird’s Paddington home in February 2024 Get our breaking news email , free app or daily news podcast Beau…
-- Logan man charged with murder after wife found stabbed — ABC +1 (Guardian) · 22 Nov · https://www.abc.net.au/news/2026-11-22/slacks-creek-murder-change/107413926
-  First responders attempted to save the 28-year-old woman, who had a single stab wound to her chest.
-- Adelaide-born WWE wrestler Bronson Reed dies aged 38 — ABC +1 (BBC) · 28 Nov · https://www.abc.net.au/news/2026-11-28/wwe-wrestler-bronson-reed-dies-aged-38/107438016
-  Tributes flow to Adelaide-born wrestler Jermaine Haley, aka Bronson Reed, whose death at the age of 38 has been attributed to medical complications.
+- School camp staffer fired after reports of inappropriate touching — ABC +1 (SMH) · 28 Nov · https://www.abc.net.au/news/2026-11-28/aussie-bush-camp-police/107438418
+  Police will attend a primary school on Monday to investigate a report of an adult inappropriately touching students at a popular school camp, north of Newcastle.
+- Bendigo Writers Festival offers 'unreserved' apology to author Abdel-Fattah — ABC +1 (Guardian) · 28 Nov · https://www.abc.net.au/news/2026-11-28/bendigo-writers-festival-apology-randa-abdel-fattah/107438282
+  Festival organiser Greater Bendigo City Council says it sincerely regrets infringing Palestinian Australian academic Dr Randa Abdel-Fattah's intellectual and artistic freedom.
 - Lawyers for Alan Jones open and close defence case in two hours — ABC +1 (Guardian) · 27 Nov · https://www.abc.net.au/news/2026-11-27/nsw-sydney-alan-jones-trial-defence-case-opens-and-closes/107433742
   Alan Jones's defence team tenders just a handful of documents in his defence on day 70 of his indecent assault and sexual touching trial.
 - Two Italians killed in drone strike on Kuwait, Iran denies involvement — ABC +1 (BBC) · 27 Nov · https://www.abc.net.au/news/2026-11-27/italians-killed-in-kuwait-attack-iran/107432996
@@ -202,14 +202,8 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   The former police officer's Supreme Court trial is now in its final stages, after about two months of evidence, and closing addresses from the Crown and defence.
 - Pope Francis's private diary details encounters with the devil — ABC +1 (BBC) · 24 Nov · https://www.abc.net.au/news/2026-11-24/pope-francis-private-diary-details-spiritual-crisis/107423074
   Newly published diary excerpts reveal the late pontiff's innermost fears, his anguish over the clergy sexual abuse scandal and a profound spiritual crisis linked to his exercise of power.
-- Explosion at Afghanistan school kills seven students, wounds 97 people — ABC +1 (BBC) · 28 Nov · https://www.abc.net.au/news/2026-11-28/explosion-at-afghanistan-school/107438626
-  An explosion at a school in Afghanistan has killed seven students and wounded more than 90 people, officials say.
-- Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says — Guardian +1 (BBC) · 28 Nov · https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike
-  MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City…
-- School camp staffer fired after reports of inappropriate touching — ABC +1 (SMH) · 28 Nov · https://www.abc.net.au/news/2026-11-28/aussie-bush-camp-police/107438418
-  Police will attend a primary school on Monday to investigate a report of an adult inappropriately touching students at a popular school camp, north of Newcastle.
-- Bendigo Writers Festival offers 'unreserved' apology to author Abdel-Fattah — ABC +1 (Guardian) · 28 Nov · https://www.abc.net.au/news/2026-11-28/bendigo-writers-festival-apology-randa-abdel-fattah/107438282
-  Festival organiser Greater Bendigo City Council says it sincerely regrets infringing Palestinian Australian academic Dr Randa Abdel-Fattah's intellectual and artistic freedom.
+- Bondi terror attack hero Ahmed Al Ahmed awarded top bravery honour — ABC +1 (SMH) · 29 Nov · https://www.abc.net.au/news/2026-11-29/nsw-bondi-beach-terror-attack-bravery-recognised-with-awards/107437660
+  Bravery awards have been bestowed on three shooting victims and survivor Ahmed Al Ahmed, in recognition of their courageous actions.
 - Sam Wood to remain behind bars on domestic violence charges — ABC +1 (SMH) · 27 Nov · https://www.abc.net.au/news/2026-11-27/qld-sam-wood-bail-appeal-court-decision/107431186
   The fitness influencer is charged with assaulting and strangling his wife on the Sunshine Coast in October.
 - Commissioner resigns after ambulance delay deaths in Queensland — ABC +1 (SMH) · 26 Nov · https://www.abc.net.au/news/2026-11-26/qld-ambulance-service-commissioner-resigns/107429060
@@ -222,7 +216,13 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Residents in the area are being urged to take precautions due to concerns the explosion may throw lead particles into the air.
 - Close-up images to be revealed of asteroid deliberately hit to test ability to protect Earth — BBC · 25 Nov · https://www.bbc.co.uk/news/articles/cw8dv112r5gmo
   The mission is studying an asteroid deliberately knocked off course by a colliding spacecraft.
-(+782 more not listed)
+- What failure of COP31 reveals about a divided world — BBC · 24 Nov · https://www.bbc.co.uk/news/articles/cky970n83rvjo
+  Interests of oil-producing countries, a US boycott and a dispute over finance may have torpedoed climate talks.
+- COP31 struggles to reach deal with parties at odds over fossil fuels — ABC · 22 Nov · https://www.abc.net.au/news/2026-11-22/cop31-at-odds-over-fossil-fuels/107414330
+  The language around fossil fuels remains a flashpoint at UN climate talks in Türkiye, where negotiations have gone into a second day past the deadline.
+- China sends first foreign astronaut to ISS rival as it globalises space operations — Guardian · 26 Nov · https://www.theguardian.com/science/2026/nov/25/china-sends-first-pakistani-astronaut-into-space
+  Muhammad Zeeshan Ali – the first Pakistani to reach orbit – greeted with Chinese ‘space handshake’ at Tiangong station China has flown the first foreign astronaut to its Tiangong space station…
+(+777 more not listed)
 
 ## IT services (iTnews, CRN, ARN)
 - Why Pax8 has created a new partner success team in APAC — CRN · 27 Nov · https://www.crn.com.au/news/2026/distributor/why-pax8-has-created-a-new-partner-success-team-in-apac
@@ -448,9 +448,17 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   The jump in Nvidia shares has also lifted stock markets, with the tech-heavy Nasdaq up 6.5%.
 - Child safety groups urge Amazon and eBay to stop selling AI toys until proved safe — Guardian · 24 Nov · https://www.theguardian.com/technology/2026/nov/23/child-safety-groups-urge-amazon-ebay-stop-selling-ai-toys-until-proved-safe
   Advocates from across the world voice concern over privacy issues and inappropriate communication to children More than 150 child safety groups and experts across six continents have urged Amazon and…
-(+13 more not listed)
+(+11 more not listed)
 
 ## Cars (CarExpert)
+- Defect dilemma: Can your modified off-roader be defected interstate? — CarExpert · 29 Nov · https://www.carexpert.com.au/car-news/defect-dilemma-can-your-modified-off-roader-be-defected-interstate
+  As the busy holiday period approaches, drivers are being warned that travelling across state borders in their upgraded 4WD can be an expensive affair.
+- Nissan NX7 plug-in hybrid SUV unveiled in China — CarExpert · 29 Nov · https://www.carexpert.com.au/car-news/nissan-nx7-plug-in-hybrid-suv-unveiled-in-china
+  The NX7, a plug-in hybrid SUV that's slightly bigger than the X-Trail, is the latest fruit from Nissan's ongoing partnership with Dongfeng.
+- Every sedan still on sale in Australia — CarExpert · 29 Nov · https://www.carexpert.com.au/car-news/every-sedan-still-on-sale-in-australia
+  If it seems like a sedan is axed from showrooms every few days then worry not, because there are plenty of new sedans still available Down Under.
+- 2027 Lexus NX review: Quick drive — CarExpert · 24 Nov · https://www.carexpert.com.au/car-reviews/2027-lexus-nx-review-quick-drive
+  Lexus is rolling out a heavy facelift for its NX mid-size SUV, and while its launch is still months away, we've had a brief taste of what's in store.
 - Volkswagen Golf GTI 1976: Manual transmission returns in limited edition model — CarExpert · 28 Nov · https://www.carexpert.com.au/car-news/volkswagen-golf-gti-1976-manual-transmission-returns-in-limited-edition-model
   The manual transmission has returned to the Volkswagen Golf GTI, but only in a special edition model limited to 1976 units.
 - Harsher penalties for hoons in NSW, Queensland may follow — CarExpert · 28 Nov · https://www.carexpert.com.au/car-news/harsher-penalties-for-hoons-in-nsw-queensland-may-follow
@@ -481,8 +489,6 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Toyota’s HiLux Hyper-Z prototype is a track car inspired by the Thai customisation scene, and was created with help from its Australian design team.
 - Victoria votes: What motorists need to know before the 2026 state election — CarExpert · 27 Nov · https://www.carexpert.com.au/car-news/victoria-votes-what-motorists-need-to-know-before-the-2026-state-election
   The Victorian state election is just a day away, and roads and motoring policies form many of the promises made by the major parties.
-- 2027 Lexus NX review: Quick drive — CarExpert · 24 Nov · https://www.carexpert.com.au/car-reviews/2027-lexus-nx-review-quick-drive
-  Lexus is rolling out a heavy facelift for its NX mid-size SUV, and while its launch is still months away, we've had a brief taste of what's in store.
 - 2027 Changan Deepal S05 detailed: Rebranded mid-size SUV finally coming to Australia as EV, PHEV — CarExpert · 26 Nov · https://www.carexpert.com.au/car-news/2027-changan-deepal-s05-detailed-rebranded-mid-size-suv-finally-coming-to-australia-as-ev-phev
   The Deepal S05 is coming to Australia at last, with the choice of electric and plug-in hybrid power, and front-, rear- or all-wheel drive layouts.
 - Changan details Deepal relaunch, as Nevo and Avatr models near — CarExpert · 26 Nov · https://www.carexpert.com.au/car-news/changan-details-deepal-relaunch-as-nevo-and-avatr-models-near
@@ -561,18 +567,14 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Honda Australia has shelved plans to bring its budget-conscious 0 Alpha EV SUV, though the door is still open for a future introduction.
 - 2027 Kia Carnival review — CarExpert · 23 Nov · https://www.carexpert.com.au/car-reviews/2027-kia-carnival-review
   There's a reason the Kia Carnival is Australia's best-selling people mover: it's a bloody good thing, and you don't even need to spend top dollar to get a capable people-hauler.
-- Driver busted for having a wall of screens in his car, watching YouTube — CarExpert · 22 Nov · https://www.carexpert.com.au/car-news/driver-busted-for-having-a-wall-of-screens-in-his-car-watching-youtube
-  Many cars these days have multiple screens, but one driver has taken things to the next level – and copped hefty fines in the process.
-- 2027 Cupra Tavascan price and specs — CarExpert · 22 Nov · https://www.carexpert.com.au/car-news/2027-cupra-tavascan-price-and-specs
-  The updated Cupra Tavascan mid-size electric SUV is now on sale, with more standard equipment and a new base grade.
-- Police fining more drivers in this state for seatbelt offences — CarExpert · 22 Nov · https://www.carexpert.com.au/car-news/police-fining-more-drivers-in-this-state-for-seatbelt-offences
-  Tasmania has recorded more seatbelt offenders outside camera enforcement, with the state’s road safety body pleading with motorists to buckle up.
-- BYD Ti7 banned in Europe until Land Rover copyright case is resolved — CarExpert · 22 Nov · https://www.carexpert.com.au/car-news/byd-ti7-banned-in-europe-until-land-rover-copyright-case-is-resolved
-  Pending the full outcome of a copyright case lodged by Land Rover, BYD is prevented from selling the Ti7 SUV in Europe.
-- 2027 Genesis Electrified GV70 review — CarExpert · 22 Nov · https://www.carexpert.com.au/car-reviews/2027-genesis-electrified-gv70-review
-  It’s still not on the radar for a lot of people, but the Genesis Electrified GV70 has plenty to offer buyers of mid-size luxury electric SUVs.
 
 ## Science (Guardian, BBC)
+- No elevated lead levels in drinking water following Iowa explosion, EPA finds — BBC · 29 Nov · https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o
+  The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.
+- Macy's Thanksgiving Day Parade returns for 100th year after historic postponement — BBC · 29 Nov · https://www.bbc.co.uk/news/articles/cm62pnnv5q4po
+  After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.
+- 'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines — BBC · 29 Nov · https://www.bbc.co.uk/news/articles/c9p83xpeegz8o
+  Skye Neville was just 10 when she started campaigning against single-use plastic in comics.
 - Tribute to farmer who 'saved rare cattle breed' — BBC · 28 Nov · https://www.bbc.co.uk/news/articles/cv0l36eeky32o
   Eric Freeman was a pioneering advocate for local rare breeds on his farm in Gloucestershire.
 - Viaduct gardens vision on show as group gets access — BBC · 28 Nov · https://www.bbc.co.uk/news/articles/cw4gnd2gkmzko
@@ -645,10 +647,10 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Exclusive: Prospect’s Mike Clancy tells Ian Chapman at UKRI that union has ‘lost confidence’ in his leadership A trade union that counts scientists and engineers among its members says it has lost…
 - How can we explain psychosomatic illnesses? — Guardian · 22 Nov · https://www.theguardian.com/science/2026/nov/22/how-can-we-explain-psychosomatic-illnesses
   Emotions play a significant part in physical symptoms – but not in the way people often imagine When Diego started seeing bright flashing lights in his field of vision and felt his legs go weak, he…
+- Mysterious Mercury gets a visitor - after spacecraft's eight-year epic voyage — BBC · 22 Nov · https://www.bbc.co.uk/news/articles/c39w9l4v1p9ro
+  The mission is set to give us our best ever view of Mercury - the closest planet to the Sun.
 - Record-breaking sightings of rare moth in Essex — BBC · 22 Nov · https://www.bbc.co.uk/news/articles/c6jrey28gvqxo
   There is now a self-sustaining population of the moth at a nature reserve in Essex, a charity says.
-- Hormuz swim highlights environmental cost of war — BBC · 22 Nov · https://www.bbc.co.uk/news/articles/c95y1gr27xplo
-  Ocean campaigner Lewis Pugh completes Hormuz challenge and warns of lasting environmental damage.
 
 ## Green economy (ABC, Guardian, Carbon Brief)
 - ‘Sinking’ African megacities will expose seven million people to flooding by 2050 — Carbon Brief · 28 Nov · https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050
@@ -694,23 +696,23 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
 
 | Source | Status | Last success (Sydney) | In feed last run | Address used |
 |---|---|---|---|---|
-| ABC News - Top Stories | OK | 28 Nov 23:56 | 25 | https://www.abc.net.au/news/feed/10719986/rss.xml |
-| SMH - Latest | OK | 28 Nov 23:56 | 20 | https://www.smh.com.au/rss/feed.xml |
-| Guardian - Australia | OK | 28 Nov 23:56 | 20 | https://www.theguardian.com/australia-news/rss |
-| Guardian - World | OK | 28 Nov 23:56 | 45 | https://www.theguardian.com/world/rss |
-| BBC - World | OK | 28 Nov 23:56 | 24 | https://feeds.bbci.co.uk/news/world/rss.xml |
-| iTnews | OK | 28 Nov 23:56 | 20 | https://www.itnews.com.au/rss/rss.ashx |
-| CRN Australia | OK (trial) | 28 Nov 23:56 | 130 | https://www.crn.com.au/rss.xml |
-| ARN | OK (trial) | 28 Nov 23:56 | 20 | https://www.arnnet.com.au/news/feed/ |
-| BBC - Technology | OK | 28 Nov 23:56 | 21 | https://feeds.bbci.co.uk/news/technology/rss.xml |
-| Guardian - Technology | OK | 28 Nov 23:56 | 36 | https://www.theguardian.com/technology/rss |
-| CarExpert | OK | 28 Nov 23:56 | 30 | https://www.carexpert.com.au/feed |
-| Guardian - Science | OK | 28 Nov 23:56 | 28 | https://www.theguardian.com/science/rss |
-| BBC - Science & Environment | OK | 28 Nov 23:56 | 42 | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml |
-| ABC - Climate change | OK | 28 Nov 23:56 | 25 | https://www.abc.net.au/news/feed/1450/rss.xml |
-| Guardian - Australia environment | OK | 28 Nov 23:56 | 43 | https://www.theguardian.com/au/environment/rss |
-| Guardian - Renewable energy | OK | 28 Nov 23:56 | 20 | https://www.theguardian.com/environment/renewableenergy/rss |
-| Carbon Brief | OK | 28 Nov 23:56 | 12 | https://www.carbonbrief.org/feed |
-| Loft For Words - QPR match reports | OK | 28 Nov 23:56 | 0 | https://www.fansnetwork.co.uk/football/queensparkrangers/news/ |
+| ABC News - Top Stories | OK | 29 Nov 08:43 | 25 | https://www.abc.net.au/news/feed/10719986/rss.xml |
+| SMH - Latest | OK | 29 Nov 08:43 | 20 | https://www.smh.com.au/rss/feed.xml |
+| Guardian - Australia | OK | 29 Nov 08:43 | 20 | https://www.theguardian.com/australia-news/rss |
+| Guardian - World | OK | 29 Nov 08:43 | 45 | https://www.theguardian.com/world/rss |
+| BBC - World | OK | 29 Nov 08:43 | 26 | https://feeds.bbci.co.uk/news/world/rss.xml |
+| iTnews | OK | 29 Nov 08:43 | 20 | https://www.itnews.com.au/rss/rss.ashx |
+| CRN Australia | OK (trial) | 29 Nov 08:43 | 130 | https://www.crn.com.au/rss.xml |
+| ARN | OK (trial) | 29 Nov 08:43 | 20 | https://www.arnnet.com.au/news/feed/ |
+| BBC - Technology | OK | 29 Nov 08:43 | 21 | https://feeds.bbci.co.uk/news/technology/rss.xml |
+| Guardian - Technology | OK | 29 Nov 08:43 | 36 | https://www.theguardian.com/technology/rss |
+| CarExpert | OK | 29 Nov 08:43 | 30 | https://www.carexpert.com.au/feed |
+| Guardian - Science | OK | 29 Nov 08:43 | 28 | https://www.theguardian.com/science/rss |
+| BBC - Science & Environment | OK | 29 Nov 08:43 | 42 | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml |
+| ABC - Climate change | OK | 29 Nov 08:43 | 25 | https://www.abc.net.au/news/feed/1450/rss.xml |
+| Guardian - Australia environment | OK | 29 Nov 08:43 | 43 | https://www.theguardian.com/au/environment/rss |
+| Guardian - Renewable energy | OK | 29 Nov 08:43 | 20 | https://www.theguardian.com/environment/renewableenergy/rss |
+| Carbon Brief | OK | 29 Nov 08:43 | 12 | https://www.carbonbrief.org/feed |
+| Loft For Words - QPR match reports | OK | 29 Nov 08:43 | 0 | https://www.fansnetwork.co.uk/football/queensparkrangers/news/ |
 
-_Approximate reading cost of this digest: 29,909 tokens._
+_Approximate reading cost of this digest: 29,965 tokens._
