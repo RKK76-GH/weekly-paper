@@ -9,7 +9,9 @@ Runs on GitHub every two hours. Each run it:
      and anything older than a week,
   4. saves the week's stories to data/stories.json,
   5. writes digest.md: a compact, de-duplicated list of the week's candidate stories,
-     grouped by section, which Claude reads to write each edition.
+     grouped by section, which Claude reads to write each edition,
+  6. once a day, saves daily closing prices for Richard's holdings (sources.json "holdings")
+     to data/prices.json, for the paper's Personal Finance section.
 
 Uses only Python's standard library, so nothing needs installing.
 """
@@ -39,6 +41,7 @@ CONFIG_PATH = os.path.join(ROOT, "sources.json")
 STORIES_PATH = os.path.join(ROOT, "data", "stories.json")
 STATE_PATH = os.path.join(ROOT, "data", "state.json")
 DIGEST_PATH = os.path.join(ROOT, "digest.md")
+PRICES_PATH = os.path.join(ROOT, "data", "prices.json")
 
 USER_AGENT = ("PersonalNewspaperCollector/1.0 "
               "(one person's private weekly news digest; non-commercial)")
@@ -47,11 +50,14 @@ PAUSE_SECONDS = 2
 KEEP_DAYS = 8          # how long stories stay in data/stories.json
 DIGEST_DAYS = 7        # how far back the digest looks
 SUMMARY_CHARS = 200
+PRICE_KEEP_DAYS = 400      # a little over 12 months of daily closes per holding
+PRICE_REFRESH_HOURS = 20   # prices are fetched at most about once a day, not every run
 
 # How many story groups each digest section may list (keeps Claude's reading cost down).
 DIGEST_CAPS = {
     "big": 40, "politics": 40, "other_general": 25,
     "it": 60, "tech": 50, "cars": 80, "science": 50, "green": 50, "qpr": 20,
+    "holdings_news": 30, "filings": 20,
 }
 # Preferred outlet to link to when several cover the same story (free sites first; SMH can be paywalled).
 OUTLET_PREFERENCE = ["ABC", "Guardian", "BBC", "SMH"]
@@ -170,9 +176,9 @@ def robots_allowed(url):
     return True if parser is None else parser.can_fetch(USER_AGENT, url)
 
 
-def fetch(url):
+def fetch(url, user_agent=None):
     request = urllib.request.Request(url, headers={
-        "User-Agent": USER_AGENT,
+        "User-Agent": user_agent or USER_AGENT,
         "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, "
                   "text/html;q=0.8, */*;q=0.5",
     })
@@ -285,6 +291,7 @@ def compile_rules(config):
         "general_categories": set(lower(config.get("general_exclude_categories", []))),
         "politics": lower(config.get("politics_keywords", [])),
         "highlight": config.get("highlight_names", []),
+        "holdings": [re.compile(r"\b" + re.escape(k) + r"\b", re.I) for k in config.get("holdings_keywords", [])],
     }
 
 
@@ -317,11 +324,19 @@ def collect(config, stories, state, rules, run_time):
         if health.get("url_used") in urls:
             urls.remove(health["url_used"])
             urls.insert(0, health["url_used"])
+        agent = None
+        if source.get("type") == "sec":
+            contact = config.get("sec_contact", "").strip()
+            if not contact:
+                urls = []
+                problem = "SEC asks for a contact email: add one as sec_contact in sources.json"
+            else:
+                agent = f"RK Review personal news collector {contact}"
         for url in urls:
             if not robots_allowed(url):
                 problem = "robots.txt asks us not to fetch this"
                 continue
-            body, problem = fetch(url)
+            body, problem = fetch(url, agent)
             if not body:
                 continue
             parsed = parse_lfw_page(body) if source.get("type") == "lfw-page" else parse_feed(body)
@@ -457,7 +472,7 @@ def describe(group, highlight):
     return line
 
 
-def build_digest(config, stories, state, rules, run_time):
+def build_digest(config, stories, state, rules, run_time, prices=None):
     since = run_time - dt.timedelta(days=DIGEST_DAYS)
     recent = [s for s in stories.values() if story_date(s) >= since]
     pools = {}
@@ -525,6 +540,32 @@ def build_digest(config, stories, state, rules, run_time):
     section("QPR match reports (Loft For Words)", newest_first(group_stories(pools.get("qpr", []))),
             DIGEST_CAPS["qpr"])
 
+    # Personal finance: stories from any trusted source that mention a holding, plus company filings.
+    def mentions_holding(story):
+        text = story["title"] + " " + story["summary"]
+        return any(p.search(text) for p in rules["holdings"])
+    mentions = [s for s in recent if s["pool"] != "finance" and mentions_holding(s)]
+    section("Personal finance – stories mentioning Richard's holdings (any source above)",
+            newest_first(group_stories(mentions)), DIGEST_CAPS["holdings_news"],
+            "Matched on: " + ", ".join(config.get("holdings_keywords", [])) + ". Many will also appear in sections above.")
+    section("Personal finance – company filings (SEC 8-K: results, leadership, material events)",
+            newest_first(group_stories(pools.get("finance", []))), DIGEST_CAPS["filings"])
+    lines += ["## Personal finance – prices", "",
+              "Daily closes for each holding are in "
+              "https://raw.githubusercontent.com/RKK76-GH/weekly-paper/main/data/prices.json "
+              "(work out changes with a script from that file, never by hand).", "",
+              "| Holding | Exchange | Currency | Last close | Closes held | Source | Status |",
+              "|---|---|---|---|---|---|---|"]
+    for holding in config.get("holdings", []):
+        entry = (prices or {}).get("holdings", {}).get(holding["code"], {})
+        closes = entry.get("closes", [])
+        last = f"{closes[-1][1]} on {closes[-1][0]}" if closes else "none"
+        held = f"{len(closes)} from {closes[0][0]}" if closes else "0"
+        status = "Problem: " + entry["problem"] if entry.get("problem") else "OK"
+        lines.append(f"| {holding['code']} {holding['name']} | {holding['exchange']} | {entry.get('currency') or ''} | "
+                     f"{last} | {held} | {entry.get('provider', '')} | {status} |")
+    lines.append("")
+
     lines += ["## Source health", "",
               "| Source | Status | Last success (Sydney) | In feed last run | Address used |",
               "|---|---|---|---|---|"]
@@ -542,6 +583,107 @@ def build_digest(config, stories, state, rules, run_time):
     return text
 
 
+# ---------------------------------------------------------------- prices
+
+def stooq_url(symbol, run_time):
+    start = run_time - dt.timedelta(days=PRICE_KEEP_DAYS + 7)
+    return f"https://stooq.com/q/d/l/?s={symbol}&d1={start:%Y%m%d}&d2={run_time:%Y%m%d}&i=d"
+
+
+def yahoo_url(symbol, run_time):
+    return f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range=2y&interval=1d"
+
+
+def parse_stooq(body):
+    lines = [line.strip() for line in body.strip().splitlines() if line.strip()]
+    if not lines or not lines[0].lower().startswith("date,"):
+        return None
+    header = [h.strip().lower() for h in lines[0].split(",")]
+    if "close" not in header:
+        return None
+    at = header.index("close")
+    closes = []
+    for line in lines[1:]:
+        cells = line.split(",")
+        try:
+            dt.date.fromisoformat(cells[0])
+            closes.append([cells[0], round(float(cells[at]), 4)])
+        except (ValueError, IndexError):
+            continue
+    return closes, None
+
+
+def parse_yahoo(body):
+    try:
+        result = json.loads(body)["chart"]["result"][0]
+        stamps = result["timestamp"]
+        values = result["indicators"]["quote"][0]["close"]
+        offset = int(result.get("meta", {}).get("gmtoffset", 0))
+        currency = result.get("meta", {}).get("currency")
+    except (ValueError, KeyError, IndexError, TypeError):
+        return None
+    closes = {}
+    for stamp, value in zip(stamps, values):
+        if value is None:
+            continue
+        day = dt.datetime.fromtimestamp(stamp + offset, dt.timezone.utc).date().isoformat()
+        closes[day] = round(float(value), 4)
+    return sorted([d, c] for d, c in closes.items()), currency
+
+
+PRICE_PROVIDERS = {"stooq": (stooq_url, parse_stooq), "yahoo": (yahoo_url, parse_yahoo)}
+
+
+def collect_prices(config, run_time):
+    """Daily closing prices for each holding, kept for about 13 months. Facts only, no articles."""
+    prices = load_json(PRICES_PATH, {})
+    held = prices.setdefault("holdings", {})
+    keep_from = (run_time - dt.timedelta(days=PRICE_KEEP_DAYS)).date().isoformat()
+    for position, holding in enumerate(config.get("holdings", [])):
+        code = holding["code"]
+        entry = held.setdefault(code, {})
+        entry.update(name=holding["name"], exchange=holding["exchange"], order=position,
+                     currency=entry.get("currency") or holding.get("currency"))
+        checked = entry.get("checked")
+        if checked and entry.get("closes") and \
+                run_time - from_iso(checked) < dt.timedelta(hours=PRICE_REFRESH_HOURS):
+            continue
+        order = [p for p in holding.get("providers", ["stooq", "yahoo"]) if holding.get(p)]
+        if entry.get("provider") in order:
+            order.remove(entry["provider"])
+            order.insert(0, entry["provider"])
+        problems = []
+        for provider in order:
+            make_url, parse = PRICE_PROVIDERS[provider]
+            url = make_url(holding[provider], run_time)
+            if not robots_allowed(url):
+                problems.append(f"{provider}: robots.txt asks us not to fetch this")
+                continue
+            time.sleep(PAUSE_SECONDS)
+            body, problem = fetch(url)
+            parsed = parse(body) if body else None
+            if not parsed or len(parsed[0]) < 20:
+                problems.append(f"{provider}: {problem or 'no usable price data'}")
+                continue
+            closes, currency = parsed
+            merged = dict(map(tuple, entry.get("closes", [])))
+            merged.update(dict(map(tuple, closes)))
+            entry.update(provider=provider, checked=iso(run_time),
+                         closes=sorted([d, c] for d, c in merged.items() if d >= keep_from))
+            if currency:
+                entry["currency"] = currency
+            entry.pop("problem", None)
+            print(f"OK    prices {code}: {len(closes)} closes from {provider}")
+            break
+        else:
+            entry["problem"] = "; ".join(problems) or "no price source configured"
+            entry["problem_at"] = iso(run_time)
+            print(f"FAIL  prices {code}: {entry['problem']}")
+    prices["updated"] = iso(run_time)
+    save_json(PRICES_PATH, prices)
+    return prices
+
+
 # ---------------------------------------------------------------- main
 
 def main():
@@ -556,11 +698,16 @@ def main():
 
     collect(config, stories, state, rules, run_time)
     prune(stories, run_time)
+    try:
+        prices = collect_prices(config, run_time)
+    except Exception as err:  # never let prices stop the news collection
+        print(f"FAIL  prices: {type(err).__name__}: {err}")
+        prices = load_json(PRICES_PATH, {})
     state["last_run"] = iso(run_time)
 
     save_json(STORIES_PATH, {"updated": iso(run_time), "stories": stories})
     save_json(STATE_PATH, state)
-    digest = build_digest(config, stories, state, rules, run_time)
+    digest = build_digest(config, stories, state, rules, run_time, prices)
     with open(DIGEST_PATH, "w", encoding="utf-8") as handle:
         handle.write(digest)
     print(f"Digest written: {len(digest) // 4:,} tokens approx, {len(stories)} stories held")
