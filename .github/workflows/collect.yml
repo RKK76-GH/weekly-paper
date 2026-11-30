@@ -26,6 +26,9 @@ jobs:
 
       - name: Collect stories and build the digest
         run: python3 collect.py
+        env:
+          # Free EODHD key for holding prices, stored under Settings > Secrets and variables > Actions.
+          EODHD_KEY: ${{ secrets.EODHD_KEY }}
 
       - name: Save the results
         run: |
