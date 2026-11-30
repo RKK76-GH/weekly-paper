@@ -1,0 +1,61 @@
+{
+ "holdings": {
+  "ADBE": {
+   "currency": "USD",
+   "exchange": "NASDAQ",
+   "name": "Adobe",
+   "order": 0,
+   "problem": "stooq: robots.txt asks us not to fetch this; yahoo: robots.txt asks us not to fetch this",
+   "problem_at": "2026-11-30T02:06:11Z"
+  },
+  "DRUG": {
+   "currency": "AUD",
+   "exchange": "ASX",
+   "name": "Betashares Global Healthcare ETF (Currency Hedged)",
+   "order": 2,
+   "problem": "stooq: robots.txt asks us not to fetch this; yahoo: robots.txt asks us not to fetch this",
+   "problem_at": "2026-11-30T02:06:11Z"
+  },
+  "HACK": {
+   "currency": "AUD",
+   "exchange": "ASX",
+   "name": "Betashares Global Cybersecurity ETF",
+   "order": 3,
+   "problem": "stooq: robots.txt asks us not to fetch this; yahoo: robots.txt asks us not to fetch this",
+   "problem_at": "2026-11-30T02:06:11Z"
+  },
+  "QBTC": {
+   "currency": "AUD",
+   "exchange": "ASX",
+   "name": "Betashares Bitcoin ETF",
+   "order": 4,
+   "problem": "stooq: robots.txt asks us not to fetch this; yahoo: robots.txt asks us not to fetch this",
+   "problem_at": "2026-11-30T02:06:11Z"
+  },
+  "TEAM": {
+   "currency": "USD",
+   "exchange": "NASDAQ",
+   "name": "Atlassian",
+   "order": 1,
+   "problem": "stooq: robots.txt asks us not to fetch this; yahoo: robots.txt asks us not to fetch this",
+   "problem_at": "2026-11-30T02:06:11Z"
+  },
+  "VGS": {
+   "currency": "AUD",
+   "exchange": "ASX",
+   "name": "Vanguard MSCI Index International Shares ETF",
+   "order": 5,
+   "problem": "stooq: robots.txt asks us not to fetch this; yahoo: robots.txt asks us not to fetch this",
+   "problem_at": "2026-11-30T02:06:11Z"
+  },
+  "VISM": {
+   "currency": "AUD",
+   "exchange": "ASX",
+   "name": "Vanguard MSCI International Small Companies Index ETF",
+   "order": 6,
+   "problem": "stooq: robots.txt asks us not to fetch this; yahoo: robots.txt asks us not to fetch this",
+   "problem_at": "2026-11-30T02:06:11Z"
+  }
+ },
+ "updated": "2026-11-30T02:06:11Z"
+}
