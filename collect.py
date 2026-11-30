@@ -188,7 +188,8 @@ def fetch(url, user_agent=None):
     except urllib.error.HTTPError as err:
         return "", f"HTTP {err.code}"
     except Exception as err:
-        return "", f"{type(err).__name__}: {err}"[:120]
+        message = f"{type(err).__name__}: {err}"
+        return "", re.sub(r"api_token=[^&\s]+", "api_token=…", message)[:120]
 
 
 # ---------------------------------------------------------------- parsing
@@ -594,6 +595,24 @@ def yahoo_url(symbol, run_time):
     return f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range=2y&interval=1d"
 
 
+def eodhd_url(symbol, run_time):
+    # EODHD's free personal plan: 20 calls a day, one year of daily closes. The key is a GitHub secret,
+    # passed in as the EODHD_KEY environment variable; it never appears in the repo or the digest.
+    start = run_time - dt.timedelta(days=PRICE_KEEP_DAYS)
+    return (f"https://eodhd.com/api/eod/{symbol}?fmt=json&period=d&from={start:%Y-%m-%d}"
+            f"&api_token={os.environ.get('EODHD_KEY', '')}")
+
+
+def parse_eodhd(body):
+    try:
+        rows = json.loads(body)
+        closes = [[row["date"], round(float(row["close"]), 4)] for row in rows
+                  if row.get("date") and row.get("close") is not None]
+    except (ValueError, KeyError, TypeError, AttributeError):
+        return None
+    return sorted(closes), None
+
+
 def parse_stooq(body):
     lines = [line.strip() for line in body.strip().splitlines() if line.strip()]
     if not lines or not lines[0].lower().startswith("date,"):
@@ -631,7 +650,10 @@ def parse_yahoo(body):
     return sorted([d, c] for d, c in closes.items()), currency
 
 
-PRICE_PROVIDERS = {"stooq": (stooq_url, parse_stooq), "yahoo": (yahoo_url, parse_yahoo)}
+PRICE_PROVIDERS = {"stooq": (stooq_url, parse_stooq), "yahoo": (yahoo_url, parse_yahoo),
+                   "eodhd": (eodhd_url, parse_eodhd)}
+# Keyed APIs we have signed up to use: robots.txt (meant for web-page crawlers) is not consulted.
+KEYED_PROVIDERS = {"eodhd": "EODHD_KEY"}
 
 
 def collect_prices(config, run_time):
@@ -639,28 +661,42 @@ def collect_prices(config, run_time):
     prices = load_json(PRICES_PATH, {})
     held = prices.setdefault("holdings", {})
     keep_from = (run_time - dt.timedelta(days=PRICE_KEEP_DAYS)).date().isoformat()
+    unreachable = {}  # provider -> reason, once it fails to answer at all this run
     for position, holding in enumerate(config.get("holdings", [])):
         code = holding["code"]
         entry = held.setdefault(code, {})
         entry.update(name=holding["name"], exchange=holding["exchange"], order=position,
                      currency=entry.get("currency") or holding.get("currency"))
-        checked = entry.get("checked")
-        if checked and entry.get("closes") and \
-                run_time - from_iso(checked) < dt.timedelta(hours=PRICE_REFRESH_HOURS):
+        recent = lambda stamp: stamp and run_time - from_iso(stamp) < dt.timedelta(hours=PRICE_REFRESH_HOURS)
+        # Fetched, or refused by the provider, within the last day: leave it (the free plan allows 20 calls a day).
+        if (entry.get("closes") and recent(entry.get("checked"))) or recent(entry.get("refused_at")):
             continue
-        order = [p for p in holding.get("providers", ["stooq", "yahoo"]) if holding.get(p)]
+        order = [p for p in holding.get("providers", config.get("price_providers", ["eodhd"])) if holding.get(p)]
         if entry.get("provider") in order:
             order.remove(entry["provider"])
             order.insert(0, entry["provider"])
         problems = []
         for provider in order:
             make_url, parse = PRICE_PROVIDERS[provider]
+            if provider in unreachable:
+                problems.append(f"{provider}: {unreachable[provider]}")
+                continue
+            key_name = KEYED_PROVIDERS.get(provider)
+            if key_name and not os.environ.get(key_name):
+                unreachable[provider] = f"no {key_name} secret set in GitHub"
+                problems.append(f"{provider}: {unreachable[provider]}")
+                continue
             url = make_url(holding[provider], run_time)
-            if not robots_allowed(url):
-                problems.append(f"{provider}: robots.txt asks us not to fetch this")
+            if not key_name and not robots_allowed(url):
+                unreachable[provider] = "robots.txt asks us not to fetch this"
+                problems.append(f"{provider}: {unreachable[provider]}")
                 continue
             time.sleep(PAUSE_SECONDS)
             body, problem = fetch(url)
+            if problem.startswith("HTTP"):
+                entry["refused_at"] = iso(run_time)  # a real answer from the provider: count the call, retry tomorrow
+            if not body and problem and not problem.startswith("HTTP"):
+                unreachable[provider] = problem  # site not answering: don't wait on it for every holding
             parsed = parse(body) if body else None
             if not parsed or len(parsed[0]) < 20:
                 problems.append(f"{provider}: {problem or 'no usable price data'}")
@@ -673,6 +709,7 @@ def collect_prices(config, run_time):
             if currency:
                 entry["currency"] = currency
             entry.pop("problem", None)
+            entry.pop("refused_at", None)
             print(f"OK    prices {code}: {len(closes)} closes from {provider}")
             break
         else:

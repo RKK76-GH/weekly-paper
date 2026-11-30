@@ -53,15 +53,16 @@
      "urls": ["https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TEAM&type=8-K&dateb=&owner=include&count=10&output=atom"]}
   ],
 
-  "_holdings_about": "Richard's investments, for the Personal Finance section. Prices are tried from each provider listed (stooq, then yahoo) using the symbol given; the digest shows which worked. ASX symbols for stooq are guesses until a run confirms them.",
+  "_holdings_about": "Richard's investments, for the Personal Finance section. Prices come from EODHD (free personal plan, key in the EODHD_KEY GitHub secret). Stooq and Yahoo ask automated readers not to fetch (robots.txt), so they are no longer used.",
+  "price_providers": ["eodhd"],
   "holdings": [
-    {"code": "ADBE", "name": "Adobe", "exchange": "NASDAQ", "currency": "USD", "stooq": "adbe.us", "yahoo": "ADBE"},
-    {"code": "TEAM", "name": "Atlassian", "exchange": "NASDAQ", "currency": "USD", "stooq": "team.us", "yahoo": "TEAM"},
-    {"code": "DRUG", "name": "Betashares Global Healthcare ETF (Currency Hedged)", "exchange": "ASX", "currency": "AUD", "stooq": "drug.au", "yahoo": "DRUG.AX"},
-    {"code": "HACK", "name": "Betashares Global Cybersecurity ETF", "exchange": "ASX", "currency": "AUD", "stooq": "hack.au", "yahoo": "HACK.AX"},
-    {"code": "QBTC", "name": "Betashares Bitcoin ETF", "exchange": "ASX", "currency": "AUD", "stooq": "qbtc.au", "yahoo": "QBTC.AX"},
-    {"code": "VGS", "name": "Vanguard MSCI Index International Shares ETF", "exchange": "ASX", "currency": "AUD", "stooq": "vgs.au", "yahoo": "VGS.AX"},
-    {"code": "VISM", "name": "Vanguard MSCI International Small Companies Index ETF", "exchange": "ASX", "currency": "AUD", "stooq": "vism.au", "yahoo": "VISM.AX"}
+    {"code": "ADBE", "name": "Adobe", "exchange": "NASDAQ", "currency": "USD", "stooq": "adbe.us", "yahoo": "ADBE", "eodhd": "ADBE.US"},
+    {"code": "TEAM", "name": "Atlassian", "exchange": "NASDAQ", "currency": "USD", "stooq": "team.us", "yahoo": "TEAM", "eodhd": "TEAM.US"},
+    {"code": "DRUG", "name": "Betashares Global Healthcare ETF (Currency Hedged)", "exchange": "ASX", "currency": "AUD", "stooq": "drug.au", "yahoo": "DRUG.AX", "eodhd": "DRUG.AU"},
+    {"code": "HACK", "name": "Betashares Global Cybersecurity ETF", "exchange": "ASX", "currency": "AUD", "stooq": "hack.au", "yahoo": "HACK.AX", "eodhd": "HACK.AU"},
+    {"code": "QBTC", "name": "Betashares Bitcoin ETF", "exchange": "ASX", "currency": "AUD", "stooq": "qbtc.au", "yahoo": "QBTC.AX", "eodhd": "QBTC.AU"},
+    {"code": "VGS", "name": "Vanguard MSCI Index International Shares ETF", "exchange": "ASX", "currency": "AUD", "stooq": "vgs.au", "yahoo": "VGS.AX", "eodhd": "VGS.AU"},
+    {"code": "VISM", "name": "Vanguard MSCI International Small Companies Index ETF", "exchange": "ASX", "currency": "AUD", "stooq": "vism.au", "yahoo": "VISM.AX", "eodhd": "VISM.AU"}
   ],
   "holdings_keywords": ["Adobe", "Atlassian", "Betashares", "Vanguard", "bitcoin"],
   "_sec_contact_about": "The SEC requires automated readers to give a contact email. Leave empty to skip SEC filings.",
