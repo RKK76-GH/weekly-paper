@@ -1,6 +1,6 @@
 # Weekly paper – story digest
 
-Updated Sat 05 Dec 2026, 11:54 Sydney time. Stories from 28 Nov to 05 Dec. 1083 stories held from 18 of 20 sources.
+Updated Sat 05 Dec 2026, 21:38 Sydney time. Stories from 28 Nov to 05 Dec. 1088 stories held from 18 of 20 sources.
 **Sources with problems:** SEC filings - Adobe (ADBE), SEC filings - Atlassian (TEAM) (details at the end).
 
 Format: headline — lead outlet (+ other outlets covering it) · date · link, then summary.
@@ -11,6 +11,10 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Bravery awards have been bestowed on three shooting victims and survivor Ahmed Al Ahmed, in recognition of their courageous actions.
 - Five dead in incident at Russian nuclear centre, authorities say — ABC +3 (BBC, Guardian, SMH) · 04 Dec · https://www.abc.net.au/news/2026-12-04/emergency-incident-at-russian-nuclear-research-centre-in-sarov/107464422
   Russian authorities say five people have died in an emergency incident that ignited a fire at a nuclear research centre south-east of Moscow.
+- US fighter pilot rescued after crashing over Strait of Hormuz — ABC +3 (BBC, Guardian, SMH) · 05 Dec · https://www.abc.net.au/news/2026-12-05/us-investigating-f16-crash-strait-of-hormuz-pilot-rescued/107465512
+  A US pilot has been rescued after crashing an F-16 fighter jet over the Strait of Hormuz, as officials work to determine the cause of the crash.
+- At least two Australians among hostages taken in attack at Pakistan mine — ABC +3 (BBC, Guardian, SMH) · 05 Dec · https://www.abc.net.au/news/2026-12-05/at-least-two-australians-among-hostages-taken-at-pakistan-mine/107465848
+  One of at least two Australians in a group taken hostage by separatist militants in Pakistan has been identified as mine worker Shane Hudson.
 - Explosion at Afghanistan school kills seven students, wounds 97 people — ABC +2 (BBC, Guardian) · 28 Nov · https://www.abc.net.au/news/2026-11-28/explosion-at-afghanistan-school/107438626
   An explosion at a school in Afghanistan has killed seven students and wounded more than 90 people, officials say.
 - Myanmar military bombs wedding, kills displaced civilians, opposition says — ABC +2 (BBC, Guardian) · 30 Nov · https://www.abc.net.au/news/2026-11-30/air-strikes-myanmar-kill-more-70-bombs-wedding/107441346
@@ -27,10 +31,12 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   The location of the earthquake is close to the Lindeman Islands and the Smith Islands, near the Mackay coast.
 - Man accused of helping Dezi Freeman tells court he's done nothing wrong — ABC +2 (Guardian, SMH) · 01 Dec · https://www.abc.net.au/news/2026-12-01/dezi-freeman-police-investigation-eight-arrested-assistance/107445800
   A 66-year-old man who allegedly gave police killer Dezi Freeman accommodation while the fugitive was on the run has told a NSW court he hasn't done anything wrong.
-- 'I will always be the Antichrist': Beach Boys co-founder Mike Love, who clashed with Brian Wilson, dies at 85 — ABC +2 (BBC, SMH) · 29 Nov · https://www.abc.net.au/news/2026-11-29/mike-love-beach-boys-founder-and-vocalist-dies-at-85/107440244
-  Love helped form the Beach Boys with three of his cousins and their friend Al Jardine in California in 1961 before going on to sing and co-write hits including Good Vibrations, California Girls and…
 - Ex-husband and in-laws guilty of killing Hong Kong influencer Abby Choi — ABC +2 (BBC, Guardian) · 04 Dec · https://www.abc.net.au/news/2026-12-04/abby-choi-killers-found-guilty/107464492
   A Hong Kong judge says it was not just a case of murder but "butchery", sentencing Abby Choi's ex-husband and in-laws to life in prison.
+- 'I will always be the Antichrist': Beach Boys co-founder Mike Love, who clashed with Brian Wilson, dies at 85 — ABC +2 (BBC, SMH) · 29 Nov · https://www.abc.net.au/news/2026-11-29/mike-love-beach-boys-founder-and-vocalist-dies-at-85/107440244
+  Love helped form the Beach Boys with three of his cousins and their friend Al Jardine in California in 1961 before going on to sing and co-write hits including Good Vibrations, California Girls and…
+- Man who lunged at Chris Hemsworth charged with public nuisance — ABC +2 (BBC, SMH) · 04 Dec · https://www.abc.net.au/news/2026-12-04/man-charged-over-allegedly-jumping-at-chris-hemsworth/107464626
+  A man has been charged with causing public nuisance after allegedly lunging at Australian actor Chris Hemsworth during a red carpet film event on the Gold Coast.
 - Ex-Trump adviser John Bolton sentenced to prison — ABC +2 (BBC, SMH) · 05 Dec · https://www.abc.net.au/news/2026-12-05/john-bolton-sentenced-prison-us-classified-information-case/107465102
   The former national security adviser-turned-critic of the US president has been sentenced to six months in federal prison for illegally retaining classified information.
 - Bunnings to roll out facial recognition tech to combat store crime — ABC +2 (Guardian, SMH) · 01 Dec · https://www.abc.net.au/news/2026-12-01/bunnings-to-scan-customers-with-facial-recognition-technology/107447818
@@ -39,8 +45,6 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Police are investigating the possible murder-suicide of a mother and her two children after their father drowned while fishing at the weekend.
 - US judge pauses firing squad execution of Nidal Hasan — ABC +2 (BBC, Guardian) · 01 Dec · https://www.abc.net.au/news/2026-12-01/nidal-hasan-stay-of-execution-fort-hood-military-shootings/107445308
   A federal judge has temporarily halted the execution of former US Army psychiatrist Nidal Hasan, who killed 13 people during a shooting in 2009.
-- Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says — Guardian +1 (BBC) · 28 Nov · https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike
-  MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City…
 - Democrats to question Jensen Huang on what information he gave Alice Huang — Guardian +1 (BBC) · 30 Nov · https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang
   Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang…
 - Costa Rica bars UN rapporteur on Palestinian territories from entering the country — Guardian +1 (BBC) · 29 Nov · https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories
@@ -49,20 +53,18 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Ms Lamarre has been living under strict bail conditions after being charged with attempting to influence a key witness in the lead up to her son's double murder trial.
 - Pauline Hanson names Liberal party defector Colleen Harkin as new One Nation Victoria leader — Guardian +1 (SMH) · 30 Nov · https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb
   Former Liberal party executive becomes One Nation’s state leader after Warren Pickering failed to win seat of Pakenham at Saturday’s election Live votes tracker, map and seat counts Get our daily…
-- Adelaide-born WWE wrestler Bronson Reed dies aged 38 — ABC +1 (BBC) · 28 Nov · https://www.abc.net.au/news/2026-11-28/wwe-wrestler-bronson-reed-dies-aged-38/107438016
-  Tributes flow to Adelaide-born wrestler Jermaine Haley, aka Bronson Reed, whose death at the age of 38 has been attributed to medical complications.
-- Switzerland votes to ease strict restrictions on arms exports — Guardian +1 (BBC) · 30 Nov · https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports
-  Proposal would allow Berne to override strict neutrality laws and sell weapons to 36 western ​countries even if involved in conflicts Swiss voters have decided to ease strict restrictions on arms…
 - Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects — Guardian +1 (BBC) · 04 Dec · https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics
   Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030…
+- Switzerland votes to ease strict restrictions on arms exports — Guardian +1 (BBC) · 30 Nov · https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports
+  Proposal would allow Berne to override strict neutrality laws and sell weapons to 36 western ​countries even if involved in conflicts Swiss voters have decided to ease strict restrictions on arms…
 - At least 62 killed in riots in Indonesia's Papua region — ABC +1 (Guardian) · 04 Dec · https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336
   Two have been arrested following riots that have killed scores of people in several regions of Papua, Indonesia,.
 - Man shot dead in targeted attack while having lunch at Sydney pub — ABC +1 (Guardian) · 04 Dec · https://www.abc.net.au/news/2026-12-04/man-shot-dead-at-canley-heights-pub-sydney/107461916
   Police and specialist commands have closed the precinct around Canley Hotel in Canley Heights and urged the public to avoid the area.
-- Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges — Guardian +1 (BBC) · 29 Nov · https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs
-  The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the first Asian leader…
 - India’s lower house passes divisive bill to increase number of MPs and redraw political map — Guardian +1 (BBC) · 02 Dec · https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi
   Narendra Modi’s government narrowly wins vote at second attempt as several opposition parties switch sides India’s parliament has voted to pass a divisive bill that will expand the number of MPs by…
+- Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges — Guardian +1 (BBC) · 29 Nov · https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs
+  The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the first Asian leader…
 - One Nation, a Greens-Labor bloc and a socialist: what the Victorian election results could mean for the upper house — Guardian +1 (SMH) · 30 Nov · https://www.theguardian.com/australia-news/2026/nov/30/what-victorian-election-results-mean-for-upper-house-legislative-council-one-nation-ntwnfb
   Pauline Hanson’s party falls short of wielding the balance of power, while Animal Justice, Legalise Cannabis and the Libertarians look set to depart Victorian election results: live votes tracker…
 - Spanish election may give far right power for first time since dictatorship — ABC +1 (Guardian) · 30 Nov · https://www.abc.net.au/news/2026-11-30/spain-election-results-may-bring-far-right-party-into-coalition/107441758
@@ -71,25 +73,25 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.
 - Live: Wall Street extends its rally supported by AI rebound, ASX set to gain — ABC +1 (SMH) · 30 Nov · https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418
   Wall Street capped off a solid week of gains with another AI-driven spurt, while the ASX looks set to extend its winning streak. Follow the day's events and insights from our business reporters on…
-- Man who lunged at Chris Hemsworth charged with public nuisance — ABC +1 (SMH) · 04 Dec · https://www.abc.net.au/news/2026-12-04/man-charged-over-allegedly-jumping-at-chris-hemsworth/107464626
-  A man has been charged with causing public nuisance after allegedly lunging at Australian actor Chris Hemsworth during a red carpet film event on the Gold Coast.
 - Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown — Guardian +1 (BBC) · 05 Dec · https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela
   The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s…
+- School bus driver fatally struck by rock in Melbourne's north — ABC +1 (SMH) · 04 Dec · https://www.abc.net.au/news/2026-12-04/victoria-donnybrook-school-bus-driver-death/107463428
+  A school bus driver had died after being struck by a rock, which fell from another vehicle and smashed through his windshield in Donnybrook in Melbourne's north.
+- Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling — Guardian +1 (BBC) · 05 Dec · https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos
+  US president makes remarks on ‘greatest legends’ at groundbreaking ceremony for Arizona semiconductor plant Donald Trump on Friday praised tech CEOs as “visionaries” at a groundbreaking ceremony for…
+- Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot — Guardian +1 (BBC) · 05 Dec · https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot
+  British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the Kremlin Andy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its…
 - Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds — Guardian +1 (BBC) · 04 Dec · https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding
   Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian…
 - Russia strikes shopping centre as it bombs Kyiv for third consecutive day — Guardian +1 (BBC) · 04 Dec · https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine
   Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capital Russia has bombed Kyiv for the third day in a row, striking a shopping centre in…
-- Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling — Guardian +1 (BBC) · 05 Dec · https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos
-  US president makes remarks on ‘greatest legends’ at groundbreaking ceremony for Arizona semiconductor plant Donald Trump on Friday praised tech CEOs as “visionaries” at a groundbreaking ceremony for…
-- Trump vows to intervene in removal of John Wayne’s name from Orange county airport — Guardian +1 (BBC) · 05 Dec · https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county
-  Actor’s brash politics and racist views clashed with a more diverse region, but removal has galvanized Republicans in resistance Donald Trump has vowed to intervene in Orange county’s decision this…
-- School bus driver fatally struck by rock in Melbourne's north — ABC +1 (SMH) · 04 Dec · https://www.abc.net.au/news/2026-12-04/victoria-donnybrook-school-bus-driver-death/107463428
-  A school bus driver had died after being struck by a rock, which fell from another vehicle and smashed through his windshield in Donnybrook in Melbourne's north.
-- Grace Tame calls resignations of ex-Murdoch media executive a ‘vindication’ after ‘looking to be raped’ comments — Guardian +1 (BBC) · 03 Dec · https://www.theguardian.com/australia-news/2026/dec/03/grace-tame-says-resignations-of-ex-murdoch-media-executive-a-vindication-after-looking-to-be-raped-comments-ntwnfb
-  Matt Handbury, nephew of Rupert Murdoch, resigns from Blueshyft and The Sydney Retreat after admitting comment was in ‘highly objectionable taste’ Get our breaking news email , free app or daily news…
-(+14 more not listed)
+- Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana — Guardian +1 (BBC) · 05 Dec · https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot
+  Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airport A Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday…
+(+19 more not listed)
 
 ## Australian politics and economy – other candidates
+- Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner — Guardian +1 (SMH) · 05 Dec · https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb
+  US president says he invited as many as 15 world leaders from ‘very important countries’ Get our daily political email , free app or daily news podcast Anthony Albanese will visit Mar-a-Lago this…
 - Jess Wilson rewards loyal MPs and former Liberal leaders as she reveals new cabinet — Guardian +1 (SMH) · 03 Dec · https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb
   Former opposition leader John Pesutto nominated to become lower house speaker as new Victorian premier says he will bring ‘gravitas’ to role Victorian election results: live votes tracker, map and…
 - House prices post steepest fall in at least 40 years — ABC +1 (Guardian) · 01 Dec · https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194
@@ -102,12 +104,12 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   State branch will also lose revenue from MPs with number of seats tumbling from 56 to single digits with 70% of the ballots counted Get our daily political email , free app or daily news podcast…
 - Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU — Guardian · 04 Dec · https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb
   Matthew Toner attended events with union boss John Setka while a senior adviser in then Victorian premier’s office between August 2021 and March 2024 Get our breaking news email , free app or daily…
+- Massive Hunter mine extension will allow coal extraction until 2045 — ABC · 03 Dec · https://www.abc.net.au/news/2026-12-03/federal-government-approves-massive-hunter-coal-mine-extension/107456822
+  The federal government's new Environment Protection Authority approves an extension to allow one of the biggest open-cut coalmines in New South Wales to operate until 2045.
 - How much do you really need to retire? — ABC · 30 Nov · https://www.abc.net.au/news/2026-11-30/how-much-do-you-really-need-to-retire/107439620
   A new survey provides advice on how much money you need to retire. But it's rarely a one-size-fits-all solution.
 - Angus Taylor urged to copy Victorian Liberal playbook to defeat federal Labor — Guardian · 30 Nov · https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor
   Liberal figures point to focus on unity and economic fears amid Labor concern that inflation is a sore point for Albanese government Get our daily political email , free app or daily news podcast…
-- Massive Hunter mine extension will allow coal extraction until 2045 — ABC · 03 Dec · https://www.abc.net.au/news/2026-12-03/federal-government-approves-massive-hunter-coal-mine-extension/107456822
-  The federal government's new Environment Protection Authority approves an extension to allow one of the biggest open-cut coalmines in New South Wales to operate until 2045.
 - Early results show Spain's Pedro Sánchez on track to lose to conservatives — ABC · 30 Nov · https://www.abc.net.au/news/2026-11-30/right-wing-parties-lead-incumbent-pedro-s%C3%A1nchez/107441054
   Spain's conservative party is on course to form a coalition government, ousting Prime Minister Pedro Sánchez's socialists.
 - Smelter owner seeks billions in one of biggest taxpayer handouts ever — ABC · 30 Nov · https://www.abc.net.au/news/2026-11-30/smelter-owner-nyrstar-asks-for-billions-in-funding/107436926
@@ -128,6 +130,12 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Although Labor may overtake them as counting progresses, Greens currently have secured more seats in the state’s lower house Live votes tracker, map and seat counts Get our daily political email…
 - Victorian election 2026: Labor suffers historic defeat as Coalition wins majority government — Guardian · 28 Nov · https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results
   Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Victoria election live results: votes tracker…
+- Bondi was a chance to overhaul Australia’s gun laws. It’s been a year of missed opportunities — Guardian · 05 Dec · https://www.theguardian.com/australia-news/ng-interactive/2026/dec/05/bondi-shooting-attack-one-year-anniversary-australia-gun-control-laws-ntwnfb
+  Anthony Albanese pledged to ‘finish the job the Howard government started on gun reform’. That response has fractured, gun control advocates says It was only a question of time, Andrew Hemming said…
+- Albanese thought the threat was coming from the right. Victoria shows Labor can haemorrhage votes to the left — Guardian · 05 Dec · https://www.theguardian.com/australia-news/2026/dec/05/albanese-thought-the-threat-was-coming-from-the-right-victoria-shows-labor-can-haemorrhage-votes-to-the-left
+  Government MPs have finally started grappling with fact they risk sending fed up progressive voters to the Greens or independents Get our daily political email , free app or daily news podcast Any…
+- Full Victorian election results 2026: live votes tracker, latest VEC seat count, Vic electorate map, swing seats, upper house counts — Guardian · 04 Dec · https://www.theguardian.com/australia-news/ng-interactive/2026/dec/04/victoria-election-results-2026-victorian-who-won-vic-state-poll-latest-votes-count-map-seats-upper-house
+  Use our 2026 Victoria state election live results tracker, map of electorates and upper house seats to stay up to date with the latest seat count in the Victorian election . Seat outcomes are…
 - Big Build royal commission LIVE updates: Hearings resume after Labor election loss, Gap Road remains in focus — SMH · 30 Nov · https://www.smh.com.au/national/victoria/big-build-royal-commission-live-updates-hearings-resume-after-labor-election-loss-gap-road-remains-in-focus-20261130-p61ibh.html?ref=rss
   Witnesses are back in the box as the incoming government pledges to expand the inquiry’s terms of reference and personnel.
 - Hanson demands more staff after recent defection to One Nation — SMH · 30 Nov · https://www.smh.com.au/politics/federal/hanson-demands-more-staff-after-recent-defection-to-one-nation-20261130-p61hrk.html?ref=rss
@@ -140,12 +148,10 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Combined statewide vote of Greens and Victorian Socialists currently slightly higher than Labor and just below One Nation Live votes tracker, map and seat counts Victorian election 2026 live results…
 - Sea change towns lead fall as housing downturn hits regional NSW — ABC · 29 Nov · https://www.abc.net.au/news/2026-11-29/sea-change-towns-lead-fall-as-housing-downturn-hits-regions/107368920
   Coastal towns such as Ballina and Nelson Bay are seeing the biggest falls in regional NSW home values, while inland cities are holding up better.
-- UN rapporteur Francesca Albanese denied entry at Costa Rica Airport — ABC · 28 Nov · https://www.abc.net.au/news/2026-11-28/francesca-albanese-detained-at-costa-rica-airport/107437818
-  The high-profile independent investigator, who was invited to Costa Rica to receive an honorary degree, is spending her second night stranded at the airport while a petition to enter the country is…
-- Bondi was a chance to overhaul Australia’s gun laws. It’s been a year of missed opportunities — Guardian · 05 Dec · https://www.theguardian.com/australia-news/ng-interactive/2026/dec/05/bondi-shooting-attack-one-year-anniversary-australia-gun-control-laws-ntwnfb
-  Anthony Albanese pledged to ‘finish the job the Howard government started on gun reform’. That response has fractured, gun control advocates says It was only a question of time, Andrew Hemming said…
-- Albanese thought the threat was coming from the right. Victoria shows Labor can haemorrhage votes to the left — Guardian · 05 Dec · https://www.theguardian.com/australia-news/2026/dec/05/albanese-thought-the-threat-was-coming-from-the-right-victoria-shows-labor-can-haemorrhage-votes-to-the-left
-  Government MPs have finally started grappling with fact they risk sending fed up progressive voters to the Greens or independents Get our daily political email , free app or daily news podcast Any…
+- As the tearing down of Victoria's Treaty nears, elders watch in shock — ABC · 05 Dec · https://www.abc.net.au/news/2026-12-05/vic-treaty-repeal-jess-wilson-aboriginal-elders-respond/107461716
+  As Victorian Premier Jess Wilson follows through on her pledge to dismantle the state's Treaty, many elders who have lived through the pain of family removals and segregation are watching on in grief…
+- Jess Wilson prepares Victorians for potholes as she starts new role — ABC · 05 Dec · https://www.abc.net.au/news/2026-12-05/victorian-politics-analysis-liberal-premier-jess-wilson/107463640
+  The state's first millennial premier seems committed to getting on with the job but acknowledges she only has a four-year lease on the votes that propelled her to victory.
 - Victorian Labor has faced a ‘near-extinction event’. How can it rebuild? — Guardian · 05 Dec · https://www.theguardian.com/australia-news/2026/dec/05/victorian-labor-has-faced-a-near-extinction-event-how-can-it-rebuild
   Supporters see an opportunity to reimagine the party with ‘more ambition’, greater say for members and repaired relationship with unions Booth-by-booth results map: where the election was won and…
 - Australian inflation rate predicted to dip below OECD average in 2027 as real wages increase – barely — Guardian · 04 Dec · https://www.theguardian.com/business/2026/dec/04/australian-inflation-rate-predicted-to-dip-below-oecd-average-in-2027-as-real-wages-increase-barely
@@ -156,8 +162,6 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Legal experts say Premier Jess Wilson's proposal to repeal a modern treaty is unusual and unprecedented, while the state's Aboriginal leaders argue the agreement will hold even if the government…
 - Lunch with union officials 'felt sleazy', ex-Andrews advisor tells Vic inquiry — ABC · 04 Dec · https://www.abc.net.au/news/2026-12-04/big-build-royal-commission-daniel-andrews-adviser-cfmeu/107460580
   Mathew Toner tells the Big Build royal commission he was dined by the CFMEU on several occasions, including one to "thank him" for his work in the premier's private office.
-- Full Victorian election results 2026: live votes tracker, latest VEC seat count, Vic electorate map, swing seats, upper house counts — Guardian · 04 Dec · https://www.theguardian.com/australia-news/ng-interactive/2026/dec/04/victoria-election-results-2026-victorian-who-won-vic-state-poll-latest-votes-count-map-seats-upper-house
-  Use our 2026 Victoria state election live results tracker, map of electorates and upper house seats to stay up to date with the latest seat count in the Victorian election . Seat outcomes are…
 - What does Israel prefer about Eisenkot? He's not Netanyahu — ABC · 04 Dec · https://www.abc.net.au/news/2026-12-04/what-gadi-eisenkots-government-means-for-israel-war/107452950
   Gadi Eisenkot is on the brink of forming the next Israeli government, breaking Benjamin Netanyahu's run as longest-serving prime minister. But will underlying positions of Israel on core issues…
 - Bank boss backs negative gearing and capital gains changes in Labor budget — ABC · 04 Dec · https://www.abc.net.au/news/2026-12-04/matt-comyn-defends-tax-changes/107457992
@@ -166,19 +170,23 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Bill will also give minister powers to halt industrial action by public sector workers Get our daily political email , free app or daily news podcast Queensland parliament is set to limit public…
 - Jim Chalmers concedes federal Labor is on notice, but rejects calls for policy reset and gas tax — Guardian · 02 Dec · https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending
   Treasurer defends government reforms as national accounts figures show a slowing economy through the three months to September Get our daily political email , free app or daily news podcast The…
-- Chris Minns urges spending cuts as Labor reckons with Victoria election fallout — Guardian · 30 Nov · https://www.theguardian.com/australia-news/2026/nov/30/chris-minns-urges-albanese-government-to-cut-spending-amid-victoria-election-fallout
-  NSW premier says period of high inflation and high interest rates must be ‘as short as possible’, urging federal colleagues to stop obstructing business Get our daily political email , free app or…
-- Australians splurging on sport gambling despite cost-of-living crunch — ABC · 30 Nov · https://www.abc.net.au/news/2026-11-30/abs-household-spending-october-2026/107442638
-  Australians may be cutting back on spending in most areas, but consumers splashed out on gambling during recent sporting events.
-(+76 more not listed)
+(+71 more not listed)
 
 ## Other prominent general stories – one outlet
+- Trump vows to intervene in removal of John Wayne’s name from Orange county airport — Guardian +1 (BBC) · 05 Dec · https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county
+  Actor’s brash politics and racist views clashed with a more diverse region, but removal has galvanized Republicans in resistance Donald Trump has vowed to intervene in Orange county’s decision this…
+- Grace Tame calls resignations of ex-Murdoch media executive a ‘vindication’ after ‘looking to be raped’ comments — Guardian +1 (BBC) · 03 Dec · https://www.theguardian.com/australia-news/2026/dec/03/grace-tame-says-resignations-of-ex-murdoch-media-executive-a-vindication-after-looking-to-be-raped-comments-ntwnfb
+  Matt Handbury, nephew of Rupert Murdoch, resigns from Blueshyft and The Sydney Retreat after admitting comment was in ‘highly objectionable taste’ Get our breaking news email , free app or daily news…
 - Nvidia CEO Jensen Huang concedes AI chips being smuggled to China — ABC +1 (Guardian) · 03 Dec · https://www.abc.net.au/news/2026-12-03/nvidia-jensen-huang-china-risk-testimony-house-china-affair/107454714
   US officials who have grilled Nvidia CEO Jensen Huang in an 11-hour marathon of congressional hearings say he has conceded advanced AI computer chips are being smuggled to China.
-- School camp staffer fired after reports of inappropriate touching — ABC +1 (SMH) · 28 Nov · https://www.abc.net.au/news/2026-11-28/aussie-bush-camp-police/107438418
-  Police will attend a primary school on Monday to investigate a report of an adult inappropriately touching students at a popular school camp, north of Newcastle.
-- Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot — Guardian +1 (BBC) · 05 Dec · https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot
-  British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the Kremlin Andy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its…
+- Trump picks Mike Waltz as next White House press secretary — Guardian +1 (BBC) · 05 Dec · https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary
+  The US ambassador to the UN ‘has been outstanding at every level’, says Donald Trump in announcing new role Michael Waltz, the ⁠US ambassador ⁠to ​the ‌United Nations, ‌will be the next White House…
+- Teen who went missing off Rottnest on jet ski found safe — ABC +1 (SMH) · 05 Dec · https://www.abc.net.au/news/2026-12-05/rottnest-search-launched-for-teen-missing-on-jet-ski/107465722
+  A teenager who became lost while jet skiing off Perth's Rottnest Island is found safe by rescue crews after a large search.
+- China tunnel fire kills 26 people after dozens trapped — ABC +1 (BBC) · 05 Dec · https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778
+  A fire in a tunnel in southeastern China has killed 26 people, most of them on a bus trapped behind a burning truck, Chinese state media report.
+- Nvidia chief said 'don't recall, don't know' over 250 times in grilling — ABC +1 (BBC) · 05 Dec · https://www.abc.net.au/news/2026-12-05/nvidia-jensen-huang-could-not-recall-answers-hundreds-of-times/107465604
+  A nearly 300-page transcript of Nvidia chief executive Jensen Huang's private interview with US lawmakers has revealed his inability to recall key details of his sex scandal with an alleged Chinese…
 - German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv — Guardian +1 (BBC) · 03 Dec · https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine
   Orchestra member killed hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone damaged the German embassy in Kyiv and the Ukrainian National Opera building…
 - Syrian ex-general accused over chemical weapons use held in France — Guardian +1 (BBC) · 03 Dec · https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan
@@ -205,25 +213,17 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into space European leaders are to make a historic decision on whether to launch the continent’s first…
 - Who will reap the riches of the AI Gilded Age? — Guardian · 29 Nov · https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality
   It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario…
-- Senior minister warns of risk of more cyber-attacks amid DWP hack fallout — Guardian · 29 Nov · https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack
-  Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics…
 - Snowy Hydro warned government of ‘significant pressure’ on cost six months before blowout disclosed, inquiry told — Guardian · 30 Nov · https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost
   Submission to Snowy Hydro 2.0 inquiry says finance department officials knew of renewables project’s cost issues in March 2025 Get our daily political email , free app or daily news podcast Snowy…
-- Argentina fails to block UK-led oil drilling off Falkland Islands — Guardian · 28 Nov · https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal
-  International tribunal rules there does not appear to be basis for believing Buenos Aires has jurisdiction on islands Argentina’s attempt to block oil drilling off the Falkland Islands has been…
-- Woman ‘traumatised’ by Sainsbury’s shoplifting ban after staff facial recognition error — Guardian · 28 Nov · https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error
-  Monia Indge, 58, who has terminal cancer, escorted from supermarket after staff using FaceWatch technology misidentified her A woman with terminal cancer has been left “traumatised and violated”…
+- Senior minister warns of risk of more cyber-attacks amid DWP hack fallout — Guardian · 29 Nov · https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack
+  Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics…
+- Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says — Guardian · 28 Nov · https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike
+  MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City…
 - Wilson government needs to plug 500-megawatt power shortfall by mid-2029, energy market operator says — Guardian · 01 Dec · https://www.theguardian.com/environment/2026/dec/01/jess-wilson-coalition-victoria-energy-power-supply-shortage
   AEMO outlook shows Victoria will be hit by energy supply gaps a year earlier than expected, partly due to Snowy 2.0 delays Get our breaking news email , free app or daily news podcast The newly…
 - Energy market operator warns reliability at risk if renewable rollout runs over — ABC · 01 Dec · https://www.abc.net.au/news/2026-12-01/grid-boss-warns-of-reliability-as-coal-closures-escalate/107443724
   With multiple coal-fired power stations set to close in the next few years, Australia's Energy Market Operator warns reliability could be impacted by delays in the rollout of renewables.
-- Sydney man allegedly assaulted woman, rammed Audi in road rage incident — SMH · 30 Nov · https://www.smh.com.au/national/nsw/sydney-man-allegedly-assaulted-woman-rammed-audi-in-road-rage-incident-20261130-p61ia9.html?ref=rss
-  A driver allegedly punched a woman’s vehicle and grabbed her arm during a Sydney road rage incident before driving his Hyundai into the side of a third vehicle.
-- Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis — Guardian · 29 Nov · https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown
-  As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous…
-- Argentina's bid to stop Falklands oil drilling rejected — BBC · 28 Nov · https://www.bbc.co.uk/news/articles/c84gnq3qq9rno
-  A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.
-(+611 more not listed)
+(+610 more not listed)
 
 ## IT services (iTnews, CRN, ARN)
 - Synechron acquires Mantel for industry boost — ARN +1 (CRN) · 04 Dec · https://www.arnnet.com.au/article/4256498/synechron-acquires-mantel-for-industry-boost.html
@@ -346,9 +346,13 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Dell Technologies sales executive Pete Trizzino said there is “no question” that Dell’s supply chain prowess has made Dell a trusted and reliable partner to the channel.
 - Sophos CEO On Why The Push To Prevent AI Attacks May Be Fueling Outages — CRN · 01 Dec · https://www.crn.com.au/news-network/security/2026/sophos-ceo-on-why-the-push-to-prevent-ai-attacks-may-be-fuelling-outages
   The push to prepare for AI-powered cyberattacks may itself be contributing to the recent wave of technology outages—as businesses and governments have worked preemptively to patch systems and…
-(+16 more not listed)
+(+15 more not listed)
 
 ## Technology news (BBC, Guardian)
+- ‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US — Guardian · 05 Dec · https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences
+  Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions He had lost his black leather jacket but none of his…
+- Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows — Guardian · 05 Dec · https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released
+  Lawmakers release transcript of their questioning CEO on Nvidia’s business dealings and his affair with a woman suspected of being a Chinese spy Nvidia CEO Jensen Huang testified that he did not know…
 - ‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously — Guardian · 05 Dec · https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously
   Minister has persuaded Andy Burnham to engage with how the technology can reshape government Kanishka Narayan had just landed back in the UK after an exhausting three-day conference in Silicon Valley…
 - Last-minute scramble to inject more AI policies into Burnham’s 10-year plan — Guardian · 05 Dec · https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace
@@ -445,11 +449,7 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email , free app or daily news podcast Lauren’s six-year-old…
 - ‘All the pieces came together’: how Uruguay came to lead Latin America’s electric car boom — Guardian · 02 Dec · https://www.theguardian.com/global-development/2026/dec/01/uruguay-green-energy-ev-car-boom-industry-latin-america
   Even with a struggling economy and no auto industry, seven in 10 new cars in the country are electric. Green energy policies, tax breaks and a global oil shock made the sums add up Every week, Juan…
-- ‘Why are people’s bowels in an uproar?’ David Fincher defends using AI in The Further Mis-Adventures of Cliff Booth — Guardian · 02 Dec · https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth
-  Director insists that using artificial intelligence to adjust the appearance of Brad Pitt’s wig isn’t ‘hurting cinema’ and film-makers must embrace the new tech David Fincher has defended his use of…
-- AI experts to be embedded around England to link up public services — Guardian · 01 Dec · https://www.theguardian.com/technology/2026/dec/01/ai-experts-to-be-embedded-england-public-services
-  Government hands five towns £2.5m each to share data more quickly and better protect vulnerable people AI data scientists will be embedded around the country to design tools to join up health…
-(+15 more not listed)
+(+12 more not listed)
 
 ## Cars (CarExpert)
 - 2027 JMC Vigus price and specs — CarExpert · 05 Dec · https://www.carexpert.com.au/car-news/2027-jmc-vigus-price-and-specs
@@ -568,6 +568,10 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   If it seems like a sedan is axed from showrooms every few days then worry not, because there are plenty of new sedans still available Down Under.
 
 ## Science (Guardian, BBC)
+- From floods to wildfires, how El Niño is driving severe weather around the world — BBC · 05 Dec · https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo
+  The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.
+- Volunteers plant hundreds of wildflowers for bees — BBC · 05 Dec · https://www.bbc.co.uk/news/articles/cmzx93y7xkkyo
+  The aim is to create a wildflower meadow called Bourneside for pollinators such as bees.
 - 26.2 miles, 250 miles above Earth: Nasa astronaut to run marathon in space — Guardian · 05 Dec · https://www.theguardian.com/science/2026/dec/04/nasa-astronaut-marathon-space
   Anil Menon, who flew to international space station in July, to run St Jude Memphis marathon on station’s treadmill A Nasa astronaut is preparing to run Saturday’s St Jude Memphis marathon – while…
 - Reform deputy calls for transparency after zoo award — BBC · 05 Dec · https://www.bbc.co.uk/news/articles/c6x29095xnx0o
@@ -652,10 +656,6 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.
 - 'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines — BBC · 29 Nov · https://www.bbc.co.uk/news/articles/c9p83xpeegz8o
   Skye Neville was just 10 when she started campaigning against single-use plastic in comics.
-- Tribute to farmer who 'saved rare cattle breed' — BBC · 28 Nov · https://www.bbc.co.uk/news/articles/cv0l36eeky32o
-  Eric Freeman was a pioneering advocate for local rare breeds on his farm in Gloucestershire.
-- Viaduct gardens vision on show as group gets access — BBC · 28 Nov · https://www.bbc.co.uk/news/articles/cw4gnd2gkmzko
-  Plans to create five community garden spaces on a disused viaduct in Leamington have been published.
 
 ## Green economy (ABC, Guardian, Carbon Brief)
 - IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification — Carbon Brief · 05 Dec · https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification
@@ -695,6 +695,8 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
 
 ## Personal finance – stories mentioning Richard's holdings (any source above)
 Matched on: Adobe, Atlassian, Betashares, Vanguard, bitcoin. Many will also appear in sections above.
+- Why bitcoin and crypto are falling due to cybersecurity scare — ABC · 05 Dec · https://www.abc.net.au/news/2026-12-05/cybersecurity-risk-scares-bitcoin-cryptocurrencies-down/107465566
+  Bitcoin has dropped below $US50,000 for the first time in three years, along with other cryptocurrencies. Here is why computing and AI could pose a risk.
 - Bitcoin hits two-year low over AI encryption fears — BBC · 04 Dec · https://www.bbc.co.uk/news/articles/cw5y12262y5no
   Some of the world's biggest tech firms have urged organisations to update their encryption systems.
 - Bitcoin dips to lowest level in two years after encryption warnings stoke fear — Guardian · 04 Dec · https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings
@@ -711,37 +713,37 @@ Daily closes for each holding are in https://raw.githubusercontent.com/RKK76-GH/
 
 | Holding | Exchange | Currency | Last close | Closes held | Source | Status |
 |---|---|---|---|---|---|---|
-| ADBE Adobe | NASDAQ | USD | 217.81 on 2026-12-03 | 254 from 2025-12-01 | eodhd | OK |
-| TEAM Atlassian | NASDAQ | USD | 142.33 on 2026-12-03 | 254 from 2025-12-01 | eodhd | OK |
-| DRUG Betashares Global Healthcare ETF (Currency Hedged) | ASX | AUD | 9.75 on 2026-12-03 | 257 from 2025-12-01 | eodhd | OK |
-| HACK Betashares Global Cybersecurity ETF | ASX | AUD | 19.95 on 2026-12-03 | 257 from 2025-12-01 | eodhd | OK |
-| QBTC Betashares Bitcoin ETF | ASX | AUD | 17.28 on 2026-12-03 | 257 from 2025-12-01 | eodhd | OK |
-| VGS Vanguard MSCI Index International Shares ETF | ASX | AUD | 166.05 on 2026-12-03 | 257 from 2025-12-01 | eodhd | OK |
-| VISM Vanguard MSCI International Small Companies Index ETF | ASX | AUD | 77.34 on 2026-12-03 | 257 from 2025-12-01 | eodhd | OK |
+| ADBE Adobe | NASDAQ | USD | 218.6 on 2026-12-04 | 255 from 2025-12-01 | eodhd | OK |
+| TEAM Atlassian | NASDAQ | USD | 136.45 on 2026-12-04 | 255 from 2025-12-01 | eodhd | OK |
+| DRUG Betashares Global Healthcare ETF (Currency Hedged) | ASX | AUD | 9.71 on 2026-12-04 | 258 from 2025-12-01 | eodhd | OK |
+| HACK Betashares Global Cybersecurity ETF | ASX | AUD | 21.0 on 2026-12-04 | 258 from 2025-12-01 | eodhd | OK |
+| QBTC Betashares Bitcoin ETF | ASX | AUD | 15.25 on 2026-12-04 | 258 from 2025-12-01 | eodhd | OK |
+| VGS Vanguard MSCI Index International Shares ETF | ASX | AUD | 165.06 on 2026-12-04 | 258 from 2025-12-01 | eodhd | OK |
+| VISM Vanguard MSCI International Small Companies Index ETF | ASX | AUD | 77.5 on 2026-12-04 | 258 from 2025-12-01 | eodhd | OK |
 
 ## Source health
 
 | Source | Status | Last success (Sydney) | In feed last run | Address used |
 |---|---|---|---|---|
-| ABC News - Top Stories | OK | 05 Dec 11:54 | 25 | https://www.abc.net.au/news/feed/10719986/rss.xml |
-| SMH - Latest | OK | 05 Dec 11:54 | 20 | https://www.smh.com.au/rss/feed.xml |
-| Guardian - Australia | OK | 05 Dec 11:54 | 20 | https://www.theguardian.com/australia-news/rss |
-| Guardian - World | OK | 05 Dec 11:54 | 45 | https://www.theguardian.com/world/rss |
-| BBC - World | OK | 05 Dec 11:54 | 37 | https://feeds.bbci.co.uk/news/world/rss.xml |
-| iTnews | OK | 05 Dec 11:54 | 20 | https://www.itnews.com.au/rss/rss.ashx |
-| CRN Australia | OK (trial) | 05 Dec 11:54 | 130 | https://www.crn.com.au/rss.xml |
-| ARN | OK (trial) | 05 Dec 11:54 | 20 | https://www.arnnet.com.au/news/feed/ |
-| BBC - Technology | OK | 05 Dec 11:54 | 21 | https://feeds.bbci.co.uk/news/technology/rss.xml |
-| Guardian - Technology | OK | 05 Dec 11:54 | 36 | https://www.theguardian.com/technology/rss |
-| CarExpert | OK | 05 Dec 11:54 | 30 | https://www.carexpert.com.au/feed |
-| Guardian - Science | OK | 05 Dec 11:54 | 27 | https://www.theguardian.com/science/rss |
-| BBC - Science & Environment | OK | 05 Dec 11:54 | 42 | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml |
-| ABC - Climate change | OK | 05 Dec 11:54 | 25 | https://www.abc.net.au/news/feed/1450/rss.xml |
-| Guardian - Australia environment | OK | 05 Dec 11:54 | 43 | https://www.theguardian.com/au/environment/rss |
-| Guardian - Renewable energy | OK | 05 Dec 11:54 | 20 | https://www.theguardian.com/environment/renewableenergy/rss |
-| Carbon Brief | OK | 05 Dec 11:54 | 12 | https://www.carbonbrief.org/feed |
-| Loft For Words - QPR match reports | OK | 05 Dec 11:54 | 0 | https://www.fansnetwork.co.uk/football/queensparkrangers/news/ |
+| ABC News - Top Stories | OK | 05 Dec 21:38 | 25 | https://www.abc.net.au/news/feed/10719986/rss.xml |
+| SMH - Latest | OK | 05 Dec 21:38 | 20 | https://www.smh.com.au/rss/feed.xml |
+| Guardian - Australia | OK | 05 Dec 21:38 | 20 | https://www.theguardian.com/australia-news/rss |
+| Guardian - World | OK | 05 Dec 21:38 | 45 | https://www.theguardian.com/world/rss |
+| BBC - World | OK | 05 Dec 21:38 | 28 | https://feeds.bbci.co.uk/news/world/rss.xml |
+| iTnews | OK | 05 Dec 21:38 | 20 | https://www.itnews.com.au/rss/rss.ashx |
+| CRN Australia | OK (trial) | 05 Dec 21:38 | 130 | https://www.crn.com.au/rss.xml |
+| ARN | OK (trial) | 05 Dec 21:38 | 20 | https://www.arnnet.com.au/news/feed/ |
+| BBC - Technology | OK | 05 Dec 21:38 | 21 | https://feeds.bbci.co.uk/news/technology/rss.xml |
+| Guardian - Technology | OK | 05 Dec 21:38 | 36 | https://www.theguardian.com/technology/rss |
+| CarExpert | OK | 05 Dec 21:38 | 30 | https://www.carexpert.com.au/feed |
+| Guardian - Science | OK | 05 Dec 21:38 | 26 | https://www.theguardian.com/science/rss |
+| BBC - Science & Environment | OK | 05 Dec 21:38 | 42 | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml |
+| ABC - Climate change | OK | 05 Dec 21:38 | 25 | https://www.abc.net.au/news/feed/1450/rss.xml |
+| Guardian - Australia environment | OK | 05 Dec 21:38 | 43 | https://www.theguardian.com/au/environment/rss |
+| Guardian - Renewable energy | OK | 05 Dec 21:38 | 20 | https://www.theguardian.com/environment/renewableenergy/rss |
+| Carbon Brief | OK | 05 Dec 21:38 | 12 | https://www.carbonbrief.org/feed |
+| Loft For Words - QPR match reports | OK | 05 Dec 21:38 | 0 | https://www.fansnetwork.co.uk/football/queensparkrangers/news/ |
 | SEC filings - Adobe (ADBE) | Problem: SEC asks for a contact email: add one as sec_contact in sources.json (trial) | never |  |  |
 | SEC filings - Atlassian (TEAM) | Problem: SEC asks for a contact email: add one as sec_contact in sources.json (trial) | never |  |  |
 
-_Approximate reading cost of this digest: 30,311 tokens._
+_Approximate reading cost of this digest: 30,422 tokens._
