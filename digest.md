@@ -1,93 +1,93 @@
 # Weekly paper – story digest
 
-Updated Sat 12 Dec 2026, 20:29 Sydney time. Stories from 05 Dec to 12 Dec. 1133 stories held from 18 of 20 sources.
+Updated Sun 13 Dec 2026, 12:59 Sydney time. Stories from 06 Dec to 13 Dec. 1108 stories held from 18 of 20 sources.
 **Sources with problems:** SEC filings - Adobe (ADBE), SEC filings - Atlassian (TEAM) (details at the end).
 
 Format: headline — lead outlet (+ other outlets covering it) · date · link, then summary.
 
 ## Big stories – covered by two or more outlets (Australia and world)
 Ranked by number of outlets, then by how long they stayed in the feeds.
-- Less online bullying, sexual harassment of children after social media ban — ABC +3 (BBC, Guardian, SMH) · 08 Dec · https://www.abc.net.au/news/2026-12-08/social-media-ban-linked-to-lower-online-harms/107477334
-  Australian children are experiencing less online harm than before the social media ban but more complex types of abuse, such as sexual extortion or catfishing, persist.
-- Human remains found after suspected shark attack on NSW south coast — ABC +3 (BBC, Guardian, SMH) · 06 Dec · https://www.abc.net.au/news/2026-12-06/surfer-missing-after-shark-sighting/107466990
-  Emergency services were called to Handkerchief Beach at Narooma, south of Batemans Bay, this morning after reports a surfer had been attacked by a shark and had not resurfaced.
+- Despite a sluggish first year, Australia's social media ban is gaining fans — ABC +3 (BBC, Guardian, SMH) · 13 Dec · https://www.abc.net.au/news/2026-12-13/social-media-ban-anniversary-still-impactful-underwhelming/107489956
+  Data from the first year of Australia’s landmark youth social media ban is not particularly exciting, but there are glimmers of change, and countries around the world are joining the experiment.
+- Mass casualties feared as huge blast rips through Serbian explosives factory — ABC +3 (BBC, Guardian, SMH) · 12 Dec · https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070
+  At least one person has been killed and 700 injured after a blast ripped through an explosives factory in Serbia, prompting evacuations and fears of a mass casualty event.
 - 'Insane' Russian bus strikes leave 25 dead as general dies in Kyiv bombing — ABC +3 (BBC, Guardian, SMH) · 12 Dec · https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690
   A car bombing in central Kyiv has killed four people, including a senior Ukrainian military commander, a law enforcement official says, while Russian strikes on buses in a south-eastern Ukrainian…
 - AfD to lead Germany's first far-right state government since World War II — ABC +2 (BBC, Guardian) · 09 Dec · https://www.abc.net.au/news/2026-12-09/germany-afd-far-right-state-government-first-since-wwii/107477448
   The Alternative for Germany (AfD) party will form the country's first far-right state government since World War II, marking another setback for Chancellor Friedrich Merz and prompting protests.
-- Australian among eight hostages killed after militants siege Pakistan mine — ABC +2 (Guardian, SMH) · 06 Dec · https://www.abc.net.au/news/2026-12-06/australian-killed-in-pakistan-mine-terror-attack/107466834
-  Two Australians were among dozens of people taken hostage at a mining camp, DFAT has said.
-- Breaking: Fort Hood shooter Nidal Hasan executed by firing squad — ABC +2 (BBC, Guardian) · 06 Dec · https://www.abc.net.au/news/2026-12-06/foot-hood-shooter-nidal-hasan-executed-by-army-firing-squad/107466866
-  US Army spokesperson says a firing squad has executed Fort Hood gunman Nidal Hasan for a deadly 2009 shooting rampage, marking the first time the US military has put a soldier to death in 65 years.
 - Diana's 'revenge dress' sells for record $8.7 million at auction — ABC +2 (BBC, Guardian) · 10 Dec · https://www.abc.net.au/news/2026-12-10/diana-revenge-dress-record-auction/107482126
   The final sale price far surpassed the estimate Sotheby's expected the daring off-the-shoulder gown would fetch.
 - RBA board leaves cash rate on hold in unanimous decision — ABC +2 (Guardian, SMH) · 08 Dec · https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602
   The RBA has held interest rates steady as expected at 4.85 per cent, bringing reprieve from further mortgage pain to Australian households. The central bank board next meets in February.
 - Top Democratic senator Chuck Schumer announces 2028 retirement — ABC +2 (BBC, Guardian) · 07 Dec · https://www.abc.net.au/news/2026-12-07/us-senate-chuck-schumer-announces-2028-retirement/107468156
   The long-time senator says it's "time to pass the torch", less than a week after winning the majority leadership in the US Senate.
-- Subway security ramped up in NYC after fatal attack on chef — ABC +2 (BBC, Guardian) · 09 Dec · https://www.abc.net.au/news/2026-12-09/nypd-and-national-guard-increase-subway-presence-after-attack/107478294
-  New York City is deploying additional police officers and National Guard troops to the subway system after a fatal attack on 42-year-old chef Liang Jie Cai.
-- Man remanded in custody over alleged DV murder in Brisbane CBD — ABC +2 (Guardian, SMH) · 08 Dec · https://www.abc.net.au/news/2026-12-08/qld-domestic-violence-murder-court/107473796
-  Lim Pedro Molita is accused of seriously assaulting his partner Charlene Niaring, who later died in hospital. He is also facing a string of other domestic violence offences.
 - Belgian murderer escapes prison in daughter's clothing — ABC +2 (BBC, Guardian) · 08 Dec · https://www.abc.net.au/news/2026-12-08/belgian-woman-escapes-prison-swapped-places-with-daughter/107473710
   Police say Jessica Lancini walked out of the prison posing as her daughter, who was left behind in her place, after exchanging clothes in a private room.
-- Mass casualties feared as huge blast rips through Serbian explosives factory — ABC +2 (Guardian, SMH) · 12 Dec · https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070
-  At least one person has been killed and 700 injured after a blast ripped through an explosives factory in Serbia, prompting evacuations and fears of a mass casualty event.
+- Two people dead, three critical after Sydney music festival — ABC +2 (Guardian, SMH) · 13 Dec · https://www.abc.net.au/news/2026-12-13/nsw-two-die-three-critically-ill-epik-music-festival-/107493830
+  Two men are dead and three people are in critical condition after attending Epik music festival last night.
 - Andrew Tate charged with four child sex offences in UK relating to 15yo girl — ABC +2 (Guardian, SMH) · 10 Dec · https://www.abc.net.au/news/2026-12-10/andrew-tate-charged-with-four-child-sex-offences-in-uk/107482082
   Prosecutors are seeking to extradite the manosphere influencer from Miami to the UK, where he now faces a total of 46 criminal charges, including 10 counts of rape.
+- Baby boy delivered by C-section after mother killed in Israeli air strike — ABC +2 (BBC, Guardian) · 13 Dec · https://www.abc.net.au/news/2026-12-13/baby-born-c-section-in-gaza-after-mother-killed-in-israel-strike/107493866
+  An infant was delivered by emergency caesarean at a Gaza hospital overnight after the child's parents were killed in an Israeli air strike, according to a doctor at the hospital.
+- Man remanded in custody over alleged DV murder in Brisbane CBD — ABC +2 (Guardian, SMH) · 08 Dec · https://www.abc.net.au/news/2026-12-08/qld-domestic-violence-murder-court/107473796
+  Lim Pedro Molita is accused of seriously assaulting his partner Charlene Niaring, who later died in hospital. He is also facing a string of other domestic violence offences.
 - 9yo boy dies, girl critical after car drives off cliff in NSW Blue Mountains — ABC +2 (Guardian, SMH) · 07 Dec · https://www.abc.net.au/news/2026-12-07/nsw-car-drives-off-cliff-down-embankment-at-hawkesbury-heights/107471622
   A car with five passengers, including four children, drove off a cliff and down an embankment at a lookout in the NSW Blue Mountains.
 - Who is the 'anti-Netanyahu' set to become Israel's next prime minister? — ABC +2 (Guardian, SMH) · 07 Dec · https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-set-to-unseat-benjamin-netanyahu-/107469754
   Gadi Eisenkot is poised to become Israel's next leader, marking the end to Benjamin Netanyahu's decades-long dominance of Israeli politics. But how different are the two men and what could his rise…
 - Elon Musk’s Tesla and SpaceX end merger talks — Guardian +1 (BBC) · 08 Dec · https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks
   Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ Business live – latest updates The billionaire Elon Musk’s Tesla and SpaceX ventures have…
-- British spy chief warns AI could have 'catastrophic risks' — ABC +1 (Guardian) · 06 Dec · https://www.abc.net.au/news/2026-12-06/british-spy-chief-blaise-metreweli-warns-of-ai-risks/107467186
-  The chief of MI6 says the world must prepare for a period of "broad, complex cyber disruption", warning AI threatens to undermine global defences if development is left unchecked.
 - Woolworths CEO says no timeframe for when services will be back online — ABC +1 (Guardian) · 09 Dec · https://www.abc.net.au/news/2026-12-09/woolworths-ceo-amanda-bardwell-fronts-media-on-cyber-incidents/107480740
   Amanda Bardwell says there is no timeframe for when the retail giant's online services will be restored, apologising to customers over the latest cyber incidents causing massive disruption to its…
 - As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? — Guardian +1 (BBC) · 10 Dec · https://www.theguardian.com/technology/2026/dec/10/australia-cyber-attack-woolworths-auspost-explained
   Businesses from Woolworths to Australia Post are battling hacks. Here’s everything we know about how and why this is happening At least 14 Australian companies caught up in cyber-attacks as…
 - Two teens charged with murder over killing of chef in New York subway — Guardian +1 (BBC) · 08 Dec · https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas
   Death of Liang Jie Cai has set off protests against what officials and political leaders are calling anti-Asian violence Two teens were indicted Monday for the murder of Liang Jie Cai “Jacky”, a…
+- Federal Court rejects challenges to Woodside gas project — ABC +1 (SMH) · 11 Dec · https://www.abc.net.au/news/2026-12-11/court-dismisses-woodside-north-west-shelf-gas-project-challenges/107486456
+  Australian oil and gas giant Woodside's plans to extend the life of the country's biggest gas project until 2070 clear a major legal hurdle following a Federal Court ruling.
 - Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese — Guardian +1 (BBC) · 08 Dec · https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese
   Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her…
 - Live: Returned traveller from Congo tested for Ebola in NSW — ABC +1 (SMH) · 07 Dec · https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576
   A person is being tested for Ebola after arriving in New South Wales from the Democratic Republic of Congo, with the state's chief health officer describing the risk to the public as negligible.
-- Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu — Guardian +1 (BBC) · 11 Dec · https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu
-  New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national…
-- Federal Court rejects challenges to Woodside gas project — ABC +1 (SMH) · 11 Dec · https://www.abc.net.au/news/2026-12-11/court-dismisses-woodside-north-west-shelf-gas-project-challenges/107486456
-  Australian oil and gas giant Woodside's plans to extend the life of the country's biggest gas project until 2070 clear a major legal hurdle following a Federal Court ruling.
-- Nvidia chief Jensen Huang cuts yearly pay to $1 — ABC +1 (BBC) · 10 Dec · https://www.abc.net.au/news/2026-12-10/nvidia-ceo-jensen-huang-salary-cut-to-one-dollar-a-year/107483026
-  The Nvidia chief executive agreed to cut his pay to $1 a year in order to return as leader of the AI chip company.
-- Australian man accused of murdering Thai teenager to take stand after chaotic day in court — Guardian +1 (SMH) · 09 Dec · https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb
-  Simon Peter Carman appeared confused as he faced court accused of murdering Tunchanok Donhomla, 17, and stuffing her body in a suitcase Get our breaking news email , free app or daily news podcast…
 - Colombia president says his helicopter targeted in drone attack — Guardian +1 (BBC) · 10 Dec · https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack
   One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter…
+- Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu — Guardian +1 (BBC) · 11 Dec · https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu
+  New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national…
 - Australia Post hack exposes data of 5 million Australians — ABC +1 (BBC) · 08 Dec · https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284
   Australia Post suffered a hack that exposed the personal information of more than 5 million Australians, but says its operations have not been affected.
 - Military joins search for escaped tiger that has closed Indian villages — ABC +1 (BBC) · 09 Dec · https://www.abc.net.au/news/2026-12-09/tiger-at-large-in-indian-city-forest/107481790
   The 12-year-old male tiger, which has previously killed two people, escaped from a wildlife rescue centre.
+- Nvidia chief Jensen Huang cuts yearly pay to $1 — ABC +1 (BBC) · 10 Dec · https://www.abc.net.au/news/2026-12-10/nvidia-ceo-jensen-huang-salary-cut-to-one-dollar-a-year/107483026
+  The Nvidia chief executive agreed to cut his pay to $1 a year in order to return as leader of the AI chip company.
+- Australian man accused of murdering Thai teenager to take stand after chaotic day in court — Guardian +1 (SMH) · 09 Dec · https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb
+  Simon Peter Carman appeared confused as he faced court accused of murdering Tunchanok Donhomla, 17, and stuffing her body in a suitcase Get our breaking news email , free app or daily news podcast…
+- Community mourns shark attack death of 22-year-old surfer — ABC +1 (BBC) · 07 Dec · https://www.abc.net.au/news/2026-12-07/narooma-shark-attack-death-phillip-davies-mourned/107469872
+  An outpouring of grief for follows the death of Phillip Davies, who was attacked by a shark at Narooma on the weekend.
+- US House approves stopgap funding measure to avert government shutdown — Guardian +1 (BBC) · 10 Dec · https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill
+  Senate failed to advance its year-end omnibus bill after four Republicans joined Democrats in opposing the legislation The US House of Representatives on Wednesday approved a stopgap funding measure…
+- Eritrea condemns UK’s visa ban after clash over migrant returns — Guardian +1 (BBC) · 11 Dec · https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns
+  Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African…
+- Live: Government holds emergency meeting with supermarkets after cyber attacks — ABC +1 (Guardian) · 09 Dec · https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880
+  Tony Burke has convened an emergency meeting with supermarket retailers following a cyber attack on Woolworths. Follow live.
 - Alexandria Ocasio-Cortez announces 2028 run for Senate — ABC +1 (BBC) · 09 Dec · https://www.abc.net.au/news/2026-12-09/alexandria-ocasio-cortez-announces-run-for-senate/107477566
   The 37-year-old will run in New York Senator Chuck Schumer's seat after he announced he would not seek re-election.
 - Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader — Guardian +1 (SMH) · 07 Dec · https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb
   Liberal senator defamed Central Land Council chief executive Les Turner in a media release Get our daily political email , free app or daily news podcast The Liberal senator Jacinta Nampijinpa Price…
 - What the potential Ebola case in NSW means for Australia — ABC +1 (Guardian) · 07 Dec · https://www.abc.net.au/news/2026-12-07/what-is-ebola-explainer-amid-potential-case-in-nsw/107468578
   NSW Health says a man is being transported to the NSW Biocontainment Centre in Westmead after authorities could not rule out Ebola.
-- US House approves stopgap funding measure to avert government shutdown — Guardian +1 (BBC) · 10 Dec · https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill
-  Senate failed to advance its year-end omnibus bill after four Republicans joined Democrats in opposing the legislation The US House of Representatives on Wednesday approved a stopgap funding measure…
-- Live: Government holds emergency meeting with supermarkets after cyber attacks — ABC +1 (Guardian) · 09 Dec · https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880
-  Tony Burke has convened an emergency meeting with supermarket retailers following a cyber attack on Woolworths. Follow live.
+- One person dead and another injured in ‘targeted attack’ on Milwaukee mosque — Guardian +1 (BBC) · 12 Dec · https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center
+  Police say 19-year-old man wearing ballistic armor with a swastika on it carried out the attack and was later shot by an armed individual One person was killed and another wounded after being shot on…
+- Punch the abandoned baby monkey dies, Japanese zoo says — ABC +1 (BBC) · 11 Dec · https://www.abc.net.au/news/2026-12-11/punch-the-baby-monkey-dies-japan-ichikawa-zoo-says/107491490
+  The Japanese macaque had become an international sensation this year as he was rarely seen without a stuffed orangutan toy.
+- Subway security ramped up in NYC after fatal attack on chef — ABC +1 (BBC) · 09 Dec · https://www.abc.net.au/news/2026-12-09/nypd-and-national-guard-increase-subway-presence-after-attack/107478294
+  New York City is deploying additional police officers and National Guard troops to the subway system after a fatal attack on 42-year-old chef Liang Jie Cai.
 - Commonwealth urged to intervene amid highest deaths in custody on record — ABC +1 (BBC) · 07 Dec · https://www.abc.net.au/news/2026-12-07/australia-highest-number-of-deaths-in-custody-on-record/107469606
   Australia logs its highest number of deaths in custody on record, with First Nations people over-represented.
 - Racism inquiry calls for truth-telling and action on violent extremism — ABC +1 (Guardian) · 08 Dec · https://www.abc.net.au/news/2026-12-08/racism-inquiry-calls-for-national-truth-telling-process/107473246
   A federal inquiry into racism against First Peoples has called for a truth-telling process, stronger action to combat online hate and rising extremism threats and strategies to address racism in…
 - Hamas armed wing leader killed in Israeli strike on Gaza — ABC +1 (BBC) · 07 Dec · https://www.abc.net.au/news/2026-12-07/israeli-military-kills-hamas-senior-leader-nafez-sbeih/107468408
   Palestinian officials say six people including two children are dead after the strike on a Gaza City apartment building, where Israel's military says Nafez Sbeih was located.
-- Jensen Huang's Senate grilling may be just a preview for what big tech has coming — BBC +1 (SMH) · 06 Dec · https://www.bbc.co.uk/news/articles/cmlywz07290po
-  Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking
-- Eritrea condemns UK’s visa ban after clash over migrant returns — Guardian +1 (BBC) · 11 Dec · https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns
-  Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African…
-(+23 more not listed)
+(+25 more not listed)
 
 ## Australian politics and economy – other candidates
 - Iran declares one-day shutdown as war strains energy supplies — ABC +1 (Guardian) · 10 Dec · https://www.abc.net.au/news/2026-12-10/iran-declares-government-shutdown-as-middle-east-war-rages-on/107481876
@@ -110,20 +110,16 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   The government is considering whether to pursue what would be one of the world's most aggressive emissions policies for cars, as a review begins into the future of the government's fuel efficiency…
 - Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance — Guardian · 06 Dec · https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb
   Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast…
-- Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout — Guardian · 06 Dec · https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout
-  Prime minister says ‘best to ignore’ leadership commentary, while Jim Chalmers flags 100 ‘different savings’ in Friday’s mid-year economic update Get our daily political email , free app or daily…
 - Australian attorney general’s department hit by cyber-attack as Woolworths remains offline — Guardian · 11 Dec · https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline
   Treasurer says attacks across Australia are coming ‘all at once’ but ‘not necessarily from the same place’ LIVE: Australia cyber-attacks –latest news and updates Get our breaking news email , free…
 - ‘Renting is impossible’: retirees feel the squeeze as super lags behind rent hikes — Guardian · 09 Dec · https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing
   Retired renters need almost four times as much superannuation as homeowners, with the problem likely to worsen as home ownership falls Get our breaking news email , free app or daily news podcast A…
-- Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says — Guardian · 06 Dec · https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb
-  Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our breaking news email , free app or daily news podcast…
 - Hold the festive cheer on the RBA’s interest rates decision. There’s more work to be done to tackle inflation — Guardian · 08 Dec · https://www.theguardian.com/australia-news/2026/dec/08/hold-the-festive-cheer-on-the-rbas-interest-rates-decision-theres-more-work-to-be-done-to-tackle-inflation
   Three things we learned from the Reserve Bank of Australia’s decision to hold rates at 4.85% Get our daily political email , free app or daily news podcast In case you were thinking of breaking out…
 - Scott Reef gas proposal a ‘litmus test’ for Albanese government’s environmental protections, Labor MPs say — Guardian · 08 Dec · https://www.theguardian.com/australia-news/2026/dec/08/scott-reef-gas-decision-albanese-gov-woodside-browse-kimberley-wa-environment
   Murray Watt expected to make a decision on Woodside’s Browse gas development, off WA’s Kimberley coast, next year Get our daily political email , free app or daily news podcast Labor MPs are warning…
-- On opposite sides of the world, two elections show how the right rose to power — ABC · 06 Dec · https://www.abc.net.au/news/2026-12-06/spain-victoria-election-preferences-right-wing/107463066
-  Both Victoria's state election and Spain's presidential one paint a picture of the right's rise in popularity, and how small details like preferences can make all the difference when it comes to…
+- Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues — Guardian · 13 Dec · https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues
+  ‘Humans must remain in control of artificial intelligence’, Anthony Albanese says as he lands in Miami for the G20 and prepares to meet AI companies Get our breaking news email , free app or daily…
 - Jim Chalmers announces Myefo budget cuts to infrastructure, NDIS and home battery programs as part of $13bn in savings — Guardian · 11 Dec · https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings
   Treasurer says fighting inflation is ‘primary focus’ as he unveils austere midyear budget that prioritises cuts over additional cost of living assistance Myefo 2026 live updates Get our daily…
 - Extra half million Australians in ‘wellbeing poverty’ in 2026 as life satisfaction slumps — Guardian · 10 Dec · https://www.theguardian.com/australia-news/2026/dec/10/extra-half-million-australians-in-wellbeing-poverty-in-2026-as-life-satisfaction-slumps
@@ -150,31 +146,35 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   The Reserve Bank is meeting on Monday and Tuesday to discuss inflation. But opinions are divided on the best way forward for Australia’s economy.
 - Labor feared One Nation, but the bigger worry is on its left — ABC · 07 Dec · https://www.abc.net.au/news/2026-12-07/greens-election-result-labor-threat-from-left/107467814
   The results of the Victorian election have suddenly shown Labor hardheads that polarisation is coming for them.
-- PM says it is 'in the country's interests' for him to remain as leader — ABC · 06 Dec · https://www.abc.net.au/news/2026-12-06/prime-minister-anthony-albanese-to-contest-2028-election/107467048
-  The prime minister defends his government's performance after a difficult year that saw its popularity slide in published opinion polls, saying he took "lessons" from state Labor's heavy defeat in…
-- ‘It’s a bit like a social experiment’: the women turning to share-housing as a solution to the affordability crisis — Guardian · 06 Dec · https://www.theguardian.com/australia-news/2026/dec/06/its-a-bit-like-a-social-experiment-the-women-turning-to-share-housing-as-a-solution-to-the-affordability-crisis
-  With rents soaring in Australia, a number of services have sprung up to help women match with house mates and share the burden Alicja Zalega was working part-time at Castlemaine hospital and living…
-- Fear an explosion on the economic fringe could hit economy — ABC · 06 Dec · https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292
-  In a heavily redacted 153-page document obtained by the ABC, the Reserve Bank has highlighted its concerns about threats posed by private credit.
+- PM to shirtfront tech bosses about AI chaos ahead of Trump-dominated talks — SMH · 13 Dec · https://www.smh.com.au/politics/federal/pm-to-shirtfront-tech-bosses-about-ai-chaos-ahead-of-trump-dominated-talks-20261213-p61m0q.html?ref=rss
+  Albanese has placed the wave of cyberattacks on Woolworths, Australia Post and others at the top of his agenda for the two-day Miami summit alongside “global inflation”.
+- PM demands AI companies help solve hacking wave ahead of G20 — ABC · 13 Dec · https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938
+  Anthony Albanese has demanded US artificial intelligence companies "be a solution, not an accelerant" to the unprecedented wave of cyber attacks hitting governments and businesses globally, as he…
+- State government again refuses to release taxpayer-funded market research — ABC · 13 Dec · https://www.abc.net.au/news/2026-12-13/qld-government-secret-market-research/107489996
+  David Crisafulli has again refused to release the results of taxpayer-funded market research, after criticising former premier Annastacia Palaszczuk's decision to hide similar insights from voters.
+- The Bondi attack called for a moment of political unity – instead we got a year of bitter division — Guardian · 13 Dec · https://www.theguardian.com/australia-news/2026/dec/13/bondi-anniversary-terror-attack-changed-australian-politics-ntwnfb
+  Terror attack changed the face of Australian politics, damaging Anthony Albanese’s reputation and supercharging the rise of Pauline Hanson Get our daily political email , free app or daily news…
+- AOC picks the Senate over the White House. What now for Democrats? — ABC · 13 Dec · https://www.abc.net.au/news/2026-12-13/aoc-senate-what-now-for-democrats/107484262
+  The announcement that Alexandria Ocasio-Cortez will run for the Senate has blown the competition for Democratic presidential candidate wide open. So who will lead the party into 2028?
+- Youngest-ever MP to enter parliament after surprise Greens win — ABC · 12 Dec · https://www.abc.net.au/news/2026-12-12/liberals-win-sunbury-victoria-election/107493222
+  The Greens have won the seat of Broadmeadows, leaving Labor with just three seats in Victoria's next Legislative Assembly.
 - David Jones confirms customer data hack — SMH · 12 Dec · https://www.smh.com.au/national/david-jones-confirms-customer-data-hack-20261212-p61lys.html?ref=rss
   The personal data of thousands of David Jones customers has been exposed to hackers, with the Prime Minister to meet top AI bosses on the cybersecurity crisis.
 - One Nation lands second seat in Victorian Parliament with win in Eureka — ABC · 12 Dec · https://www.abc.net.au/news/2026-12-12/victorian-election-one-nation-wins-second-seat/107492744
   The full distribution of preferences reveals business owner and mortgage broker Paul Ballinger has won Eureka with 57.2 per cent of the vote after preferences.
-- My bank manager laughed at the idea of giving me a new mortgage. Here’s how I finally got the green light — SMH · 12 Dec · https://www.smh.com.au/national/my-bank-manager-laughed-at-the-idea-of-giving-me-a-new-mortgage-here-s-how-i-finally-got-the-green-light-20261212-p61fpy.html?ref=rss
-  For more than a decade, job insecurity, a modest income and single parenting kept Erin O’Dwyer from qualifying for a mortgage. Until, one day, she had the last laugh.
-- Israel now has a new leader, but how much will actually be different? — ABC · 12 Dec · https://www.abc.net.au/news/2026-12-12/eisenkot-restore-trust-new-leader-israel/107488674
-  Israel's new Prime Minister, Gadi Eisenkot, has grand ambitions to restore trust in the government and improve the country's standing internationally. But the path ahead will not be a straightforward…
 - Mid-year budget shows how much our society has changed — ABC · 12 Dec · https://www.abc.net.au/news/2026-12-12/myefo-economy-recession-inflation-government-spending/107491006
   The mid-year budget update was a fizzer rather than an inflation destroyer. But it probably isn't making matters worse.
+- Israel now has a new leader, but how much will actually be different? — ABC · 12 Dec · https://www.abc.net.au/news/2026-12-12/eisenkot-restore-trust-new-leader-israel/107488674
+  Israel's new Prime Minister, Gadi Eisenkot, has grand ambitions to restore trust in the government and improve the country's standing internationally. But the path ahead will not be a straightforward…
+- My bank manager laughed at the idea of giving me a new mortgage. Here’s how I finally got the green light — SMH · 12 Dec · https://www.smh.com.au/national/my-bank-manager-laughed-at-the-idea-of-giving-me-a-new-mortgage-here-s-how-i-finally-got-the-green-light-20261212-p61fpy.html?ref=rss
+  For more than a decade, job insecurity, a modest income and single parenting kept Erin O’Dwyer from qualifying for a mortgage. Until, one day, she had the last laugh.
 - Liberals claim Essendon and Ivanhoe as final Victorian lower house results roll in — ABC · 11 Dec · https://www.abc.net.au/news/2026-12-11/victorian-election-2026-electorate-results-broadmeadows-essendon/107485108
   Essendon and Ivanhoe have been won by the Liberal Party for the first time since the 1990s, adding to the Wilson government's sizeable majority.
-- No time to read the mid-year budget's 322 pages? Here's the short version — ABC · 11 Dec · https://www.abc.net.au/news/2026-12-11/myefo-mid-year-budget-federal-government-jim-chalmers-ndis/107488432
-  There was no significant cost of living relief in the mid-year budget. So what was actually in it?
-(+51 more not listed)
+(+47 more not listed)
 
 ## Other prominent general stories – one outlet
-- Punch the abandoned baby monkey dies, Japanese zoo says — ABC +1 (BBC) · 11 Dec · https://www.abc.net.au/news/2026-12-11/punch-the-baby-monkey-dies-japan-ichikawa-zoo-says/107491490
-  The Japanese macaque had become an international sensation this year as he was rarely seen without a stuffed orangutan toy.
+- Lawyer says there’s no evidence New York chef’s subway killing was a hate crime — Guardian +1 (BBC) · 09 Dec · https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence
+  ‘I don’t think we could ever truly know what was in the minds’ of teens charged in fatal beating, says lawyer for family of Jacky Jie Cai Liang A lawyer for the family of Jacky Jie Cai Liang , the…
 - CFMEU official wiped mobile phone after police raid, Victorian inquiry hears — ABC +1 (Guardian) · 10 Dec · https://www.abc.net.au/news/2026-12-10/big-build-inquiry-cfmeu-joe-myles-wiped-phone-police-raid/107484962
   Victoria's Big Build royal commission hears a senior CFMEU figure wiped his phone before he returned home to his panicked wife, as police raided their Melbourne home.
 - Israeli ultra-Orthodox party gives support to Netanyahu rival Eisenkot — ABC +1 (Guardian) · 10 Dec · https://www.abc.net.au/news/2026-12-10/gadi-eisenkot-united-torah-party/107452056
@@ -189,10 +189,12 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   The data accessed by hackers on Friday has been listed for sale on the dark web for a price between $US100,000 and $US200,000.
 - Eisenkot says he can form new Israeli government — ABC +1 (BBC) · 07 Dec · https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-says-he-can-form-israeli-government/107467730
   Benjamin Netanyahu's main rival for the Israeli prime ministership, Gadi Eisenkot, declares that he has succeeded in forming a new government.
+- Belgian prime minister resigns after failure to agree cost-cutting budget — Guardian +1 (BBC) · 13 Dec · https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget
+  Bart De Wever’s five-party coalition was unable to reach a deal on austerity savings The Belgian prime minister, Bart De Wever, has resigned and expressed “profound” disappointment after his…
+- Catalan separatist leader returns to Spain after nine years in exile — Guardian +1 (BBC) · 13 Dec · https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
+  Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, the leader of Catalonia’s failed attempt at independence in 2017…
 - Swastika-clad attacker kills one at US Islamic centre — ABC +1 (SMH) · 12 Dec · https://www.abc.net.au/news/2026-12-12/two-dead-suspected-attacker-islamic-dawa-center-milwaukee-us/107492316
   Milwaukee police said the shooter was wearing ballistic armour with a swastika on it.
-- One person dead and another injured in ‘targeted attack’ on Milwaukee mosque — Guardian +1 (BBC) · 12 Dec · https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center
-  Police say 19-year-old man wearing ballistic armor with a swastika on it carried out the attack and was later shot by an armed individual One person was killed and another wounded after being shot on…
 - Ten years in jail for police officer whose then-wife 'feared for her life' — ABC +1 (SMH) · 11 Dec · https://www.abc.net.au/news/2026-12-11/nsw-police-prosecutor-sentenced-for-assaulting-then-wife/107489388
   The judge reads part of a victim impact statement where the woman says the abuse has fundamentally changed her sense of safety and the course of her life, as well as the lives of her children.
 - US House backs resolution seeking to end Iran war — ABC +1 (Guardian) · 11 Dec · https://www.abc.net.au/news/2026-12-11/us-house-of-reps-approves-effort-to-stop-iran-war/107488150
@@ -205,25 +207,23 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Axios reported Patel met with Russia’s Federal Security Service director Alexander Bortnikov, according to sources The FBI director, Kash Patel, made an unannounced visit to Moscow on Sunday…
 - Hackers demand Monash IVF pay ransom by Sunday or patient data be released — ABC +1 (SMH) · 10 Dec · https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078
   A new hacking group claiming to have stolen the personal details of more than 18,000 Monash IVF clients has threatened to publish them on Sunday unless a ransom is paid.
+- Man charged with murder after allegedly assaulting partner in Brisbane CBD — ABC +1 (SMH) · 07 Dec · https://www.abc.net.au/news/2026-12-07/qld-man-charged-with-dv-murder-brisbane-cbd/107471566
+  The man was charged with murder, assault occasioning bodily harm, choking, suffocation or strangulation and deprivation of liberty as domestic violence offences.
 - Alan Jones had sexual interest in younger men and acted on it, court told — ABC +1 (SMH) · 07 Dec · https://www.abc.net.au/news/2026-12-07/nsw-alan-jones-court-trial-closing-submissions-begin/107470570
   The former radio broadcaster's mammoth trial is in its final stages, with about four days' worth of closing submissions.
 - Deep cuts to home battery program could affect 430,000 Australian households, modelling shows — Guardian · 07 Dec · https://www.theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget
   Even 25% cut to rebate could reduce uptake by 123,000 homes over next 10 years, reducing their opportunity to lower energy bills, renewable groups warn Sign up for climate and environment editor Adam…
 - Why this super El Niño is raising new questions about our changing climate — BBC · 10 Dec · https://www.bbc.co.uk/news/articles/cv36g2y2pl0po
   A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?
-- ‘Unified across the political spectrum’: protesters march in London to demand AI regulation — Guardian · 06 Dec · https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation
-  Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual…
 - Toxic emissions: Australia’s pollution monitoring system ‘no longer fit for purpose’ — Guardian · 07 Dec · https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose
   Exclusive : Benzene is a known carcinogen associated with leukaemia and other blood cancers, for which the World Health Organization states ‘no safe level of exposure can be recommended’ Get our…
 - Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora — Guardian · 07 Dec · https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk
   People who remarry after divorcing abroad could face prosecution in India if their divorce is not recognised under Indian law Arjun* has been married to his second wife for longer than he even knew…
-- Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official — Guardian · 06 Dec · https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece
-  More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts…
 - UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling — Guardian · 06 Dec · https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling
   Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coup The UK’s prosecution of Myanmar’s ousted…
-- Anthropic and OpenAI say they are speeding up implementation of AI safeguards — Guardian · 06 Dec · https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards
-  The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially…
-(+647 more not listed)
+- Elephant grave offers rare glimpse into life of early humans — BBC · 10 Dec · https://www.bbc.co.uk/news/articles/cr8943k4890lo
+  The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.
+(+628 more not listed)
 
 ## IT services (iTnews, CRN, ARN)
 - NemesIIS' Vulnerability Threat: Here’s What To Know — CRN · 12 Dec · https://www.crn.com.au/news-network/security/2026/nemesiis-vulnerability-threat-here-s-what-to-know
@@ -349,6 +349,14 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
 (+11 more not listed)
 
 ## Technology news (BBC, Guardian)
+- What did China get out of the Jensen Huang affair? The looming questions that need answers — Guardian · 12 Dec · https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry
+  Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusive Nvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on…
+- Silent deliveries and sodden packages: tales from Britain’s parcel frontline — Guardian · 12 Dec · https://www.theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline
+  As the regulator Ofcom considers taking action to protect customers, readers reveal their battles with courier companies Diana has spent years taking in parcels that are not hers. Delivered by…
+- Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks — Guardian · 12 Dec · https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks
+  Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which…
+- Britain’s ultra-Orthodox Jews attempting to bridge growing gap with digital world — Guardian · 12 Dec · https://www.theguardian.com/world/2026/dec/12/britains-ultra-orthodox-jews-attempting-to-bridge-growing-gap-with-digital-world
+  Families who limit their internet use for religious reasons are seeking help to deal with cost of living crisis and access essential services In a few square miles of one of England’s fastest-growing…
 - Jensen Huang was unsure if he had security clearance. How is that possible? — BBC · 12 Dec · https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo
   The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.
 - Harry, Meghan and ex-PMs' passports appear to have been exposed in breach — BBC · 12 Dec · https://www.bbc.co.uk/news/articles/c3n0lvylpgevo
@@ -441,17 +449,17 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Jazzy jingles, kinetic controls, chaos for French-speakers … as Nintendo’s most playful console turns 20, its competitors, marketers and appreciators reflect on what made it special I vividly…
 - OpenAI claims breakthrough on century-old mathematics question — Guardian · 08 Dec · https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough
   The tech company claimed to have disproven the smooth four-dimensional Poincaré conjecture, the latest in a series of advances in theoretical math via AI’s assistance OpenAI claims to have made…
-- ‘A space of open browser windows’: the Whitney pays tribute to internet art — Guardian · 08 Dec · https://www.theguardian.com/artanddesign/2026/dec/08/the-whitney-internet-art-exhibition
-  A new exhibition shares work from artists who have found inventive ways to create using the internet from webcam feeds to TikTok influencer videos In the late 90s, internet art was becoming more…
-- Sonos Beam Ultra review: the best compact soundbar for a serious TV upgrade — Guardian · 08 Dec · https://www.theguardian.com/technology/2026/dec/08/sonos-beam-ultra-review-best-compact-soundbar-tv-upgrade
-  New bar packs nine speakers into small footprint for crystal clear dialogue, quality music, surpringly powerful bass and all the Dolby Atmos trimmings Sonos’s latest soundbar squeezes nine speakers…
-- ‘British FBI’ may fall outside freedom of information laws, rights groups warn — Guardian · 08 Dec · https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups
-  The planned National Police Service will oversee counter-terrorism policing and the use of AI to identify suspects A planned national police body with sweeping powers over counter-terrorism and…
-- 'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy — BBC · 08 Dec · https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo
-  Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.
-(+10 more not listed)
+(+9 more not listed)
 
 ## Cars (CarExpert)
+- The oldest new cars and SUVs on sale in Australia — CarExpert · 13 Dec · https://www.carexpert.com.au/car-news/the-oldest-new-cars-and-suvs-on-sale-in-australia
+  Some new cars are newer than others, as proven by these 10 stalwarts of Aussie showrooms.
+- 2027 Mercedes-AMG GT 4-Door Coupe price and specs — CarExpert · 10 Dec · https://www.carexpert.com.au/car-news/2027-mercedes-amg-gt-4-door-coupe-price-and-specs
+  Mercedes-AMG's new, electric-only GT liftback arrives here early next year, in hot GT53 and even hotter GT63 variants.
+- Ford Frontline: Back-to-basics ute won't be heading to Australia — CarExpert · 13 Dec · https://www.carexpert.com.au/car-news/ford-frontline-back-to-basics-ute-wont-be-heading-to-australia
+  Ford has confirmed the name of its new low-cost ute, and all signs point to it being a rebadged JMC Vigus.
+- 2027 Mercedes-Benz Vito review — CarExpert · 13 Dec · https://www.carexpert.com.au/car-reviews/2027-mercedes-benz-vito-review
+  Mercedes-Benz has given its Vito van a birthday, but the celebrations are short-lived if you want to get involved.
 - 2027 Chery Tiggo 4 price and specs: Small SUV gets another facelift — CarExpert · 12 Dec · https://www.carexpert.com.au/car-news/2027-chery-tiggo-4-price-and-specs-small-suv-gets-another-facelift
   The Chery Tiggo 4 has received another mild facelift, with tweaks to not only its styling but also pricing and standard equipment.
 - Maserati Tridente concept previews new design language, could enter production — CarExpert · 12 Dec · https://www.carexpert.com.au/car-news/maserati-tridente-concept-previews-new-design-language-could-enter-production
@@ -488,8 +496,6 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Audi has launched a new app that will allow you to connect to Microsoft Teams calls and draft emails while you drive – but just in Europe, for now.
 - Mini Cooper SE and Aceman SE recalled — CarExpert · 10 Dec · https://www.carexpert.com.au/car-news/mini-cooper-se-and-aceman-se-recalled
   The British small-car brand is recalling its electric Cooper and Aceman hatchbacks due to the potential for their rear-vision mirrors to fall off.
-- 2027 Mercedes-AMG GT 4-Door Coupe price and specs — CarExpert · 10 Dec · https://www.carexpert.com.au/car-news/2027-mercedes-amg-gt-4-door-coupe-price-and-specs
-  Mercedes-AMG's new, electric-only GT liftback arrives here early next year, in hot GT53 and even hotter GT63 variants.
 - Toyota RAV4 and Mitsubishi Pajero, ASX VR-e awarded five-star ANCAP ratings — CarExpert · 10 Dec · https://www.carexpert.com.au/car-news/toyota-rav4-and-mitsubishi-pajero-asx-vr-e-awarded-five-star-ancap-ratings
   The new Pajero has received different ratings in Australia and New Zealand, while Toyota’s best-selling SUV, the RAV4, has finally also been rated.
 - Another Chinese luxury auto brand eyes local launch after RHD debut — CarExpert · 10 Dec · https://www.carexpert.com.au/car-news/another-chinese-luxury-auto-brand-eyes-local-launch-after-rhd-debut
@@ -558,18 +564,12 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Mahito Shikama, Honda's chief transformation officer and former head of software defined vehicles, looks set to become its new CEO by April 2027.
 - 2027 Alfa Romeo Tonale review — CarExpert · 07 Dec · https://www.carexpert.com.au/car-reviews/2027-alfa-romeo-tonale-review
   The updated Alfa Romeo Tonale is stylish and different in Australia's new-car market, but it misses the mark in several key areas.
-- McLaren McL 820 to feature electrified twin-turbo V6 drivetrain - report — CarExpert · 06 Dec · https://www.carexpert.com.au/car-news/mclaren-mcl-820-to-feature-electrified-twin-turbo-v6-drivetrain-report
-  The replacement for the McLaren 720S will reportedly have a V6 hybrid in place of its V8.
-- Cupra's sporty wagons are outselling its hatchbacks — CarExpert · 06 Dec · https://www.carexpert.com.au/car-news/cupras-sporty-wagons-are-outselling-its-hatchbacks
-  The Cupra Leon mightn't be a huge seller here, but the Sportstourer wagon is now taking up most of the sales pie compared to the cheaper hatchback.
-- GWM's first premium Wey model in Australia gets local chassis tune — CarExpert · 06 Dec · https://www.carexpert.com.au/car-news/gwms-first-premium-wey-model-in-australia-gets-local-chassis-tune
-  GWM's Wey G9 luxury people mover has received Australian-specific steering and driver assistance tuning.
-- Polestar's first EV ends production as new generation looms — CarExpert · 06 Dec · https://www.carexpert.com.au/car-news/polestars-first-ev-ends-production-as-new-generation-looms
-  The original electric vehicle from Sweden's Polestar has officially ended production in China, as the brand prepares for the next-gen coming in 2027.
-- 2027 Kia Tasman X-Pro vs MG U9 Explore Pro comparison — CarExpert · 06 Dec · https://www.carexpert.com.au/car-comparisons/2027-kia-tasman-x-pro-vs-mg-u9-explore-pro-comparison
-  They don't sell in anywhere near the same volumes as the Ranger and HiLux, but Kia's and MG's new utes are worth a look.
 
 ## Science (Guardian, BBC)
+- Investigation after hundreds of fish found dead — BBC · 13 Dec · https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro
+  The Environment Agency says there has been recent third party repair work to the watercourse.
+- World’s tiniest Christmas tree created at 1/50,000th the width of a human hair — Guardian · 12 Dec · https://www.theguardian.com/science/2026/dec/12/worlds-tiniest-christmas-tree-created
+  Scientists used 39 carbon and 17 hydrogen atoms to make fir-shaped molecule visible only with specialist microscopes While capital cities around the world compete to display the largest Christmas…
 - Rare bats get £260,000 home renovation to protect species — BBC · 12 Dec · https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo
   A stone building and an old cottage are being renovated to make them better homes for rare bats.
 - Will there be clear skies for the peak of the Geminid meteor shower? — BBC · 12 Dec · https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o
@@ -630,16 +630,12 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   After humans upended the flow of the Sacramento River, a new generation of ecologists are managing the fish’s return Salmon once swam wild and free this California river – then precipitously…
 - Rare butterfly's future 'can't be taken for granted' — BBC · 06 Dec · https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo
   Experts warn the survival of Britain's swallowtail butterfly is under threat.
-- Five celestial events to look out for this winter — BBC · 06 Dec · https://www.bbc.co.uk/weather/articles/cr15e70gwe20o
-  Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.
-- Meet the goats soft-launching Scottish-grown cashmere — BBC · 06 Dec · https://www.bbc.co.uk/news/articles/cr4g1gx9d477o
-  A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.
-- Wildlife charity launches winter bird appeal — BBC · 05 Dec · https://www.bbc.co.uk/news/articles/cqx2xyek507ko
-  Cornwall Wildlife Trust is aiming to raise £20,000 to help restore habitats.
-- From floods to wildfires, how El Niño is driving severe weather around the world — BBC · 05 Dec · https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo
-  The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.
 
 ## Green economy (ABC, Guardian, Carbon Brief)
+- Death Valley gleams as an ancient lake reappears after record rainfall — Guardian · 13 Dec · https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly
+  A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror Death Valley national park, famed for its dramatic and harsh desert landscapes, has…
+- ‘Windmills of shame’: what does far-right win mean for green agenda in Germany and beyond? — Guardian · 13 Dec · https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany
+  The AfD in Saxony-Anhalt says it ‘rejects globalist climate ideology’, but it may not be able to go as far as it wishes For over a century, the stacks at the Leuna works have belched putrid fumes as…
 - Female climate activists confirm rise in abuse as Thunberg denounces misogyny — Guardian · 12 Dec · https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny
   Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’ Women involved in the climate fight are experiencing a rise in…
 - ‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks? — Carbon Brief · 11 Dec · https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks
@@ -680,8 +676,6 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Temperatures approach 30C in southern states, while El Niño helps fuel one of the most active Pacific hurricane seasons on record Unseasonably warm weather across much of the central and eastern US…
 - Experts answer your questions about summer ahead — as it happened — ABC · 07 Dec · https://www.abc.net.au/news/2026-12-07/summer-heat-experts-blog/107468784
   Just days into summer, temperatures are already soaring around the country. We answered your questions about what to expect.
-- Can Australia's summer music festivals weather the rising cost of climate risk? — ABC · 06 Dec · https://www.abc.net.au/news/2026-12-06/australia-summer-music-festivals-climate-risk/107456356
-  As weather patterns become increasingly unpredictable, the task and cost of putting on music festivals in Australia is becoming more difficult.
 
 ## QPR match reports (Loft For Words)
 - Lather, rinse, repeat – Report — Loft For Words · 10 Dec · https://www.fansnetwork.co.uk/news/67414/lather-rinse-repeat-–-report
@@ -714,25 +708,25 @@ Daily closes for each holding are in https://raw.githubusercontent.com/RKK76-GH/
 
 | Source | Status | Last success (Sydney) | In feed last run | Address used |
 |---|---|---|---|---|
-| ABC News - Top Stories | OK | 12 Dec 20:29 | 25 | https://www.abc.net.au/news/feed/10719986/rss.xml |
-| SMH - Latest | OK | 12 Dec 20:29 | 20 | https://www.smh.com.au/rss/feed.xml |
-| Guardian - Australia | OK | 12 Dec 20:29 | 20 | https://www.theguardian.com/australia-news/rss |
-| Guardian - World | OK | 12 Dec 20:29 | 45 | https://www.theguardian.com/world/rss |
-| BBC - World | OK | 12 Dec 20:29 | 29 | https://feeds.bbci.co.uk/news/world/rss.xml |
-| iTnews | OK | 12 Dec 20:29 | 20 | https://www.itnews.com.au/rss/rss.ashx |
-| CRN Australia | OK (trial) | 12 Dec 20:29 | 130 | https://www.crn.com.au/rss.xml |
-| ARN | OK (trial) | 12 Dec 20:29 | 20 | https://www.arnnet.com.au/news/feed/ |
-| BBC - Technology | OK | 12 Dec 20:29 | 21 | https://feeds.bbci.co.uk/news/technology/rss.xml |
-| Guardian - Technology | OK | 12 Dec 20:29 | 36 | https://www.theguardian.com/technology/rss |
-| CarExpert | OK | 12 Dec 20:29 | 30 | https://www.carexpert.com.au/feed |
-| Guardian - Science | OK | 12 Dec 20:29 | 27 | https://www.theguardian.com/science/rss |
-| BBC - Science & Environment | OK | 12 Dec 20:29 | 42 | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml |
-| ABC - Climate change | OK | 12 Dec 20:29 | 25 | https://www.abc.net.au/news/feed/1450/rss.xml |
-| Guardian - Australia environment | OK | 12 Dec 20:29 | 43 | https://www.theguardian.com/au/environment/rss |
-| Guardian - Renewable energy | OK | 12 Dec 20:29 | 20 | https://www.theguardian.com/environment/renewableenergy/rss |
-| Carbon Brief | OK | 12 Dec 20:29 | 12 | https://www.carbonbrief.org/feed |
-| Loft For Words - QPR match reports | OK | 12 Dec 20:29 | 0 | https://www.fansnetwork.co.uk/football/queensparkrangers/news/ |
+| ABC News - Top Stories | OK | 13 Dec 12:59 | 25 | https://www.abc.net.au/news/feed/10719986/rss.xml |
+| SMH - Latest | OK | 13 Dec 12:59 | 20 | https://www.smh.com.au/rss/feed.xml |
+| Guardian - Australia | OK | 13 Dec 12:59 | 20 | https://www.theguardian.com/australia-news/rss |
+| Guardian - World | OK | 13 Dec 12:59 | 45 | https://www.theguardian.com/world/rss |
+| BBC - World | OK | 13 Dec 12:59 | 31 | https://feeds.bbci.co.uk/news/world/rss.xml |
+| iTnews | OK | 13 Dec 12:59 | 20 | https://www.itnews.com.au/rss/rss.ashx |
+| CRN Australia | OK (trial) | 13 Dec 12:59 | 130 | https://www.crn.com.au/rss.xml |
+| ARN | OK (trial) | 13 Dec 12:59 | 20 | https://www.arnnet.com.au/news/feed/ |
+| BBC - Technology | OK | 13 Dec 12:59 | 21 | https://feeds.bbci.co.uk/news/technology/rss.xml |
+| Guardian - Technology | OK | 13 Dec 12:59 | 36 | https://www.theguardian.com/technology/rss |
+| CarExpert | OK | 13 Dec 12:59 | 30 | https://www.carexpert.com.au/feed |
+| Guardian - Science | OK | 13 Dec 12:59 | 28 | https://www.theguardian.com/science/rss |
+| BBC - Science & Environment | OK | 13 Dec 12:59 | 42 | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml |
+| ABC - Climate change | OK | 13 Dec 12:59 | 25 | https://www.abc.net.au/news/feed/1450/rss.xml |
+| Guardian - Australia environment | OK | 13 Dec 12:59 | 43 | https://www.theguardian.com/au/environment/rss |
+| Guardian - Renewable energy | OK | 13 Dec 12:59 | 20 | https://www.theguardian.com/environment/renewableenergy/rss |
+| Carbon Brief | OK | 13 Dec 12:59 | 12 | https://www.carbonbrief.org/feed |
+| Loft For Words - QPR match reports | OK | 13 Dec 12:59 | 0 | https://www.fansnetwork.co.uk/football/queensparkrangers/news/ |
 | SEC filings - Adobe (ADBE) | Problem: SEC asks for a contact email: add one as sec_contact in sources.json (trial) | never |  |  |
 | SEC filings - Atlassian (TEAM) | Problem: SEC asks for a contact email: add one as sec_contact in sources.json (trial) | never |  |  |
 
-_Approximate reading cost of this digest: 30,217 tokens._
+_Approximate reading cost of this digest: 30,044 tokens._
