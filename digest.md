@@ -1,6 +1,6 @@
 # Weekly paper – story digest
 
-Updated Sun 27 Dec 2026, 10:38 Sydney time. Stories from 20 Dec to 27 Dec. 1178 stories held from 18 of 20 sources.
+Updated Sun 27 Dec 2026, 16:38 Sydney time. Stories from 20 Dec to 27 Dec. 1167 stories held from 18 of 20 sources.
 **Sources with problems:** SEC filings - Adobe (ADBE), SEC filings - Atlassian (TEAM) (details at the end).
 
 Format: headline — lead outlet (+ other outlets covering it) · date · link, then summary.
@@ -21,16 +21,14 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Catastrophic conditions not seen since the 2019 Cudlee Creek bushfires have been forecast for tomorrow as authorities warn of "significant" risk under a combination of extreme heat, strong winds and…
 - Russian attack kills two, threatening fragile truce with Ukraine — ABC +2 (BBC, Guardian) · 26 Dec · https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200
   Ukraine and Russia have both accused each other of violating the ceasefire, but Moscow says the truce is holding.
-- Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more — Guardian +2 (BBC, SMH) · 20 Dec · https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more
-  Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast…
 - Nato to bolster defences after suspected Russian missile shot down over Finland — Guardian +2 (BBC, SMH) · 26 Dec · https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland
   Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland…
+- Missile strikes reported in Kyiv moments after Christmas ceasefire — ABC +2 (BBC, Guardian) · 26 Dec · https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706
+  The 48-hour US-brokered ceasefire was the first of three that Russia and Ukraine have agreed for Christmas and New Year's Day.
 - Suicide bomber kills at least 27, injures dozens at Pakistan funeral — ABC +2 (BBC, SMH) · 24 Dec · https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022
   At least 27 people have been killed and more than 20 wounded after a suicide bomber launched an attack on mourners at a funeral in Pakistan.
 - Why coroner dismissed NSW Police theory on how William Tyrrell vanished — ABC +2 (Guardian, SMH) · 22 Dec · https://www.abc.net.au/news/2026-12-22/coroner-dispels-nsw-police-beliefs-how-william-tyrrell-vanished/107524842
   It's no wonder that William Tyrrell's foster parents are calling for new investigators to be appointed to the case after the NSW deputy coroner's findings, writes Lia Harris.
-- Missile strikes reported in Kyiv moments after Christmas ceasefire — ABC +2 (BBC, Guardian) · 26 Dec · https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706
-  The 48-hour US-brokered ceasefire was the first of three that Russia and Ukraine have agreed for Christmas and New Year's Day.
 - US says trade truce with China extended, but Beijing is silent — ABC +2 (BBC, Guardian) · 24 Dec · https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346
   The apparent agreement comes about a week after Donald Trump and Xi Jinping met on the sidelines of the G20 summit in Miami.
 - What you need to know about MERS virus detected in China — ABC +2 (Guardian, SMH) · 23 Dec · https://www.abc.net.au/news/2026-12-23/what-do-we-know-about-the-mers-virus-cases-in-china/107530252
@@ -41,8 +39,6 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Police have laid fraud and weapons charges against the high profile Melbourne figure.
 - Two men arrested over deadly Sydney pub shooting — ABC +2 (BBC, SMH) · 23 Dec · https://www.abc.net.au/news/2026-12-23/two-men-arrested-over-deadly-canley-heights-shooting/107531284
   Police have arrested two teenagers over a fatal daylight shooting at a Sydney pub.
-- Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host — Guardian +1 (SMH) · 20 Dec · https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation
-  Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is…
 - SpaceX says it slowed Starlink in Ukraine over unauthorized drone use — Guardian +1 (BBC) · 24 Dec · https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use
   At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said on Wednesday it imposed speed ⁠limits on its Starlink ⁠satellite internet…
 - OpenAI shuts down experiment after agents stage wedding and create 'daughter' — ABC +1 (BBC) · 22 Dec · https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134
@@ -51,51 +47,55 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   The US House has approved legislation designed to prevent foreign adversaries gaining access to America's advanced computer chips, in the aftermath of the Nvidia hearings.
 - Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says — Guardian +1 (BBC) · 24 Dec · https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home
   Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024 Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on…
-- Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot — Guardian +1 (BBC) · 23 Dec · https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago
-  US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi…
 - Mainland Australia experiences rare Christmas snow in midst of summer — Guardian +1 (SMH) · 25 Dec · https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer
   Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia…
 - A tale of two Christmas messages as Albanese and Taylor strike very different notes — ABC +1 (Guardian) · 24 Dec · https://www.abc.net.au/news/2026-12-24/pm-and-opposition-leader-wish-australians-merry-christmas/107534934
   Prime Minister Anthony Albanese offers Christmas cheer, while Opposition Leader Angus Taylor turns to cost-of-living pressures.
+- Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot — Guardian +1 (BBC) · 23 Dec · https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago
+  US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi…
 - Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation — ABC +1 (Guardian) · 23 Dec · https://www.abc.net.au/news/2026-12-23/jimmy-lai-reportedly-hospitalised/107530304
   Rights groups have expressed "grave concern" over Lai's "rapidly worsening" condition and "serious fears for his life".
 - Singapore police fatally shoot bus driver after expressway rampage injures 21 people — Guardian +1 (BBC) · 24 Dec · https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage
   Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety Singapore police fatally shot a driver who ploughed his employer’s empty bus…
 - What the weather looks like for Christmas across Australia — ABC +1 (BBC) · 25 Dec · https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434
   Santa has failed to bring summery weather to much of Australia this Christmas Day, with cool conditions forecast across much of the country and rain expected along the east coast.
-- Supré customers' card details stolen by hackers in six-week skimming attack — ABC +1 (Guardian) · 24 Dec · https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746
-  Hackers have been stealing the credit card details from online shoppers making purchases on the website of Australian fashion brand Supré for more than six weeks.
+- Electrolux says 18,000 customers' credit card details may be stolen — ABC +1 (Guardian) · 27 Dec · https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966
+  Electrolux Group will begin contacting customers who may have had their credit card details stolen in card-skimming code, which had affected its websites since September.
 - Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great — Guardian +1 (BBC) · 22 Dec · https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece
   Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle…
 - NZ mayor vows to stop drinking after threatening reporter, but refuses to resign — ABC +1 (Guardian) · 24 Dec · https://www.abc.net.au/news/2026-12-24/auckland-mayor-refuses-to-quit-after-threat/107533638
   Auckland council voted to censure their mayor after he threatened to kill a journalist who asked about his ties to China.
 - Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack — Guardian +1 (SMH) · 23 Dec · https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb
   Australian politicians face ‘monumentally increased’ abuse and death threats since independent MP for Indi lost both her legs Get our daily political email , free app or daily news podcast Every…
-- EU sends experts to Serbia to help investigate explosives factory blasts — Guardian +1 (BBC) · 21 Dec · https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts
-  Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16 EU investigators are due to arrive in Serbia to assist the investigation into last…
 - Iran designates Australian Navy as terrorist organisation in political retaliation — Guardian +1 (SMH) · 26 Dec · https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb
   Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist…
+- At least 14 die in retirement home fire in Brazil — Guardian +1 (BBC) · 26 Dec · https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil
+  Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a…
 - Live: Wall Street retreats on Nvidia credit downgrade — ABC +1 (SMH) · 23 Dec · https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044
   Wall Street's recent rally has ended, weighed down by renewed tech worries and a jump in oil prices. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
 - US braces for storm that could bring Christmas travel disruption — BBC +1 (SMH) · 21 Dec · https://www.bbc.co.uk/news/articles/cq6228l377mdo
   Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.
-- At least 14 die in retirement home fire in Brazil — Guardian +1 (BBC) · 26 Dec · https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil
-  Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a…
+- Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence — Guardian +1 (BBC) · 26 Dec · https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military
+  Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake…
 - Let's stop the hyperbole about falling property prices — ABC +1 (Guardian) · 23 Dec · https://www.abc.net.au/news/2026-12-23/falling-property-prices-hyperbole-housing-correction/107523518
   Property prices are declining from record highs. Why is that a disaster?
 - Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique — Guardian +1 (BBC) · 21 Dec · https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order
   Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump…
 - Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says — BBC +1 (SMH) · 21 Dec · https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo
   Services across the bridge have been suspended as officials inspect the structure for damage.
-(+35 more not listed)
+- Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’ — Guardian +1 (BBC) · 27 Dec · https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage
+  Islamabad bureau closure comes after government anger over broadcaster’s reporting of separatist attack on mining project that killed eight Al Jazeera has said the Pakistani government has closed…
+- Object shot down likely a Russian cruise missile, Finland says — ABC +1 (BBC) · 26 Dec · https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940
+  Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.
+(+33 more not listed)
 
 ## Australian politics and economy – other candidates
-- Netanyahu urges toppling of new Israeli government amid violent protests — ABC +1 (SMH) · 20 Dec · https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010
-  Ousted Israeli leader Benjamin Netanyahu is urging his supporters to continue demonstrating until Prime Minister Gadi Eisenkot's new coalition government has been brought down.
 - WA to buy back multi-billion-dollar freight rail network from private hands — ABC +1 (SMH) · 23 Dec · https://www.abc.net.au/news/2026-12-23/wa-government-to-buy-back-regional-freight-rail-network/107531954
   Deputy Premier Rita Saffioti announces the government will return the 5,500-kilometre network, crucial for transporting grain and other resources, to public ownership.
 - Law and order top of the agenda as Victorian parliament resumes — ABC +1 (SMH) · 21 Dec · https://www.abc.net.au/news/2026-12-21/victorian-parliament-resumes-with-law-and-order-focus/107521008
   Victoria's new premier Jess Wilson has laid out her legislative agenda as the state's parliament resumes, but integrity advocates have concerns about the speed at which the new government is moving.
+- New Israeli prime minister condemns violent pro-Netanyahu protests — ABC +1 (SMH) · 21 Dec · https://www.abc.net.au/news/2026-12-21/israeli-protests-condemned-eisenkot-netanyahu/107522498
+  Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging violence for political gain.
 - Jess Wilson’s government has ‘unfettered power’ in Victoria’s lower house. But in the upper house, it’s a different story — Guardian · 24 Dec · https://www.theguardian.com/australia-news/2026/dec/24/jess-wilson-victoria-coalition-government-lower-upper-house-debate-one-nation-greens-labor
   In the first week of the state’s new parliament, there are early signs the Coalition may struggle to pass legislation without support Get our breaking news email , free app or daily news podcast When…
 - Guardian Essential poll: how Labor lost its mojo in 2026 in four charts — Guardian · 21 Dec · https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts
@@ -124,8 +124,8 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Those selling homes in Melbourne, ACT and Sydney most likely to lose money, as experts says recent buyers have had little time to accumulate gains Get our breaking news email , free app or daily news…
 - China is a trading powerhouse, but its domestic economy is on the ropes — ABC · 22 Dec · https://www.abc.net.au/news/2026-12-22/can-china-rescue-its-flagging-domestic-economy/107523786
   China's president Xi Jinping spent G20 portraying his country as a beacon of stability in a world of uncertainty. But he's struggling to win that argument at home.
-- Jewish leader challenges Coalition over opposition to hate speech laws — ABC · 20 Dec · https://www.abc.net.au/news/2026-12-20/bondi-terror-attack-hate-speech-antisemitism/107521092
-  The federal government says it is open to reviving the legislation, but only with support from the federal opposition.
+- What Labor's summer of discontent means for Albanese — ABC · 27 Dec · https://www.abc.net.au/news/2026-12-27/what-labor-summer-of-discontent-means-for-albanese/107535030
+  When parliament resumes, there will be little more than a year until the next federal election is due, and even less time for the prime minister to pursue policies that address the challenges…
 - The year that showed Peter Malinauskas is no longer invincible — ABC · 26 Dec · https://www.abc.net.au/news/2026-12-26/sa-mali-eoy-analysis/107535128
   The Labor premier won a parliamentary majority in 2026 that could take more than a decade to dismantle, yet it was also the first year his political opponents had reason for optimism.
 - One Nation, Greens and Labor delay Jess Wilson's Christmas reform rush — ABC · 24 Dec · https://www.abc.net.au/news/2026-12-24/victoria-parliament-passes-adult-crime-adult-time-laws/107534420
@@ -160,29 +160,25 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.
 - Hundreds arrested as France cracks down on cost-of-living protests — ABC · 20 Dec · https://www.abc.net.au/news/2026-12-20/france-police-arrests-cost-of-living-anti-government-protests/107522040
   French police arrest hundreds of protesters and use tear gas to contain crowds demonstrating against the high cost of living.
-- What Labor's summer of discontent means for Albanese — ABC · 27 Dec · https://www.abc.net.au/news/2026-12-27/what-labor-summer-of-discontent-means-for-albanese/107535030
-  When parliament resumes, there will be little more than a year until the next federal election is due, and even less time for the prime minister to pursue policies that address the challenges…
+- Hackers hit Department of Home Affairs — SMH · 20 Dec · https://www.smh.com.au/national/hackers-hit-department-of-home-affairs-20261220-p61ntk.html?ref=rss
+  Hackers have hit the Department of Home Affairs but the Albanese government insists Australia’s cyber security forces have “never been better funded”.
+- States just one crisis away from fiscal disaster — SMH · 27 Dec · https://www.smh.com.au/politics/federal/states-just-one-crisis-away-from-fiscal-disaster-20261227-p61og0.html?ref=rss
+  And you thought the federal government had budget problems. A new report reveals the deep problems facing almost every state and territory.
 - A failure of vision: Why the Liberal Party keeps missing open goals — SMH · 27 Dec · https://www.smh.com.au/national/a-failure-of-vision-why-the-liberal-party-keeps-missing-open-goals-20261227-p61ojo.html?ref=rss
   Albanese, repeatedly on the back foot after a mistake, comes gliding through the opening left by the Liberal Party’s blunders.
 - ‘Getting their cake and eating it too’: Backlash over NSW affordable housing changes — SMH · 27 Dec · https://www.smh.com.au/politics/nsw/getting-their-cake-and-eating-it-too-backlash-over-nsw-affordable-housing-changes-20261227-p61o6g.html?ref=rss
   An unlikely alliance has blasted the Minns government’s new plan for the management of affordable housing, claiming it would “deepen suspicions” that private profit was trumping public benefit.
 - No more rate hikes, urges NSW treasurer amid warning of economy ‘evenly poised’ — SMH · 27 Dec · https://www.smh.com.au/politics/nsw/no-more-rate-hikes-urges-nsw-treasurer-amid-warning-of-economy-evenly-poised-20261227-p61ooy.html?ref=rss
   Daniel Mookhey says this year’s interest rate rises are having “a massive impact on the NSW economy and the national economy”.
-- Independent Helen Haines crowned Australia’s most popular MP as Albanese crashes to equal last — SMH · 26 Dec · https://www.smh.com.au/politics/federal/independent-helen-haines-crowned-australia-s-most-popular-mp-as-albanese-crashes-to-equal-last-20261226-p61mjh.html?ref=rss
-  A new winner has been crowned for 2026, meaning David Pocock and Jacqui Lambie are no longer considered Australia’s most likeable federal politicians.
-(+34 more not listed)
+(+33 more not listed)
 
 ## Other prominent general stories – one outlet
-- Object shot down likely a Russian cruise missile, Finland says — ABC +1 (BBC) · 26 Dec · https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940
-  Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.
 - Belgium's king uses Christmas message to call for end to political crisis — BBC +1 (SMH) · 25 Dec · https://www.bbc.co.uk/news/articles/c65yyrjn18vno
   King Philippe accuses "partisan interests" of prevailing over "the common good" in his speech following the resignation of the prime minister.
 - Ukraine and Russia accuse each other of breaching holiday ceasefire — ABC +1 (Guardian) · 25 Dec · https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120
   Ukraine and Russia have accused each other of breaking a holiday ceasefire just hours after it came into effect.
 - Pilot's body recovered after a plane crash west of Brisbane — ABC +1 (SMH) · 23 Dec · https://www.abc.net.au/news/2026-12-23/search-resumes-for-missing-plane/107530826
   Rescuers hopes for a miracle have been dashed after the man in his 50s was found dead at the crash site.
-- Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence — Guardian +1 (BBC) · 26 Dec · https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military
-  Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake…
 - Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms — Guardian +1 (SMH) · 24 Dec · https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire
   Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily…
 - 'Supermoon' set to decorate Christmas Eve sky — ABC +1 (Guardian) · 24 Dec · https://www.abc.net.au/news/science/2026-12-24/what-does-supermoon-excitement-tell-us-about-moon-culture/107453494
@@ -191,14 +187,10 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   The versatile character actor known for playing the android Bishop in the Alien movies, a homicide detective in The Terminator and a former FBI agent in Millennium, has died.
 - Frankie Valli, lead singer of The Four Seasons, dies aged 92 — ABC +1 (BBC) · 21 Dec · https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706
   The New Jersey singer was best known for hits such as Sherry, Can’t Take My Eyes Off You and December ’63 (Oh What a Night).
-- Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’ — Guardian +1 (BBC) · 27 Dec · https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage
-  Islamabad bureau closure comes after government anger over broadcaster’s reporting of separatist attack on mining project that killed eight Al Jazeera has said the Pakistani government has closed…
-- Man critically injured in axe attack north of Sunshine Coast — ABC +1 (SMH) · 21 Dec · https://www.abc.net.au/news/2026-12-21/man-critical-after-gympie-attack/107522618
-  A 38-year-old man was flown to a Brisbane hospital with life-threatening injuries to his head, shoulder and arm.
-- Flights cancelled as QantasLink pilots begin week of industrial action — ABC +1 (SMH) · 20 Dec · https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250
-  QantasLink pilots have begun a week-long period of industrial action, cancelling flights and throwing more into doubt.
 - More damaging winds, heavy rain forecast for Boxing Day in parts of NSW — ABC +1 (Guardian) · 26 Dec · https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548
   More wild weather is on the way for parts of NSW after flash flooding, destructive winds and heavy rain smashed the state on Christmas Day.
+- Man critically injured in axe attack north of Sunshine Coast — ABC +1 (SMH) · 21 Dec · https://www.abc.net.au/news/2026-12-21/man-critical-after-gympie-attack/107522618
+  A 38-year-old man was flown to a Brisbane hospital with life-threatening injuries to his head, shoulder and arm.
 - Live: Tribeca Loyal leads Sydney to Hobart down NSW coast — ABC +1 (SMH) · 26 Dec · https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270
   Supermaxi Tribeca Loyal makes the strongest start and leads down the NSW coast in light winds on day one of the 628-nautical-mile Sydney to Hobart race. Follow live.
 - Power outages, flood rescues in wild weather for NSW — ABC +1 (SMH) · 25 Dec · https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796
@@ -209,8 +201,12 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   A 35-year-old man has died after being caught in difficult weather while kayaking with his daughter on Christmas Eve.
 - Serbia blast death toll climbs to 20, as Russia continues to deny involvement — ABC +1 (BBC) · 23 Dec · https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198
   US intelligence believes Russia was involved in the explosions that caused extensive damage near the capital Belgrade.
+- Flights cancelled as QantasLink pilots strike ahead of Christmas — ABC +1 (SMH) · 21 Dec · https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762
+  More than 30 flights through major Australian cities are cancelled as hundreds of QantasLink pilots walk off the job.
 - Two young girls mauled by dog on NSW Central Coast — ABC +1 (SMH) · 20 Dec · https://www.abc.net.au/news/2026-12-20/two-girls-mauled-by-dog-killarney-vale-nsw-central-coast/107521862
   Two girls, aged four and two, are being treated for injuries after a dog attack at a Killarney Vale home on the NSW Central Coast.
+- Woman dead and man fighting for life following house fire south of Brisbane — ABC +1 (SMH) · 27 Dec · https://www.abc.net.au/news/2026-12-27/woman-dead-man-injured-mount-warren-park-fire/107539054
+  Emergency services were called to the Logan home just before 2:30am this morning. A woman in her 80s died at the scene.
 - Christmas sunshine for most of Qld but eyes on tropical low in far north — ABC +1 (SMH) · 25 Dec · https://www.abc.net.au/news/2026-12-25/christmas-day-sunshine-qld-tropical-low-far-north/107534550
   The Christmas forecast is clear for most of the state, but a system moving across the Gulf of Carpentaria into the Coral Sea is bringing rain across the far north.
 - A day of contrasts: how Australians marked Christmas across the country — ABC +1 (SMH) · 25 Dec · https://www.abc.net.au/news/2026-12-25/how-australians-are-spending-christmas-day/107536556
@@ -223,7 +219,11 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Residents are frustrated that insurance companies are not considering efforts to make their bushfire rebuilds fire resilient when calculating their premiums.
 - Coles trumpets sales boost as losses mount for Woolworths — ABC +1 (SMH) · 23 Dec · https://www.abc.net.au/news/2026-12-23/coles-sales-boost-as-woolworths-struggles-to-recover/107527820
   Supermarket giant Coles says its sales have risen since the debilitating cyber-attack on its major rival Woolworths halted online ordering and crippled distribution and supply chains.
-(+762 more not listed)
+- Andrew Mountbatten-Windsor says he feared alleged attacker was 'hostile threat' — ABC +1 (Guardian) · 22 Dec · https://www.abc.net.au/news/2026-12-22/mountbatten-windsor-alleged-attacker-court/107526278
+  The former prince details how a dog walk around the Sandringham estate was derailed by a man wearing a balaclava, who allegedly pursued him and his protection officer.
+- Maradona's doctor and medical team jailed over footballing great's death — ABC +1 (BBC) · 23 Dec · https://www.abc.net.au/news/2026-12-23/diego-maradona-medical-team-guilty-homicide-negligent/107530082
+  Six members of Maradona's medical team are found guilty of charges stemming from the footballing great's death in 2020 while recovering from surgery.
+(+755 more not listed)
 
 ## IT services (iTnews, CRN, ARN)
 - Closing the gap in cyber risk and compliance — ARN · 24 Dec · https://www.arnnet.com.au/article/4264732/closing-the-gap-in-cyber-risk-and-compliance.html
@@ -396,8 +396,6 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught…
 - ‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams — Guardian · 20 Dec · https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams
   Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some…
-- I asked an AI bot to make my phone calls. Here's what happened — BBC · 20 Dec · https://www.bbc.co.uk/news/articles/cm0eve81dlxro
-  AI bots are making phone calls on behalf of humans in their millions - but there's a warning.
 
 ## Cars (CarExpert)
 - Automotive trends that need to die in 2027 — CarExpert · 27 Dec · https://www.carexpert.com.au/opinion/automotive-trends-that-need-to-die-in-2027
@@ -510,8 +508,6 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.
 - Ancient woodland purchase expands nature reserve — BBC · 20 Dec · https://www.bbc.co.uk/news/articles/ckvg22q6wl24o
   Kent Wildlife Trust says the move is about "giving nature more space to recover and thrive".
-- Discovering birdsong's secret language during my painful year — BBC · 20 Dec · https://www.bbc.co.uk/news/articles/c933gxxexlkpo
-  BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.
 
 ## Green economy (ABC, Guardian, Carbon Brief)
 - El Niño is an unreliable weather predictor when it comes to SA weather — ABC · 27 Dec · https://www.abc.net.au/news/2026-12-27/el-ni%C3%B1o-is-an-unreliable-predictor-when-it-comes-to-sa-weather/107521252
@@ -562,25 +558,25 @@ Daily closes for each holding are in https://raw.githubusercontent.com/RKK76-GH/
 
 | Source | Status | Last success (Sydney) | In feed last run | Address used |
 |---|---|---|---|---|
-| ABC News - Top Stories | OK | 27 Dec 10:38 | 25 | https://www.abc.net.au/news/feed/10719986/rss.xml |
-| SMH - Latest | OK | 27 Dec 10:38 | 20 | https://www.smh.com.au/rss/feed.xml |
-| Guardian - Australia | OK | 27 Dec 10:38 | 20 | https://www.theguardian.com/australia-news/rss |
-| Guardian - World | OK | 27 Dec 10:38 | 45 | https://www.theguardian.com/world/rss |
-| BBC - World | OK | 27 Dec 10:38 | 31 | https://feeds.bbci.co.uk/news/world/rss.xml |
-| iTnews | OK | 27 Dec 10:38 | 20 | https://www.itnews.com.au/rss/rss.ashx |
-| CRN Australia | OK (trial) | 27 Dec 10:38 | 130 | https://www.crn.com.au/rss.xml |
-| ARN | OK (trial) | 27 Dec 10:38 | 20 | https://www.arnnet.com.au/news/feed/ |
-| BBC - Technology | OK | 27 Dec 10:38 | 21 | https://feeds.bbci.co.uk/news/technology/rss.xml |
-| Guardian - Technology | OK | 27 Dec 10:38 | 36 | https://www.theguardian.com/technology/rss |
-| CarExpert | OK | 27 Dec 10:38 | 30 | https://www.carexpert.com.au/feed |
-| Guardian - Science | OK | 27 Dec 10:38 | 25 | https://www.theguardian.com/science/rss |
-| BBC - Science & Environment | OK | 27 Dec 10:38 | 42 | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml |
-| ABC - Climate change | OK | 27 Dec 10:38 | 25 | https://www.abc.net.au/news/feed/1450/rss.xml |
-| Guardian - Australia environment | OK | 27 Dec 10:38 | 43 | https://www.theguardian.com/au/environment/rss |
-| Guardian - Renewable energy | OK | 27 Dec 10:38 | 20 | https://www.theguardian.com/environment/renewableenergy/rss |
-| Carbon Brief | OK | 27 Dec 10:38 | 12 | https://www.carbonbrief.org/feed |
-| Loft For Words - QPR match reports | OK | 27 Dec 10:38 | 0 | https://www.fansnetwork.co.uk/football/queensparkrangers/news/ |
+| ABC News - Top Stories | OK | 27 Dec 16:38 | 25 | https://www.abc.net.au/news/feed/10719986/rss.xml |
+| SMH - Latest | OK | 27 Dec 16:38 | 20 | https://www.smh.com.au/rss/feed.xml |
+| Guardian - Australia | OK | 27 Dec 16:38 | 20 | https://www.theguardian.com/australia-news/rss |
+| Guardian - World | OK | 27 Dec 16:38 | 45 | https://www.theguardian.com/world/rss |
+| BBC - World | OK | 27 Dec 16:38 | 31 | https://feeds.bbci.co.uk/news/world/rss.xml |
+| iTnews | OK | 27 Dec 16:38 | 20 | https://www.itnews.com.au/rss/rss.ashx |
+| CRN Australia | OK (trial) | 27 Dec 16:38 | 130 | https://www.crn.com.au/rss.xml |
+| ARN | OK (trial) | 27 Dec 16:38 | 20 | https://www.arnnet.com.au/news/feed/ |
+| BBC - Technology | OK | 27 Dec 16:38 | 21 | https://feeds.bbci.co.uk/news/technology/rss.xml |
+| Guardian - Technology | OK | 27 Dec 16:38 | 36 | https://www.theguardian.com/technology/rss |
+| CarExpert | OK | 27 Dec 16:38 | 30 | https://www.carexpert.com.au/feed |
+| Guardian - Science | OK | 27 Dec 16:38 | 25 | https://www.theguardian.com/science/rss |
+| BBC - Science & Environment | OK | 27 Dec 16:38 | 42 | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml |
+| ABC - Climate change | OK | 27 Dec 16:38 | 25 | https://www.abc.net.au/news/feed/1450/rss.xml |
+| Guardian - Australia environment | OK | 27 Dec 16:38 | 43 | https://www.theguardian.com/au/environment/rss |
+| Guardian - Renewable energy | OK | 27 Dec 16:38 | 20 | https://www.theguardian.com/environment/renewableenergy/rss |
+| Carbon Brief | OK | 27 Dec 16:38 | 12 | https://www.carbonbrief.org/feed |
+| Loft For Words - QPR match reports | OK | 27 Dec 16:38 | 0 | https://www.fansnetwork.co.uk/football/queensparkrangers/news/ |
 | SEC filings - Adobe (ADBE) | Problem: SEC asks for a contact email: add one as sec_contact in sources.json (trial) | never |  |  |
 | SEC filings - Atlassian (TEAM) | Problem: SEC asks for a contact email: add one as sec_contact in sources.json (trial) | never |  |  |
 
-_Approximate reading cost of this digest: 22,717 tokens._
+_Approximate reading cost of this digest: 22,484 tokens._
