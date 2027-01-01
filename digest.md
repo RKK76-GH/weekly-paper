@@ -1,16 +1,18 @@
 # Weekly paper – story digest
 
-Updated Fri 01 Jan 2027, 17:47 Sydney time. Stories from 25 Dec to 01 Jan. 1010 stories held from 18 of 20 sources.
+Updated Sat 02 Jan 2027, 03:38 Sydney time. Stories from 26 Dec to 02 Jan. 1027 stories held from 18 of 20 sources.
 **Sources with problems:** SEC filings - Adobe (ADBE), SEC filings - Atlassian (TEAM) (details at the end).
 
 Format: headline — lead outlet (+ other outlets covering it) · date · link, then summary.
 
 ## Big stories – covered by two or more outlets (Australia and world)
 Ranked by number of outlets, then by how long they stayed in the feeds.
+- India's heaviest snowfall in decades claims 65 lives in Kashmir — ABC +3 (BBC, Guardian, SMH) · 01 Jan · https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254
+  At least 65 people have been killed by a massive avalanche in a remote village in Indian-administered Kashmir, after "too much snow" fell.
 - Object shot down likely a Russian cruise missile, Finland says — ABC +3 (BBC, Guardian, SMH) · 26 Dec · https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940
   Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.
-- At least 65 feared dead after avalanche hits Indian Kashmir valley — ABC +3 (BBC, Guardian, SMH) · 31 Dec · https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572
-  Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations.
+- Russia pummels Ukraine ahead of New Year truce as prisoner swap held — ABC +3 (BBC, Guardian, SMH) · 30 Dec · https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466
+  The attacks mainly targeted energy infrastructure, part of what Kyiv says is a deliberate Russian campaign to harm civilians in the depth of winter.
 - Ousted Bangladesh PM says she was turned back from border crossing — ABC +2 (BBC, Guardian) · 28 Dec · https://www.abc.net.au/news/2026-12-28/ousted-pm-hasina-plans-to-return-to-bangladesh/107540330
   Ousted former prime minister Sheikh Hasina says she has been turned back while attempting to enter Bangladesh from India, where she has been living in exile for more than two years.
 - Meta AI chief apologises for calling humans 'stupid' and using ableist slur — ABC +2 (BBC, Guardian) · 31 Dec · https://www.abc.net.au/news/2026-12-31/meta-ai-chief-alexandr-wang-uses-ableist-slur-/107546568
@@ -23,12 +25,8 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after…
 - Heatwave warning for Queensland as more rain on way for far north — ABC +2 (Guardian, SMH) · 29 Dec · https://www.abc.net.au/news/2026-12-29/tropical-low-drenches-north-qld-heatwave-grips-rest-of-state/107540550
   More rain is on the way for Far North Queensland as a tropical low tracks inland, while the bureau issues a severe heatwave poses a potential health risk for the rest of the state.
-- Russia pummels Ukraine ahead of New Year truce as prisoner swap held — ABC +2 (BBC, SMH) · 30 Dec · https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466
-  The attacks mainly targeted energy infrastructure, part of what Kyiv says is a deliberate Russian campaign to harm civilians in the depth of winter.
 - Adoption rights campaigner portrayed by Judi Dench Philomena Lee dies — ABC +2 (BBC, Guardian) · 30 Dec · https://www.abc.net.au/news/2026-12-30/adoption-rights-campaigner-philomena-lee-dies/107546198
   Lee died just month's after Philomena's Law was passed in UK parliament to protect redress payment recipients and survivors of Irish mother-and-baby homes.
-- Russian attack kills two, threatening fragile truce with Ukraine — ABC +2 (Guardian, SMH) · 26 Dec · https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200
-  Ukraine and Russia have both accused each other of violating the ceasefire, but Moscow says the truce is holding.
 - Fatal car fire on Sydney Harbour Bridge, motorists warned of delays — ABC +2 (Guardian, SMH) · 30 Dec · https://www.abc.net.au/news/2026-12-30/driver-dies-in-fatal-car-fire-on-sydney-harbour-bridge/107544518
   NSW Police say the driver and sole occupant was found dead inside the vehicle, with all northbound traffic on the Sydney Harbour Bridge currently at a standstill.
 - Trump claims Cuban drones posed a threat to the US. Not everyone is convinced — Guardian +2 (BBC, SMH) · 29 Dec · https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis
@@ -41,6 +39,8 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake…
 - Singapore prosecutors charge Megaspeed in case linked to Nvidia chips — ABC +1 (BBC) · 28 Dec · https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558
   Singapore prosecutors charge cloud-computing firm Megaspeed, under investigation on suspicion of helping to smuggle advanced Nvidia chips into China, with two offences.
+- California starts new year drenched by powerful winter storm — Guardian +1 (BBC) · 02 Jan · https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain
+  Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours flooding…
 - Political newcomer Saičić declares victory in Serbia’s presidential election — Guardian +1 (BBC) · 28 Dec · https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest
   Exit polls give student-backed chemistry professor 86.6% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s…
 - Iran designates Australian Navy as terrorist organisation in political retaliation — Guardian +1 (SMH) · 26 Dec · https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb
@@ -53,43 +53,45 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email , free app…
 - Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’ — Guardian +1 (BBC) · 27 Dec · https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage
   Islamabad bureau closure comes after government anger over broadcaster’s reporting of separatist attack on mining project that killed eight Al Jazeera has said the Pakistani government has closed…
+- Trump reportedly mulling new attacks on Iran — Guardian +1 (BBC) · 31 Dec · https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports
+  Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several…
 - Union boss calls for Queensland Labor renewal — ABC +1 (Guardian) · 29 Dec · https://www.abc.net.au/news/2026-12-29/union-boss-calls-for-labor-opposition-renewal/107542828
   Queensland Council of Unions secretary Jacqueline King says Victorian Labor's November wipe-out should be a wake-up call.
 - ‘Loved by everyone’: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths — Guardian +1 (SMH) · 29 Dec · https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb
   Dallas man Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by an out-of-control jetski at Altona beach Get our breaking news email , free app or daily news podcast A…
 - Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah — Guardian +1 (SMH) · 28 Dec · https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah
   Officials said arms store was among targets in Bekaa region, and strikes followed earlier ones against militant group Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a…
-- Trump reportedly mulling new attacks on Iran — Guardian +1 (BBC) · 31 Dec · https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports
-  Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several…
 - Tour bus cliff crash kills 23 tourists in eastern Turkey — Guardian +1 (BBC) · 31 Dec · https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed
   Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate…
 - US bans Chinese cars until at least 2042 — ABC +1 (Guardian) · 31 Dec · https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260
   The US president, Donald Trump, has signed legislation banning the import and sale of Chinese cars for 15 years.
+- Wildcats breed in English countryside for first time in more than a century — Guardian +1 (SMH) · 31 Dec · https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century
+  Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild Wildcats have bred freely in the English countryside for the first time since they…
+- Trump says US working to get stranded Americans out of Cuba — Guardian +1 (BBC) · 01 Jan · https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded
+  Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba…
 - Howard cabinet minister Minchin questions 9/11 Pentagon terror attack — ABC +1 (SMH) · 01 Jan · https://www.abc.net.au/news/2027-01-01/nick-minchin-questions-september-11-pentagon-attack/107511332
   Nick Minchin, a former Australian consul-general in New York, uses a speech marking the latest release of cabinet papers to air his doubts about the "alleged" Flight 77 crash into the Pentagon during…
 - Cuban president vows 'no surrender' as potential US invasion looms — ABC +1 (Guardian) · 28 Dec · https://www.abc.net.au/news/2026-12-28/us-cuba-manoeuvres-prompt-politicians-speak-out-against-invasion/107540014
   Politicians from both major parties in the United States speak out about the possibility President Donald Trump will take military action against Cuba, amid tensions heightened by the presence of a…
 - Officer dies after suffering medical episode during chase — ABC +1 (SMH) · 27 Dec · https://www.abc.net.au/news/2026-12-27/qps-officer-dies-medical-episode-chasing-suspect/107538814
   A police officer died at the scene after pursuing a 20-year-old man at Beaudesert, south of Brisbane on Boxing Day.
+- Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war — Guardian +1 (BBC) · 01 Jan · https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts
+  However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts…
+- Epstein allegedly trafficked woman from UK to New Mexico ranch, report says — Guardian +1 (BBC) · 31 Dec · https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says
+  Report also cites former housekeeper who said Andrew Mountbatten-Windsor stayed at Zorro ranch in 2000 or 2001 The late child sex offender Jeffrey Epstein allegedly trafficked a woman from Britain to…
 - Gucci bosses face backlash after leaked comments about 'milking' customers — ABC +1 (Guardian) · 31 Dec · https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566
   The company's chief executive tells staff people who buy the brand's luxury bags are "crazy", prompting backlash from consumers.
 - One person killed and others injured in California Sikh temple shooting — Guardian +1 (BBC) · 29 Dec · https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california
   Police say one suspect arrested after shooting at busy temple in French Camp on Sunday A shooting at a Sikh temple in central California has left one man dead and five others in the hospital…
 - More damaging winds, heavy rain forecast for Boxing Day in parts of NSW — ABC +1 (Guardian) · 26 Dec · https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548
   More wild weather is on the way for parts of NSW after flash flooding, destructive winds and heavy rain smashed the state on Christmas Day.
-- Pope Leo urges world to 'wake up' in Christmas message — ABC +1 (Guardian) · 26 Dec · https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106
-  Pope Leo laments the "darkness" of the world's wars, urges people to "wake up" to human suffering and sounds the alarm about AI in his Christmas Day addresses.
-- Trump says US working to get stranded Americans out of Cuba — Guardian +1 (BBC) · 01 Jan · https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded
-  Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba…
-- Epstein allegedly trafficked woman from UK to New Mexico ranch, report says — Guardian +1 (BBC) · 31 Dec · https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says
-  Report also cites former housekeeper who said Andrew Mountbatten-Windsor stayed at Zorro ranch in 2000 or 2001 The late child sex offender Jeffrey Epstein allegedly trafficked a woman from Britain to…
 - CommSec customers have passport details stolen in third-party hack — ABC +1 (SMH) · 31 Dec · https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210
   An undisclosed number of Australian CommSec customers have had copies of their passports or photo ID stolen in a cyber attack on a foreign-owned ID verification provider.
-- End of half-price fares drives 18,000 Victorians to purchase annual myki — ABC +1 (Guardian) · 31 Dec · https://www.abc.net.au/news/2026-12-31/vic-half-price-public-transport-pass-purchases/107547318
-  Victoria's discounted public transport fares end on January 2, but thousands of commuters are seeking to lock in savings with annual passes.
-(+19 more not listed)
+(+20 more not listed)
 
 ## Australian politics and economy – other candidates
+- End of half-price fares drives 18,000 Victorians to purchase annual myki — ABC +1 (Guardian) · 31 Dec · https://www.abc.net.au/news/2026-12-31/vic-half-price-public-transport-pass-purchases/107547318
+  Victoria's discounted public transport fares end on January 2, but thousands of commuters are seeking to lock in savings with annual passes.
 - Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation — Guardian · 28 Dec · https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation
   Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of…
 - The year in Australian politics: one moment made sure inflation would drive Labor to distraction — Guardian · 29 Dec · https://www.theguardian.com/australia-news/2026/dec/29/australian-politics-wrapped-inflation-drove-labor-to-distraction
@@ -102,14 +104,16 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Get our daily political email , free app or daily news podcast…
 - Australia's housing crisis pushes would-be home owners overseas — ABC · 26 Dec · https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726
   Some Australians tell triple j hack they are looking to buy property overseas as a more affordable housing option.
+- The 2006 super 'surprise' that shocked the finance minister — ABC · 01 Jan · https://www.abc.net.au/news/2027-01-01/the-2006-super-surprise-that-shocked-the-finance-minister/107507444
+  It's budget night in 2006, and a bombshell is coming. Even the finance minister is in the dark.
 - New rules in 2027: Here's what's changing from January 1 — ABC · 30 Dec · https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830
   A new year means a host of new laws, regulations and guidelines. Here are some of the changes coming into effect on New Year's Day.
 - Two arrested after man and teenage girl die in jetski incident at Melbourne beach — Guardian · 29 Dec · https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb
   Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Police are investigating the…
 - What Labor's summer of discontent means for Albanese — ABC · 27 Dec · https://www.abc.net.au/news/2026-12-27/what-labor-summer-of-discontent-means-for-albanese/107535030
   When parliament resumes, there will be little more than a year until the next federal election is due, and even less time for the prime minister to pursue policies that address the challenges…
-- The 2006 super 'surprise' that shocked the finance minister — ABC · 01 Jan · https://www.abc.net.au/news/2027-01-01/the-2006-super-surprise-that-shocked-the-finance-minister/107507444
-  It's budget night in 2006, and a bombshell is coming. Even the finance minister is in the dark.
+- One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart — Guardian · 01 Jan · https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb
+  Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email , free app or daily news podcast…
 - Iran's winter of rolling shutdowns leaves many with 'no hope' — ABC · 31 Dec · https://www.abc.net.au/news/2026-12-31/iran-war-energy-crisis-economy-rolling-shutdowns-universities/107532884
   A worsening energy crisis, exacerbated by the ongoing war, is paralysing Iran's economy and forcing the closure of public institutions.
 - Renter's Sydney home too hot to sleep in her own bedroom — ABC · 30 Dec · https://www.abc.net.au/news/2026-12-30/nsw-rental-homes-energy-efficiency-dilemma-amid-hot-summer/107533860
@@ -122,8 +126,6 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Foreign Minister Penny Wong says Australia must build international partnerships to protect its interests when powerful nations disregard global rules.
 - Sleepy Canberra postings suddenly turned urgent as Albanese navigated a world in upheaval — ABC · 28 Dec · https://www.abc.net.au/news/2026-12-28/albanese-and-labor-log-big-year-of-foreign-policy/107527724
   Global upheaval rattled Australians' sense of security in 2026, but diplomatic efforts could leave the country better placed to face the year ahead.
-- One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart — Guardian · 01 Jan · https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb
-  Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email , free app or daily news podcast…
 - Prime minister urges Australians to face 2027 challenges 'united' — ABC · 31 Dec · https://www.abc.net.au/news/2026-12-31/anthony-albanese-urges-australians-to-face-new-year-united/107547796
   Anthony Albanese has shared a New Year's Eve message, urging Australians to face 2027 together amid growing anxieties about cyber attacks, AI going rogue and ongoing global conflicts.
 - 2026 was the year we realised how fragile the economy is — ABC · 31 Dec · https://www.abc.net.au/news/2026-12-31/2026-was-the-year-we-realised-how-fragile-the-economy-is/107533494
@@ -136,6 +138,12 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   The Labor premier won a parliamentary majority in 2026 that could take more than a decade to dismantle, yet it was also the first year his political opponents had reason for optimism.
 - Can Albanese recover from this slump? History and the polls have an answer — SMH · 26 Dec · https://www.smh.com.au/politics/federal/can-albanese-recover-from-this-slump-history-and-the-polls-have-an-answer-20261226-p61ncg.html?ref=rss
   Anthony Albanese and Labor are on the skids in the polls. History suggests there may be time to turn it around.
+- Woman and child among 18 killed in Gaza strikes, officials say — ABC · 01 Jan · https://www.abc.net.au/news/2027-01-01/fresh-strikes-in-gaza-city-12-killed/107550508
+  Near-daily Israeli attacks in Gaza have continued ​since Israeli Prime Minister Gadi Eisenkot took office on December 10.
+- PM praises 'terrific' Pat Cummins for 68-minute sandpaper press conference — ABC · 01 Jan · https://www.abc.net.au/news/2027-01-01/anthony-albanese-praises-terrific-pat-cummins/107550476
+  Anthony Albanese has praised Pat Cummins's handling of the ball-tampering furore, with the prime minister labelling his 68-minute press conference as "extraordinary" and his leadership "terrific".
+- What major changes to tax mean for you — SMH · 01 Jan · https://www.smh.com.au/national/what-major-changes-to-tax-mean-for-you-20270101-p61pos.html?ref=rss
+  Major changes to your tax are rolling out in 2027, all aimed at giving your hip pocket a boost.
 - Netanyahu refuses to quit prime minister’s house — SMH · 01 Jan · https://www.smh.com.au/world/middle-east/netanyahu-refuses-to-quit-prime-minister-s-house-20270101-p61plm.html?ref=rss
   The recently ousted Israeli leader is refusing to leave the premier’s residence, forcing new PM Gadi Eisenkot to remain in a hotel.
 - The scrap of paper that ended Howard’s dominance — SMH · 01 Jan · https://www.smh.com.au/politics/federal/the-scrap-of-paper-that-ended-howard-s-dominance-20270101-p61ozw.html?ref=rss
@@ -162,31 +170,23 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   From rogue AI hacks to the global impact of a narrow shipping route in the Middle East, few could have predicted the events of 2026.
 - Labor loses ‘dad vote’ to One Nation while women turn from Coalition to Hanson — SMH · 28 Dec · https://www.smh.com.au/politics/federal/labor-loses-dad-vote-to-one-nation-while-women-turn-from-coalition-to-hanson-20261228-p61mji.html?ref=rss
   Men were crucial to Anthony Albanese’s success at the last election. He might not be able to rely on them next time, the Resolve Political Monitor finds.
-- There’s a mass of speculation about Albanese’s future. It’s overblown — SMH · 28 Dec · https://www.smh.com.au/politics/federal/there-s-a-mass-of-speculation-about-albanese-s-future-it-s-overblown-20261228-p61ojs.html?ref=rss
-  If only there was just one dystopian future looming. But who knows, Donald Trump might yet win that Nobel Peace Prize.
-- ‘Vandalism’: How Mosman will be transformed by $1b apartment frenzy — SMH · 28 Dec · https://www.smh.com.au/politics/nsw/vandalism-how-mosman-will-be-transformed-by-1b-apartment-frenzy-20261228-p61j5w.html?ref=rss
-  Community anger over the NSW government’s decision to bypass the council on major developments is expected to cost Labor votes at the election.
-- ‘Diabolical situation’: Unions fight back against surging One Nation in tight NSW election race — SMH · 28 Dec · https://www.smh.com.au/politics/nsw/diabolical-situation-unions-fight-back-against-surging-one-nation-in-tight-nsw-election-race-20261228-p61n91.html?ref=rss
-  Unions in NSW have launched a counterstrike against Pauline Hanson’s party after internal research showed rising support for One Nation in their ranks.
-- States just one crisis away from fiscal disaster — SMH · 27 Dec · https://www.smh.com.au/politics/federal/states-just-one-crisis-away-from-fiscal-disaster-20261227-p61og0.html?ref=rss
-  And you thought the federal government had budget problems. A new report reveals the deep problems facing almost every state and territory.
-(+4 more not listed)
+(+8 more not listed)
 
 ## Other prominent general stories – one outlet
 - Beyond The Valley cancels first two days due to extreme weather — ABC +1 (SMH) · 27 Dec · https://www.abc.net.au/news/2026-12-27/beyond-the-valley-music-festival-cancels-extreme-weather-vic/107539488
   Organisers of the popular Victorian music festival have shortened the four-day event amid forecasts of extreme heat, strong winds and increased fire danger on Monday and Tuesday.
 - Electrolux says 18,000 customers' credit card details may be stolen — ABC +1 (SMH) · 27 Dec · https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966
   Electrolux Group will begin contacting customers who may have had their credit card details stolen in card-skimming code, which had affected its websites since September.
+- Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire — ABC +1 (SMH) · 26 Dec · https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256
+  One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.
 - Mary Fowler and Nathan Cleary announce engagement on social media — ABC +1 (SMH) · 27 Dec · https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716
   Fowler has posted a series of photos to her Instagram, with text that says: "Hi, this is my fiancé."
 - Live: Tribeca Loyal leads Sydney to Hobart down NSW coast — ABC +1 (SMH) · 26 Dec · https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270
   Supermaxi Tribeca Loyal makes the strongest start and leads down the NSW coast in light winds on day one of the 628-nautical-mile Sydney to Hobart race. Follow live.
-- Power outages, flood rescues in wild weather for NSW — ABC +1 (SMH) · 25 Dec · https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796
-  Destructive weather has brought down powerlines and trees, with more than 20,000 homes and businesses experiencing an uncharacteristically cold Christmas without power.
-- Queen Camilla to miss Christmas Day church service as she recovers from flu — Guardian +1 (SMH) · 25 Dec · https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu
-  King Charles expected to lead other members ​of the royal family at traditional service in Sandringham The queen will miss this year’s Christmas Day church service with the royal family at…
-- Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war — Guardian +1 (BBC) · 01 Jan · https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts
-  However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts…
+- Manhunt under way in WA after woman dies and another hospitalised following alleged attack — Guardian +1 (SMH) · 01 Jan · https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb
+  Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth Get our breaking news email , free app or daily news podcast A major manhunt is…
+- Man killed by suspected homemade firework on NYE — ABC +1 (SMH) · 01 Jan · https://www.abc.net.au/news/2027-01-01/investigation-after-man-killed-by-suspected-homemade-firework/107549770
+  Police are investigating whether homemade fireworks caused the man's death.
 - Revellers flock to secure prime New Year's Eve fireworks spots — ABC +1 (SMH) · 31 Dec · https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430
   Revellers have braved dreary weather to secure a prime viewing spot for the Sydney Harbour New Year's Eve fireworks, ahead of celebrations taking place across the country to mark the start of 2027.
 - Mongolia appoints 11yo boy as new spiritual leader — ABC +1 (SMH) · 29 Dec · https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070
@@ -197,8 +197,8 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the…
 - Perth AI freeway cameras fine 2,600 drivers in two weeks — ABC +1 (SMH) · 27 Dec · https://www.abc.net.au/news/2026-12-27/new-mitchell-freeway-ai-cameras-fine-drivers-/107539074
   New AI cameras along Mitchell Freeway have captured more than 2,600 motorists flouting road rules during the first two weeks of December.
-- Man killed by suspected homemade firework on NYE — ABC +1 (SMH) · 01 Jan · https://www.abc.net.au/news/2027-01-01/investigation-after-man-killed-by-suspected-homemade-firework/107549770
-  Police are investigating whether homemade fireworks caused the man's death.
+- Israeli strikes in Gaza kill at least 18 Palestinians — Guardian +1 (BBC) · 02 Jan · https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank
+  Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated…
 - Iran 'ready for war' as Trump weighs fresh military action — ABC +1 (SMH) · 01 Jan · https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990
   Oil prices rose 6 per cent following news the US president was considering a return to military action.
 - Swimmer dies after being pulled from water at Sydney beach — ABC +1 (SMH) · 30 Dec · https://www.abc.net.au/news/2026-12-30/nsw-swimmer-drowns-at-clovelly-beach-in-sydney/107545998
@@ -211,8 +211,6 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   A jet ski operator has been arrested and charged with causing harm by dangerous driving after allegedly crashing into a boat on Monday night and injuring two people at Murray Bridge.
 - Melbourne man dies after Christmas Day e-scooter crash — ABC +1 (SMH) · 28 Dec · https://www.abc.net.au/news/2026-12-28/vic-fatal-escooter-crash-craigieburn/107539966
   Victoria Police said the 45-year-old man died in hospital after crashing an e-scooter at Craigieburn, in Melbourne's north.
-- Mainland Australia experiences rare Christmas snow in midst of summer — Guardian · 25 Dec · https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer
-  Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia…
 - Australia’s electricity pylons are unpopular. Could a radical redesign change that? — Guardian · 28 Dec · https://www.theguardian.com/environment/2026/dec/28/australias-electricity-pylons-are-unpopular-could-a-radical-redesign-change-that
   With new transmission lines facing growing opposition in rural Australia, some architects argue it’s time to rethink the look of the electricity grid Sign up for climate and environment editor Adam…
 - Shark drone surveillance technology 'refined' as swimmers urged to stay safe — ABC · 27 Dec · https://www.abc.net.au/news/2026-12-27/nsw-shark-attack-water-safety-warning-amid-el-nino-weather/107518628
@@ -223,9 +221,13 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
 - Ukraine on track to connect most renewable energy in almost five years — Guardian · 29 Dec · https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power
   Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in any year since…
-(+696 more not listed)
+- 'The space mission that's kept me awake at night' — BBC · 30 Dec · https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo
+  Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.
+(+701 more not listed)
 
 ## IT services (iTnews, CRN, ARN)
+- NSA identifies vulnerable cryptographic algorithms — iTnews · 01 Jan · https://www.itnews.com.au/news/nsa-identifies-vulnerablecryptographic-algorithms-631301
+  After weeks of speculation.
 - Chemist Warehouse finds breach of declined payments dataset — iTnews · 01 Jan · https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300
   As mycar, Smiggle also joins the hack casualty list.
 - Woolworths restores SAP and cloud infrastructure after cyberattacks — iTnews · 31 Dec · https://www.itnews.com.au/news/woolworths-restores-sap-and-cloud-infrastructure-after-cyberattacks-631298
@@ -238,6 +240,16 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   The Lottery Corporation has been on a years-long transformation journey with QPC to bring in new underlying infrastructure for its contact centre as well as make the most of its existing technology…
 
 ## Technology news (BBC, Guardian)
+- How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality — Guardian · 02 Jan · https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition
+  A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have…
+- Inside the lobbying war over the US AI laws — Guardian · 02 Jan · https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists
+  Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners…
+- Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs — Guardian · 02 Jan · https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers
+  Tutus used to get caught in the wheels of Suzie Birchwood’s chair. Now costumes fitted with electrodes are freeing her to dance without fear Suzie Birchwood has spent years mastering classical ballet…
+- Secondhand electronics marketplaces boomed in 2026 as device prices soared — Guardian · 01 Jan · https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics
+  Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper…
+- The iPhone is turning 20: share your memories — Guardian · 01 Jan · https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories
+  To mark 20 years since the unveiling of the iPhone, we’d like to hear your memories The iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world. More…
 - She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion? — Guardian · 31 Dec · https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai
   The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing…
 - Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation — Guardian · 31 Dec · https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent
@@ -304,14 +316,10 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI…
 - German voice actors who fear being dubbed out of existence by AI — BBC · 26 Dec · https://www.bbc.co.uk/news/articles/c3rrr5gdreveo
   Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.
-- China threatens reprisals as Trump says he'll sign chip controls law — BBC · 25 Dec · https://www.bbc.co.uk/news/articles/c9x22ny8pjpno
-  Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
-- Floating drones use UV light to clear US lakes of dangerous algae — Guardian · 25 Dec · https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones
-  Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat In a tiny office west of downtown Columbus, three researchers are watching a screen…
-- Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026 — Guardian · 25 Dec · https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026
-  Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapse It’s been strange writing this year’s…
 
 ## Cars (CarExpert)
+- 2027 GWM Tank 300 Ultra Hi4-T review: Long-term conclusion — CarExpert · 02 Jan · https://www.carexpert.com.au/car-reviews/2027-gwm-tank-300-ultra-hi4-t-review-long-term-conclusion
+  After two months and 10,000km of rigorous real-world testing, Sean Lander delivers his verdict on the plug-in hybrid GWM Tank 300.
 - The new models the CarExpert team is most excited for in 2027 — CarExpert · 01 Jan · https://www.carexpert.com.au/opinion/the-new-models-the-carexpert-team-is-most-excited-for-in-2027
   We're excited for a number of new electric and electrified models coming to Australia in 2027... plus one wild petrol-powered hot hatch.
 - How CarExpert’s 2026 Australian car market predictions held up — CarExpert · 31 Dec · https://www.carexpert.com.au/car-news/how-carexperts-2026-australian-car-market-predictions-held-up
@@ -334,10 +342,14 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   The CarExpert team published almost 400 new-car reviews in 2026. Here are our five most-read road tests this year.
 
 ## Science (Guardian, BBC)
+- Storm Eric brings snow and ice warnings for parts of UK — BBC · 01 Jan · https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo
+  New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.
+- Set small goals, start something new: how to make new year resolutions that stick, from the experts — Guardian · 01 Jan · https://www.theguardian.com/lifeandstyle/2027/jan/01/how-to-make-new-year-resolutions-that-stick-experts-scientists
+  Thinking of ringing the changes this year? Scientists advise on the best approaches With 2027 upon us, those hoping to make changes may be considering a new year resolution. We ask the experts how to…
+- Trust hopes to return wild beavers to county in 2027 — BBC · 01 Jan · https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o
+  The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding.
 - Wildcats breed in England for first time in a century — BBC · 01 Jan · https://www.bbc.co.uk/news/articles/cmx22y85enewo
   The critically endangered species has been spotted after being released in Somerset in 2025.
-- Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK — BBC · 31 Dec · https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo
-  Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.
 - Yellow weather warning for icy surfaces across NI on NYE — BBC · 31 Dec · https://www.bbc.co.uk/news/articles/cw622g3z2mggo
   The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.
 - Record rainfall and summer heatwaves, NI's weather in 2026 — BBC · 31 Dec · https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o
@@ -380,14 +392,16 @@ Ranked by number of outlets, then by how long they stayed in the feeds.
   Egrets, waxwings and spoonbills have been seen in the North East this year.
 - Can putting away digital screens make for a happier life? — BBC · 27 Dec · https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo
   Many UK adults spend more than four hours online a day - should we do something else with that time?
-- US storms leave over 200,000 without power and travel disrupted on Christmas Day — BBC · 26 Dec · https://www.bbc.co.uk/news/articles/ck055pjm7gyno
-  About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.
-- Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027 — Guardian · 26 Dec · https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans
-  Next month could see un-crewed return of Boeing’s Starliner as timeline looms over Trump’s directive to land Americans on the moon A problematic crew capsule back from the dead, a new home for the…
-- How the West's new animal arrivals are settling in — BBC · 25 Dec · https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo
-  Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.
 
 ## Green economy (ABC, Guardian, Carbon Brief)
+- Nuclear plant could be built in south Wales without UK government signoff — Guardian · 02 Jan · https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff
+  Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns A “micro” nuclear energy plant could be built in south Wales without UK government…
+- Nature boys and girls – here’s your chance to get published in the Guardian — Guardian · 01 Jan · https://www.theguardian.com/environment/2021/aug/27/nature-lovers-guardian-young-country-diary-writers
+  Our wildlife series Young Country Diary is looking for articles about nature in winter – and the age range now includes 15- and 16-years-olds Once again, the Young Country Diary series is open for…
+- UK launches tariffs on high-carbon imports to level playing field for domestic firms — Guardian · 01 Jan · https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports
+  Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steel High-carbon goods imported into the UK are to face financial penalties for the first time, based on their…
+- Could we fix the climate crisis by 2050? This is what it would take — Guardian · 01 Jan · https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take
+  Humanity could turn things around and temperatures could start falling by 2050. But what would that involve, and how could we get there? Ajit Niranjan spoke to experts to find out Imagine it is 2050…
 - Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026 — Carbon Brief · 01 Jan · https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026
   UK electricity demand rose for the third year in a row in 2026, after electric vehicle (EV) use surged, data… The post Analysis: EVs, data centres and summer heat lifts UK electricity use again in…
 - Sculpture exhibition draws on stranded whales to highlight polluted oceans — Guardian · 31 Dec · https://www.theguardian.com/environment/2026/dec/30/sculpture-exhibition-stranded-whales-polluted-oceans
@@ -437,25 +451,25 @@ Daily closes for each holding are in https://raw.githubusercontent.com/RKK76-GH/
 
 | Source | Status | Last success (Sydney) | In feed last run | Address used |
 |---|---|---|---|---|
-| ABC News - Top Stories | OK | 01 Jan 17:47 | 25 | https://www.abc.net.au/news/feed/10719986/rss.xml |
-| SMH - Latest | OK | 01 Jan 17:47 | 20 | https://www.smh.com.au/rss/feed.xml |
-| Guardian - Australia | OK | 01 Jan 17:47 | 20 | https://www.theguardian.com/australia-news/rss |
-| Guardian - World | OK | 01 Jan 17:47 | 45 | https://www.theguardian.com/world/rss |
-| BBC - World | OK | 01 Jan 17:47 | 37 | https://feeds.bbci.co.uk/news/world/rss.xml |
-| iTnews | OK | 01 Jan 17:47 | 20 | https://www.itnews.com.au/rss/rss.ashx |
-| CRN Australia | OK (trial) | 01 Jan 17:47 | 130 | https://www.crn.com.au/rss.xml |
-| ARN | OK (trial) | 01 Jan 17:47 | 20 | https://www.arnnet.com.au/news/feed/ |
-| BBC - Technology | OK | 01 Jan 17:47 | 21 | https://feeds.bbci.co.uk/news/technology/rss.xml |
-| Guardian - Technology | OK | 01 Jan 17:47 | 36 | https://www.theguardian.com/technology/rss |
-| CarExpert | OK | 01 Jan 17:47 | 30 | https://www.carexpert.com.au/feed |
-| Guardian - Science | OK | 01 Jan 17:47 | 26 | https://www.theguardian.com/science/rss |
-| BBC - Science & Environment | OK | 01 Jan 17:47 | 42 | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml |
-| ABC - Climate change | OK | 01 Jan 17:47 | 25 | https://www.abc.net.au/news/feed/1450/rss.xml |
-| Guardian - Australia environment | OK | 01 Jan 17:47 | 43 | https://www.theguardian.com/au/environment/rss |
-| Guardian - Renewable energy | OK | 01 Jan 17:47 | 20 | https://www.theguardian.com/environment/renewableenergy/rss |
-| Carbon Brief | OK | 01 Jan 17:47 | 12 | https://www.carbonbrief.org/feed |
-| Loft For Words - QPR match reports | OK | 01 Jan 17:47 | 0 | https://www.fansnetwork.co.uk/football/queensparkrangers/news/ |
+| ABC News - Top Stories | OK | 02 Jan 03:38 | 25 | https://www.abc.net.au/news/feed/10719986/rss.xml |
+| SMH - Latest | OK | 02 Jan 03:38 | 20 | https://www.smh.com.au/rss/feed.xml |
+| Guardian - Australia | OK | 02 Jan 03:38 | 20 | https://www.theguardian.com/australia-news/rss |
+| Guardian - World | OK | 02 Jan 03:38 | 45 | https://www.theguardian.com/world/rss |
+| BBC - World | OK | 02 Jan 03:38 | 41 | https://feeds.bbci.co.uk/news/world/rss.xml |
+| iTnews | OK | 02 Jan 03:38 | 20 | https://www.itnews.com.au/rss/rss.ashx |
+| CRN Australia | OK (trial) | 02 Jan 03:38 | 130 | https://www.crn.com.au/rss.xml |
+| ARN | OK (trial) | 02 Jan 03:38 | 20 | https://www.arnnet.com.au/news/feed/ |
+| BBC - Technology | OK | 02 Jan 03:38 | 21 | https://feeds.bbci.co.uk/news/technology/rss.xml |
+| Guardian - Technology | OK | 02 Jan 03:38 | 36 | https://www.theguardian.com/technology/rss |
+| CarExpert | OK | 02 Jan 03:38 | 30 | https://www.carexpert.com.au/feed |
+| Guardian - Science | OK | 02 Jan 03:38 | 26 | https://www.theguardian.com/science/rss |
+| BBC - Science & Environment | OK | 02 Jan 03:38 | 42 | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml |
+| ABC - Climate change | OK | 02 Jan 03:38 | 25 | https://www.abc.net.au/news/feed/1450/rss.xml |
+| Guardian - Australia environment | OK | 02 Jan 03:38 | 43 | https://www.theguardian.com/au/environment/rss |
+| Guardian - Renewable energy | OK | 02 Jan 03:38 | 20 | https://www.theguardian.com/environment/renewableenergy/rss |
+| Carbon Brief | OK | 02 Jan 03:38 | 12 | https://www.carbonbrief.org/feed |
+| Loft For Words - QPR match reports | OK | 02 Jan 03:38 | 0 | https://www.fansnetwork.co.uk/football/queensparkrangers/news/ |
 | SEC filings - Adobe (ADBE) | Problem: SEC asks for a contact email: add one as sec_contact in sources.json (trial) | never |  |  |
 | SEC filings - Atlassian (TEAM) | Problem: SEC asks for a contact email: add one as sec_contact in sources.json (trial) | never |  |  |
 
-_Approximate reading cost of this digest: 17,997 tokens._
+_Approximate reading cost of this digest: 18,647 tokens._
