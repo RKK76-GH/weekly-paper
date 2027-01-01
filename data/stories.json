@@ -86,14 +86,14 @@
    ],
    "first_seen": "2026-12-29T12:27:05Z",
    "id": "00657e23a5cd",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-29T05:00:40Z",
    "source": "Guardian - Technology",
    "summary": "Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband Millions of televisions could stop working in 2038 because of two Y2K-style bugs in…",
-   "times_seen": 9,
+   "times_seen": 10,
    "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug"
   },
   "006bfe6bd068": {
@@ -139,14 +139,14 @@
    "categories": [],
    "first_seen": "2026-12-31T23:32:08Z",
    "id": "016b5c93b8a6",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.abc.net.au/news/2027-01-01/north-stradbroke-island-weather-man-baz-brown-best-job-in-world/107489836",
    "outlet": "ABC",
    "pool": "general",
    "published": "2026-12-31T21:20:37Z",
    "source": "ABC News - Top Stories",
    "summary": "Every day, without fail, Baz Brown sets off at 9am and follows a well-trodden path to collect rainfall, temperature and surf data for the Bureau of Meteorology. There are no sleep-ins or holidays…",
-   "times_seen": 1,
+   "times_seen": 2,
    "title": "Baz's workday in paradise is over by 10am, but he never gets a day off"
   },
   "0182f53980f8": {
@@ -158,14 +158,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "0182f53980f8",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T15:24:22Z",
    "source": "Guardian - World",
    "summary": "Evacuation orders issued as forecasters expect ‘extreme and rare’ weather event to bring heavy rain and floods Forecasters are warning of a potentially catastrophic storm across southern California…",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Potentially catastrophic New Year’s storm threatens southern California"
   },
   "0195ebd534fd": {
@@ -194,14 +194,14 @@
    "categories": [],
    "first_seen": "2026-12-28T06:18:07Z",
    "id": "01a804c278f9",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-28T03:37:58Z",
    "source": "BBC - World",
    "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "times_seen": 15,
+   "times_seen": 16,
    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal"
   },
   "025826eb614f": {
@@ -219,24 +219,6 @@
    "summary": "The storm that would have become Cyclone Owen could still bring more than 300mm of rain.",
    "times_seen": 1,
    "title": "Brisbane to swelter as downgraded FNQ cyclone threatens flash flooding"
-  },
-  "028f413c3043": {
-   "categories": [
-    "Bushfires",
-    "Disaster and Emergency Response",
-    "Public Emergencies"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "028f413c3043",
-   "last_seen": "2026-12-24T22:49:42Z",
-   "link": "https://www.abc.net.au/news/2026-12-24/dereel-community-meets-christmas-eve-after-bushfires/107534262",
-   "outlet": "ABC",
-   "pool": "general",
-   "published": "2026-12-24T01:27:28Z",
-   "source": "ABC News - Top Stories",
-   "summary": "With a dozen homes destroyed in this week's Dereel grassfires in western Victoria, residents have raised concerns about delayed emergency alerts.",
-   "times_seen": 3,
-   "title": "Twelve homes destroyed in Victorian bushfires near Ballarat"
   },
   "0296affc0925": {
    "categories": [
@@ -275,14 +257,14 @@
    "categories": [],
    "first_seen": "2026-12-27T23:48:23Z",
    "id": "030d04c20f6a",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.carexpert.com.au/car-news/every-suv-discontinued-in-australia-in-2026",
    "outlet": "CarExpert",
    "pool": "cars",
    "published": "2026-12-27T20:00:00Z",
    "source": "CarExpert",
    "summary": "From budget-friendly light SUVs with petrol engines through to large, luxurious and battery-powered ones, these are the SUVs discontinued in 2026.",
-   "times_seen": 13,
+   "times_seen": 14,
    "title": "Every SUV discontinued in Australia in 2026"
   },
   "03b66ac7fa50": {
@@ -301,6 +283,20 @@
    "times_seen": 1,
    "title": "A tough year for prestige vendors: Sydney’s top 10 sales of 2026"
   },
+  "046b030e80ac": {
+   "categories": [],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "046b030e80ac",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.abc.net.au/news/2027-01-01/nbl-cairns-taipans-adam-forde-referee-new-zealand-breakers/107549118",
+   "outlet": "ABC",
+   "pool": "general",
+   "published": "2026-12-31T20:41:23Z",
+   "source": "ABC News - Top Stories",
+   "summary": "Adam Forde's immediate future as Cairns Taipans coach is up in the air after he swore at an NBL referee during last night's game against the New Zealand Breakers.",
+   "times_seen": 1,
+   "title": "'You don't even f***ing hide it anymore': Coach stood down as NBL probes tirade against referee"
+  },
   "046da2f4f624": {
    "categories": [
     "Russia",
@@ -314,15 +310,31 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "046da2f4f624",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-31T10:00:48Z",
    "source": "Guardian - Technology",
    "summary": "Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world war The Oceania is swaying gently on the Baltic…",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea"
+  },
+  "0471c7d46b6c": {
+   "categories": [
+    "National / NSW"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "0471c7d46b6c",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.smh.com.au/national/nsw/the-council-the-developer-and-the-mysterious-drive-through-restaurant-20270101-p61nq2.html?ref=rss",
+   "outlet": "SMH",
+   "pool": "general",
+   "published": "2027-01-01T03:07:46Z",
+   "source": "SMH - Latest",
+   "summary": "The developer said its planned unnamed drive-through restaurant would be a boon for the Blue Mountains. Residents have very different ideas.",
+   "times_seen": 1,
+   "title": "The council, the developer and the mysterious drive-through restaurant"
   },
   "0481d45d231f": {
    "categories": [
@@ -359,6 +371,29 @@
    "times_seen": 1,
    "title": "‘Rusty relic’ avoids worst-case scenario as larger ship scoops it out of harbour"
   },
+  "04bb3262a012": {
+   "categories": [
+    "Global economy",
+    "Economics",
+    "AI (artificial intelligence)",
+    "Business",
+    "Stock markets",
+    "UK news",
+    "US news",
+    "World news"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "04bb3262a012",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+   "outlet": "Guardian",
+   "pool": "general",
+   "published": "2027-01-01T05:00:10Z",
+   "source": "Guardian - World",
+   "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth…",
+   "times_seen": 2,
+   "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027"
+  },
   "052a2f33638f": {
    "categories": [
     "Global economy",
@@ -386,14 +421,14 @@
    "categories": [],
    "first_seen": "2026-12-28T06:18:07Z",
    "id": "054034d381fd",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
    "outlet": "BBC",
    "pool": "tech",
    "published": "2026-12-28T00:20:31Z",
    "source": "BBC - Technology",
    "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
-   "times_seen": 12,
+   "times_seen": 13,
    "title": "Indian courts have more than 50 million pending cases - can AI help?"
   },
   "056eb8a95634": {
@@ -559,18 +594,32 @@
    "times_seen": 1,
    "title": "Iran war exposed US weaknesses an adversary like China could exploit, secret military report finds"
   },
+  "07a26c32cdcf": {
+   "categories": [],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "07a26c32cdcf",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300",
+   "outlet": "iTnews",
+   "pool": "it",
+   "published": "2027-01-01T06:58:00Z",
+   "source": "iTnews",
+   "summary": "As mycar, Smiggle also joins the hack casualty list.",
+   "times_seen": 1,
+   "title": "Chemist Warehouse finds breach of declined payments dataset"
+  },
   "07c35b44f1c1": {
    "categories": [],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "07c35b44f1c1",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-31T09:06:05Z",
    "source": "BBC - World",
    "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
-   "times_seen": 6,
+   "times_seen": 7,
    "title": "Dozens feared dead after avalanche buries Kashmir village"
   },
   "07f34b85bdd7": {
@@ -586,14 +635,14 @@
    ],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "07f34b85bdd7",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-31T05:00:44Z",
    "source": "Guardian - Technology",
    "summary": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about…",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday"
   },
   "0820eb2c1401": {
@@ -653,14 +702,14 @@
    ],
    "first_seen": "2026-12-25T13:40:05Z",
    "id": "091ddbf26520",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
    "outlet": "Guardian",
    "pool": "science",
    "published": "2026-12-25T13:00:53Z",
    "source": "Guardian - Science",
    "summary": "Next month could see un-crewed return of Boeing’s Starliner as timeline looms over Trump’s directive to land Americans on the moon A problematic crew capsule back from the dead, a new home for the…",
-   "times_seen": 15,
+   "times_seen": 16,
    "title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027"
   },
   "092e970d1321": {
@@ -674,14 +723,14 @@
    ],
    "first_seen": "2026-12-26T18:50:23Z",
    "id": "092e970d1321",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-26T16:00:26Z",
    "source": "Guardian - Technology",
    "summary": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note…",
-   "times_seen": 14,
+   "times_seen": 15,
    "title": "The year the big tech backlash got real"
   },
   "0936cea37f6a": {
@@ -697,14 +746,14 @@
    ],
    "first_seen": "2026-12-27T18:51:04Z",
    "id": "0936cea37f6a",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/environment/2026/dec/28/australias-electricity-pylons-are-unpopular-could-a-radical-redesign-change-that",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-27T14:00:55Z",
    "source": "Guardian - Australia",
    "summary": "With new transmission lines facing growing opposition in rural Australia, some architects argue it’s time to rethink the look of the electricity grid Sign up for climate and environment editor Adam…",
-   "times_seen": 30,
+   "times_seen": 32,
    "title": "Australia’s electricity pylons are unpopular. Could a radical redesign change that?"
   },
   "094467384b2e": {
@@ -1529,14 +1578,14 @@
    "categories": [],
    "first_seen": "2026-12-31T01:01:09Z",
    "id": "143c0eda83ae",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o",
    "outlet": "BBC",
    "pool": "science",
    "published": "2026-12-31T00:10:50Z",
    "source": "BBC - Science & Environment",
    "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
-   "times_seen": 8,
+   "times_seen": 10,
    "title": "England's record-breaking coastal path facing rerouting in battle with sea"
   },
   "145f76001269": {
@@ -1643,14 +1692,14 @@
    ],
    "first_seen": "2026-12-31T23:32:08Z",
    "id": "15b7e8ce1774",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140",
    "outlet": "ABC",
    "pool": "general",
    "published": "2026-12-31T19:11:55Z",
    "source": "ABC News - Top Stories",
    "summary": "South Australia's Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries which rendered him a quadriplegic.",
-   "times_seen": 1,
+   "times_seen": 2,
    "title": "Base jumper who suffered catastrophic injuries used video to change will"
   },
   "15e0a93c61d4": {
@@ -1668,20 +1717,6 @@
    "summary": "President Alexander Stubb said the incident was “very serious and exceptional” but that there was no reason to believe it was a “deliberate directed act against Finland, at least not so far”.",
    "times_seen": 2,
    "title": "Finland says it shot down ‘likely’ Russian cruise missile, reports new airspace violation"
-  },
-  "162fd12c8ec7": {
-   "categories": [],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "162fd12c8ec7",
-   "last_seen": "2026-12-27T13:09:07Z",
-   "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo",
-   "outlet": "BBC",
-   "pool": "science",
-   "published": "2026-12-24T02:24:17Z",
-   "source": "BBC - Science & Environment",
-   "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-   "times_seen": 14,
-   "title": "Final and biggest supermoon of 2026 brightens night sky around the world"
   },
   "1636d3c6af83": {
    "categories": [
@@ -1821,6 +1856,26 @@
    "times_seen": 1,
    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment"
   },
+  "17dae0af1f0b": {
+   "categories": [
+    "Australia news",
+    "Melbourne",
+    "Victoria",
+    "Swimming",
+    "Beach holidays"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "17dae0af1f0b",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+   "outlet": "Guardian",
+   "pool": "general",
+   "published": "2027-01-01T05:27:42Z",
+   "source": "Guardian - Australia",
+   "summary": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The mother of a…",
+   "times_seen": 2,
+   "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft"
+  },
   "17e3e1b2f62b": {
    "categories": [],
    "first_seen": "2026-12-30T23:36:05Z",
@@ -1954,6 +2009,22 @@
    "times_seen": 1,
    "title": "Open AI’s boss is adding prepper amenities to his house. Should we be worried?"
   },
+  "18d4053fbdbf": {
+   "categories": [
+    "World / Middle East"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "18d4053fbdbf",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.smh.com.au/world/middle-east/netanyahu-refuses-to-quit-prime-minister-s-house-20270101-p61plm.html?ref=rss",
+   "outlet": "SMH",
+   "pool": "general",
+   "published": "2027-01-01T05:46:36Z",
+   "source": "SMH - Latest",
+   "summary": "The recently ousted Israeli leader is refusing to leave the premier’s residence, forcing new PM Gadi Eisenkot to remain in a hotel.",
+   "times_seen": 1,
+   "title": "Netanyahu refuses to quit prime minister’s house"
+  },
   "1a9d02be900b": {
    "categories": [
     "Sheikh Hasina",
@@ -1964,14 +2035,14 @@
    ],
    "first_seen": "2026-12-28T18:58:16Z",
    "id": "1a9d02be900b",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-28T06:27:01Z",
    "source": "Guardian - World",
    "summary": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made her…",
-   "times_seen": 11,
+   "times_seen": 12,
    "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh"
   },
   "1b282d15fd83": {
@@ -2390,14 +2461,14 @@
    ],
    "first_seen": "2026-12-29T02:55:55Z",
    "id": "206b8fc0d6e0",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-29T00:40:40Z",
    "source": "Guardian - Australia",
    "summary": "Total fire ban in place as BoM says hot and windy weather, dry air and high fuel loads contributing to extreme to catastrophic conditions in the two states Follow our Australia politics live blog for…",
-   "times_seen": 18,
+   "times_seen": 19,
    "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C"
   },
   "20aa0a7c0f9e": {
@@ -2439,14 +2510,14 @@
    ],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "20ed6ef775f0",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T06:00:44Z",
    "source": "Guardian - World",
    "summary": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar…",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "After 30 years, is the ANC’s domination of South African politics fading?"
   },
   "210fffd7edba": {
@@ -2493,23 +2564,6 @@
    "summary": "Josh Hazlewood removes New Zealand's captain after tea after another solid start from the opening pair. Follow live.",
    "times_seen": 1,
    "title": "Live: Hazlewood removes Latham to provide Australia much-needed boost"
-  },
-  "21ac674a38e4": {
-   "categories": [
-    "Trade Agreements",
-    "Tariffs"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "21ac674a38e4",
-   "last_seen": "2026-12-24T17:14:47Z",
-   "link": "https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346",
-   "outlet": "ABC",
-   "pool": "general",
-   "published": "2026-12-24T01:50:10Z",
-   "source": "ABC News - Top Stories",
-   "summary": "The apparent agreement comes about a week after Donald Trump and Xi Jinping met on the sidelines of the G20 summit in Miami.",
-   "times_seen": 2,
-   "title": "US says trade truce with China extended, but Beijing is silent"
   },
   "21b01a9fe3f8": {
    "categories": [
@@ -2601,14 +2655,14 @@
    ],
    "first_seen": "2026-12-31T23:32:08Z",
    "id": "22bf8678aebd",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.abc.net.au/news/2027-01-01/cubans-in-havana-and-little-havana-react-to-us-strike/107547042",
    "outlet": "ABC",
    "pool": "general",
    "published": "2026-12-31T20:47:18Z",
    "source": "ABC News - Top Stories",
    "summary": "In Cuba's capital, Havana, radiographer Susana Morúa is filled with despair when she thinks about the future for her three-year-old twins.",
-   "times_seen": 1,
+   "times_seen": 2,
    "title": "'I've never been able to buy a toy': Cuban mother despairs for kids' future"
   },
   "22e533b73aa4": {
@@ -2681,20 +2735,6 @@
    "times_seen": 4,
    "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers"
   },
-  "23e42147f32d": {
-   "categories": [],
-   "first_seen": "2026-12-24T00:17:15Z",
-   "id": "23e42147f32d",
-   "last_seen": "2026-12-31T23:32:08Z",
-   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-   "outlet": "BBC",
-   "pool": "general",
-   "published": "2026-12-23T23:54:02Z",
-   "source": "BBC - World",
-   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-   "times_seen": 44,
-   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use"
-  },
   "243d03b1aca7": {
    "categories": [
     "Weather"
@@ -2723,14 +2763,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "2456a2c65773",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T14:18:30Z",
    "source": "Guardian - World",
    "summary": "Guardian review of data from church and rights groups reveals raids and arrests across the country China has been accused by rights organisations and churches of steadily pursuing a crackdown on…",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "China accused of crackdown on unofficial Christian groups in 2026"
   },
   "245a83e4124b": {
@@ -2753,28 +2793,28 @@
    "categories": [],
    "first_seen": "2026-12-31T23:32:08Z",
    "id": "24809cbc963c",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-31T23:26:28Z",
    "source": "BBC - World",
    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "times_seen": 1,
+   "times_seen": 2,
    "title": "Trump raises US auto tariffs on Canada in trade war escalation"
   },
   "248bb00196c2": {
    "categories": [],
    "first_seen": "2026-12-30T11:50:03Z",
    "id": "248bb00196c2",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-30T11:30:30Z",
    "source": "BBC - World",
    "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-   "times_seen": 6,
+   "times_seen": 7,
    "title": "Resident investigated after eight killed in German building collapse"
   },
   "24eb90082da1": {
@@ -2813,14 +2853,14 @@
    ],
    "first_seen": "2026-12-29T12:27:05Z",
    "id": "24ef65fa53ee",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-29T10:09:46Z",
    "source": "Guardian - World",
    "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the…",
-   "times_seen": 10,
+   "times_seen": 11,
    "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed"
   },
   "250e833a4af2": {
@@ -3177,22 +3217,6 @@
    "times_seen": 3,
    "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials"
   },
-  "29445575801d": {
-   "categories": [
-    "National"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "29445575801d",
-   "last_seen": "2026-12-25T05:55:13Z",
-   "link": "https://www.smh.com.au/national/three-children-drown-off-tasmanian-coast-search-for-two-men-continues-20261224-p61opp.html?ref=rss",
-   "outlet": "SMH",
-   "pool": "general",
-   "published": "2026-12-24T06:12:15Z",
-   "source": "SMH - Latest",
-   "summary": "The bodies of three children have been recovered off Tasmania’s east coast after their boat capsized near Bicheno, while hope fades for two missing men.",
-   "times_seen": 2,
-   "title": "Three children drown off Tasmanian coast, search for two men continues"
-  },
   "29519e78334b": {
    "categories": [],
    "first_seen": "2026-12-30T11:50:03Z",
@@ -3315,20 +3339,6 @@
    "times_seen": 1,
    "title": "CommSec hit by third-party data breach"
   },
-  "2adf69a11fc3": {
-   "categories": [],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "2adf69a11fc3",
-   "last_seen": "2026-12-25T19:48:51Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "outlet": "BBC",
-   "pool": "general",
-   "published": "2026-12-24T04:50:47Z",
-   "source": "BBC - World",
-   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "times_seen": 6,
-   "title": "US and China agree to extend trade truce by six months"
-  },
   "2ae644264922": {
    "categories": [
     "National"
@@ -3359,33 +3369,36 @@
    "times_seen": 5,
    "title": "Why the world's seemingly unshakeable powers may be more fragile than they look"
   },
-  "2b4a5a58d344": {
-   "categories": [],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "2b4a5a58d344",
-   "last_seen": "2026-12-24T17:14:47Z",
-   "link": "https://www.abc.net.au/news/2026-12-24/nsw-christmas-snow-falls-in-snowy-mountains/107534266",
-   "outlet": "ABC",
-   "pool": "general",
-   "published": "2026-12-24T03:34:16Z",
-   "source": "ABC News - Top Stories",
-   "summary": "The NSW Snowy Mountains are living up to their name with summer snowfalls coming just in time for Christmas.",
-   "times_seen": 2,
-   "title": "Dreams of a white Christmas as snow blankets parts of NSW"
-  },
   "2b9543158deb": {
    "categories": [],
    "first_seen": "2026-12-31T23:32:08Z",
    "id": "2b9543158deb",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.abc.net.au/news/2027-01-01/vic-capital-file-released-michele-scriva/107527032",
    "outlet": "ABC",
    "pool": "general",
    "published": "2026-12-31T18:18:36Z",
    "source": "ABC News - Top Stories",
    "summary": "After migrating to Australia in 1937, Michele Scriva became involved with the mafia. But the murder that saw him sentenced to death had no links to the criminal underworld.",
-   "times_seen": 1,
+   "times_seen": 2,
    "title": "A key figure in Melbourne's early mafia days stabbed a good Samaritan to death"
+  },
+  "2ba54ec83886": {
+   "categories": [
+    "Explosions",
+    "Police"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "2ba54ec83886",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.abc.net.au/news/2027-01-01/investigation-after-man-killed-by-suspected-homemade-firework/107549770",
+   "outlet": "ABC",
+   "pool": "general",
+   "published": "2027-01-01T04:43:53Z",
+   "source": "ABC News - Top Stories",
+   "summary": "Police are investigating whether homemade fireworks caused the man's death.",
+   "times_seen": 1,
+   "title": "Man killed by suspected homemade firework on NYE"
   },
   "2bfb95902115": {
    "categories": [
@@ -3423,24 +3436,6 @@
    "summary": "",
    "times_seen": 1,
    "title": "Economists fail to read the sickroom"
-  },
-  "2c5a44554c49": {
-   "categories": [
-    "Health",
-    "Coronavirus",
-    "Australia news"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "2c5a44554c49",
-   "last_seen": "2026-12-24T08:47:58Z",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
-   "outlet": "Guardian",
-   "pool": "general",
-   "published": "2026-12-24T05:32:10Z",
-   "source": "Guardian - Australia",
-   "summary": "Rise in Covid-19 notifications in November is likely due to lower population immunity and the new PJ.2.1 variant, authorities say Get our breaking news email , free app or daily news podcast…",
-   "times_seen": 2,
-   "title": "Covid cases surge in lead up to Christmas as new variant spreads in Australia"
   },
   "2c80c83af049": {
    "categories": [
@@ -3484,14 +3479,14 @@
    "categories": [],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "2d48d6267d19",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-30T11:50:23Z",
    "source": "BBC - World",
    "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
-   "times_seen": 5,
+   "times_seen": 6,
    "title": "Corsican crime figure shot dead in French Riviera"
   },
   "2d4b55c89e66": {
@@ -3595,25 +3590,6 @@
    "times_seen": 1,
    "title": "Final preparations for NYE extravaganza on Sydney Harbour"
   },
-  "2effabe1a0df": {
-   "categories": [
-    "Tariffs",
-    "Trade",
-    "Sheep Farming",
-    "Exports"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "2effabe1a0df",
-   "last_seen": "2026-12-24T08:47:58Z",
-   "link": "https://www.abc.net.au/news/2026-12-24/us-trade-panel-recommends-increasing-tariffs-on-australian-lamb/107534178",
-   "outlet": "ABC",
-   "pool": "general",
-   "published": "2026-12-24T02:12:45Z",
-   "source": "ABC News - Top Stories",
-   "summary": "The Australian lamb industry is pondering the repercussions of a possible hike in tariffs on product exported to the US, with the US president set to have the final say.",
-   "times_seen": 1,
-   "title": "Donald Trump to decide if Australian lamb should have higher tariffs"
-  },
   "2f47d9f33daf": {
    "categories": [
     "National / Victoria"
@@ -3675,35 +3651,15 @@
    ],
    "first_seen": "2026-12-28T18:58:16Z",
    "id": "30359e614c7f",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-28T13:00:20Z",
    "source": "Guardian - World",
    "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through…",
-   "times_seen": 11,
+   "times_seen": 12,
    "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism"
-  },
-  "305864888c17": {
-   "categories": [
-    "Australian politics",
-    "Anthony Albanese",
-    "Angus Taylor",
-    "Cost-of-living crisis",
-    "Australia news"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "305864888c17",
-   "last_seen": "2026-12-27T13:09:07Z",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
-   "outlet": "Guardian",
-   "pool": "general",
-   "published": "2026-12-24T06:17:25Z",
-   "source": "Guardian - Australia",
-   "summary": "Prime minister also thanks emergency services, military, healthcare and charity workers Get our breaking news email , free app or daily news podcast Anthony Albanese has acknowledged people will be…",
-   "times_seen": 14,
-   "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages"
   },
   "306302e8667b": {
    "categories": [
@@ -3773,14 +3729,14 @@
    "categories": [],
    "first_seen": "2026-12-25T23:57:39Z",
    "id": "30a16792bd58",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.carexpert.com.au/car-news/top-five-reviews-of-2026",
    "outlet": "CarExpert",
    "pool": "cars",
    "published": "2026-12-25T20:00:00Z",
    "source": "CarExpert",
    "summary": "The CarExpert team published almost 400 new-car reviews in 2026. Here are our five most-read road tests this year.",
-   "times_seen": 21,
+   "times_seen": 22,
    "title": "Top five reviews of 2026"
   },
   "30e452d2cb3f": {
@@ -3842,14 +3798,14 @@
    ],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "31186b5574e4",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-31T02:25:54Z",
    "source": "Guardian - Technology",
    "summary": "Whichever viral animal captured your heart this year – be it Punch the monkey or Neil the seal – you could buy the T-shirt, sticker or mug almost instantly Get our weekend culture and lifestyle email…",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "Monkey see, monkey tee: how internet memes become merch ‘within minutes’"
   },
   "3120f5536bf4": {
@@ -3888,14 +3844,14 @@
    "categories": [],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "3135d8fe8a55",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-30T18:09:22Z",
    "source": "BBC - World",
    "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-   "times_seen": 10,
+   "times_seen": 12,
    "title": "California reels from another winter storm as New Year's parade faces uncertainty"
   },
   "314811441624": {
@@ -3962,49 +3918,32 @@
    "times_seen": 1,
    "title": "‘We are ready for war’: Iran warns of Middle East-wide conflict as Trump mulls new strikes"
   },
-  "31b88656b57a": {
-   "categories": [
-    "Tasmania",
-    "Australia news"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "31b88656b57a",
-   "last_seen": "2026-12-24T22:49:42Z",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
-   "outlet": "Guardian",
-   "pool": "general",
-   "published": "2026-12-24T05:48:38Z",
-   "source": "Guardian - Australia",
-   "summary": "Police say the group of five, including children aged 11, 12 and 14, was checking cray pots when it set out from Bicheno Get our breaking news email , free app or daily news podcast The bodies of…",
-   "times_seen": 6,
-   "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast"
-  },
   "31d5823e014c": {
    "categories": [],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "31d5823e014c",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
    "outlet": "BBC",
    "pool": "science",
    "published": "2026-12-31T12:34:04Z",
    "source": "BBC - Science & Environment",
    "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK"
   },
   "31e97edcba18": {
    "categories": [],
    "first_seen": "2026-12-30T11:50:03Z",
    "id": "31e97edcba18",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-30T08:25:19Z",
    "source": "BBC - World",
    "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-   "times_seen": 6,
+   "times_seen": 7,
    "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years"
   },
   "32170e86948b": {
@@ -4042,14 +3981,14 @@
    ],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "3261b27178f8",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T05:00:43Z",
    "source": "Guardian - World",
    "summary": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines…",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "Chinese engines are powering new wave of Russian drones, experts say"
   },
   "32752836e15c": {
@@ -4084,26 +4023,6 @@
    "summary": "A 39-year-old man who allegedly struck a police officer with his car in Alice Springs on Christmas Eve has been charged with nine offences, including recklessly endangering life and drink-driving.",
    "times_seen": 1,
    "title": "39yo allegedly struck police officer with car in Alice Springs"
-  },
-  "32c92b42d6fa": {
-   "categories": [
-    "Cybercrime",
-    "Australia news",
-    "Hacking",
-    "Inequality",
-    "Welfare"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "32c92b42d6fa",
-   "last_seen": "2026-12-24T08:47:58Z",
-   "link": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
-   "outlet": "Guardian",
-   "pool": "general",
-   "published": "2026-12-24T04:10:09Z",
-   "source": "Guardian - Australia",
-   "summary": "Hackers also claim to have obtained information on disability, homelessness, refugee status and criminal history from government-contracted provider Matchworks Federal employment services provider…",
-   "times_seen": 1,
-   "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data"
   },
   "32ce85f9fbca": {
    "categories": [
@@ -4158,14 +4077,14 @@
    "categories": [],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "341cedabf970",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-30T15:35:16Z",
    "source": "BBC - World",
    "summary": "The latest attacks have drawn condemnation from countries around the world.",
-   "times_seen": 5,
+   "times_seen": 6,
    "title": "Bishop says more than 30 Christians beheaded in Mozambique"
   },
   "34a28e398e64": {
@@ -4193,14 +4112,14 @@
    ],
    "first_seen": "2026-12-30T11:50:03Z",
    "id": "34ad576b12cd",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-30T05:40:44Z",
    "source": "Guardian - World",
    "summary": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée Chalamet Screenings in China of Dune: Part Three will go ahead from…",
-   "times_seen": 6,
+   "times_seen": 7,
    "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks"
   },
   "34b0c617d7eb": {
@@ -4345,24 +4264,6 @@
    "times_seen": 9,
    "title": "The year in Australian politics: one moment made sure inflation would drive Labor to distraction"
   },
-  "366de34bb348": {
-   "categories": [
-    "Bangladesh",
-    "Sheikh Hasina",
-    "South and central Asia"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "366de34bb348",
-   "last_seen": "2026-12-27T13:09:07Z",
-   "link": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-   "outlet": "Guardian",
-   "pool": "general",
-   "published": "2026-12-24T02:00:38Z",
-   "source": "Guardian - World",
-   "summary": "Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024 Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on…",
-   "times_seen": 13,
-   "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says"
-  },
   "372ec5102d79": {
    "categories": [
     "National / NSW"
@@ -4421,14 +4322,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "384e50e492f9",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.abc.net.au/news/2027-01-01/the-2006-super-surprise-that-shocked-the-finance-minister/107507444",
    "outlet": "ABC",
    "pool": "general",
    "published": "2026-12-31T14:10:15Z",
    "source": "ABC News - Top Stories",
    "summary": "It's budget night in 2006, and a bombshell is coming. Even the finance minister is in the dark.",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "The 2006 super 'surprise' that shocked the finance minister"
   },
   "38629cc056d4": {
@@ -4545,35 +4446,15 @@
    "categories": [],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "38c60890cae6",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo",
    "outlet": "BBC",
    "pool": "science",
    "published": "2026-12-31T06:10:39Z",
    "source": "BBC - Science & Environment",
    "summary": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "How heatwaves are causing mass fish deaths"
-  },
-  "391d15692be2": {
-   "categories": [
-    "Community and Society",
-    "Alcohol",
-    "Antisocial Behaviour",
-    "Homelessness",
-    "Crime Prevention"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "391d15692be2",
-   "last_seen": "2026-12-24T17:14:47Z",
-   "link": "https://www.abc.net.au/news/2026-12-24/nt-darwin-antisocial-behaviour-rough-sleeping-alcohol/107529962",
-   "outlet": "ABC",
-   "pool": "general",
-   "published": "2026-12-24T06:21:11Z",
-   "source": "ABC News - Top Stories",
-   "summary": "NT Police have confirmed more people are sleeping rough in the Darwin CBD, as businesses say antisocial behaviour is impacting trade.",
-   "times_seen": 2,
-   "title": "Antisocial behaviour 'terrifying' Darwin business owners"
   },
   "39471f870184": {
    "categories": [
@@ -4760,20 +4641,6 @@
    "times_seen": 2,
    "title": "Countdown to Christmas under way as millions prepare"
   },
-  "3adba5b010fb": {
-   "categories": [],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "3adba5b010fb",
-   "last_seen": "2026-12-24T17:14:47Z",
-   "link": "https://www.abc.net.au/news/2026-12-24/australians-christmas-eve-last-minute-shopping/107532042",
-   "outlet": "ABC",
-   "pool": "general",
-   "published": "2026-12-24T06:03:18Z",
-   "source": "ABC News - Top Stories",
-   "summary": "Amidst the retail chaos triggered by the hack of Woolworths, collapse of David Jones and rising interest rates, Australians are racing to pick up their last-minute prawns and presents.",
-   "times_seen": 2,
-   "title": "Shoppers flock for seafood, last-minute presents on Christmas Eve"
-  },
   "3ae279782a72": {
    "categories": [
     "Miami",
@@ -4957,14 +4824,14 @@
    ],
    "first_seen": "2026-12-24T17:14:47Z",
    "id": "3d18ecb4e81b",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-24T12:00:22Z",
    "source": "Guardian - Technology",
    "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental…",
-   "times_seen": 33,
+   "times_seen": 34,
    "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?"
   },
   "3d6d7b4d9025": {
@@ -4987,14 +4854,14 @@
    "categories": [],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "3d7a53749979",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-30T21:03:27Z",
    "source": "BBC - World",
    "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-   "times_seen": 5,
+   "times_seen": 6,
    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect"
   },
   "3dc7358f1adf": {
@@ -5097,14 +4964,14 @@
    "categories": [],
    "first_seen": "2026-12-26T23:38:40Z",
    "id": "3f280798a3cb",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.carexpert.com.au/opinion/automotive-trends-that-need-to-die-in-2027",
    "outlet": "CarExpert",
    "pool": "cars",
    "published": "2026-12-26T20:00:00Z",
    "source": "CarExpert",
    "summary": "Automakers are making their cars less safe by burying functions in touchscreens, and featuring technology that's so annoying you'll want to turn it off entirely.",
-   "times_seen": 17,
+   "times_seen": 18,
    "title": "Automotive trends that need to die in 2027"
   },
   "3fb91a5f6d64": {
@@ -5270,14 +5137,14 @@
    "categories": [],
    "first_seen": "2026-12-30T11:50:03Z",
    "id": "4131c4d73327",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o",
    "outlet": "BBC",
    "pool": "science",
    "published": "2026-12-30T10:19:59Z",
    "source": "BBC - Science & Environment",
    "summary": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK.",
-   "times_seen": 6,
+   "times_seen": 7,
    "title": "New woodland on course for half a million trees"
   },
   "418e8b74495c": {
@@ -5303,14 +5170,14 @@
    "categories": [],
    "first_seen": "2026-12-29T02:55:55Z",
    "id": "41980779e645",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.abc.net.au/news/2026-12-29/feral-pigs-buffalo-arnhem-land-climate-change-rangers-research/107513482",
    "outlet": "ABC",
    "pool": "general",
    "published": "2026-12-28T20:33:48Z",
    "source": "ABC News - Top Stories",
    "summary": "Arnhem Land rangers say feral animals are \"wrecking our country\" and climate change is making it worse — so they've teamed up with Macquarie University to tackle the problem.",
-   "times_seen": 11,
+   "times_seen": 12,
    "title": "Rangers act on feral pigs, buffalo transforming Arnhem Land flood plains"
   },
   "41b1644e57cf": {
@@ -5363,14 +5230,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "421e05739932",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T13:24:24Z",
    "source": "Guardian - World",
    "summary": "Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in…",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Palestinian-American goes on hunger strike in Israeli detention"
   },
   "422bd13d4dbb": {
@@ -5386,14 +5253,14 @@
    ],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "422bd13d4dbb",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T02:29:02Z",
    "source": "Guardian - World",
    "summary": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several…",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "Trump reportedly mulling new attacks on Iran"
   },
   "426470f51160": {
@@ -5506,14 +5373,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "4443a102516a",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-31T12:00:49Z",
    "source": "Guardian - Technology",
    "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini…",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation"
   },
   "44569904129c": {
@@ -5599,20 +5466,6 @@
    "times_seen": 2,
    "title": "Hobart stadium contract posted online, but 1,000 pages blacked out"
   },
-  "44faf16f4f60": {
-   "categories": [],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "44faf16f4f60",
-   "last_seen": "2026-12-29T02:55:55Z",
-   "link": "https://www.bbc.co.uk/news/articles/cr1553welkl7o",
-   "outlet": "BBC",
-   "pool": "science",
-   "published": "2026-12-24T06:17:34Z",
-   "source": "BBC - Science & Environment",
-   "summary": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
-   "times_seen": 18,
-   "title": "Beavers return to valley after 500-year absence"
-  },
   "45481087cf2d": {
    "categories": [
     "Politics / NSW"
@@ -5656,20 +5509,6 @@
    "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
    "times_seen": 10,
    "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes"
-  },
-  "456ee90ed228": {
-   "categories": [],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "456ee90ed228",
-   "last_seen": "2026-12-25T19:48:51Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
-   "outlet": "BBC",
-   "pool": "general",
-   "published": "2026-12-24T03:20:17Z",
-   "source": "BBC - World",
-   "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-   "times_seen": 6,
-   "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement"
   },
   "45af4f3ae81e": {
    "categories": [
@@ -5732,14 +5571,14 @@
    ],
    "first_seen": "2026-12-29T12:27:05Z",
    "id": "467805c2ae77",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-29T10:36:47Z",
    "source": "Guardian - World",
    "summary": "Households face record annual bill to cover firing up gas plants and turning off windfarms to rebalance network The government’s crisis-hit grid operator is poised to spend almost £5bn to keep the…",
-   "times_seen": 10,
+   "times_seen": 11,
    "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026"
   },
   "46c4473433f9": {
@@ -5904,20 +5743,6 @@
    "summary": "A major clean-up is underway across NSW after wild weather lashed the state.",
    "times_seen": 1,
    "title": "Clean-up underway after wild NSW Christmas weather"
-  },
-  "4821304217e3": {
-   "categories": [],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "4821304217e3",
-   "last_seen": "2026-12-24T17:14:47Z",
-   "link": "https://www.abc.net.au/news/2026-12-24/queensland-police-rav4-weight-issues/107534130",
-   "outlet": "ABC",
-   "pool": "general",
-   "published": "2026-12-24T00:11:52Z",
-   "source": "ABC News - Top Stories",
-   "summary": "The police union president said if officers arrest someone they will have to \"whip out a calculator and determine whether their vehicle is going to be too heavy transporting that prisoner\".",
-   "times_seen": 2,
-   "title": "Qld officers told to carry no more than two people in police vehicle"
   },
   "487d3e483e21": {
    "categories": [
@@ -6133,36 +5958,18 @@
    "times_seen": 3,
    "title": "San Francisco officials release autopsy of educator fatally shot by off-duty CBP officer"
   },
-  "4afc68d984ab": {
-   "categories": [
-    "Holidays",
-    "Travel Preparation",
-    "Industrial Relations"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "4afc68d984ab",
-   "last_seen": "2026-12-24T22:49:42Z",
-   "link": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958",
-   "outlet": "ABC",
-   "pool": "general",
-   "published": "2026-12-24T03:13:01Z",
-   "source": "ABC News - Top Stories",
-   "summary": "Currently there are confirmed cancelled flights across Melbourne, Brisbane, Sydney, Canberra, Hobart, Adelaide, Gold Coast and the Sunshine Coast.",
-   "times_seen": 3,
-   "title": "At least 50 Qantas domestic flights cancelled on Christmas Eve"
-  },
   "4b11ea14a046": {
    "categories": [],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "4b11ea14a046",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-30T11:56:25Z",
    "source": "BBC - World",
    "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-   "times_seen": 5,
+   "times_seen": 6,
    "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage"
   },
   "4b2aa1a98421": {
@@ -6205,6 +6012,23 @@
    "summary": "Annual insurance premiums have skyrocketed 55 per cent since the onset of COVID, making them one of the fastest-rising household expenses.",
    "times_seen": 3,
    "title": "How to save on your insurance in 2027"
+  },
+  "4bc227095579": {
+   "categories": [
+    "Courts",
+    "Scams and Fraud"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "4bc227095579",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.abc.net.au/news/2027-01-01/woman-faces-court-accused-of-defrauding-man-of-million-dollars/107548644",
+   "outlet": "ABC",
+   "pool": "general",
+   "published": "2027-01-01T03:00:51Z",
+   "source": "ABC News - Top Stories",
+   "summary": "Police allege the pair had known each other for nearly 35 years, and that the woman had offered to help the man with his bills.",
+   "times_seen": 1,
+   "title": "Woman accused of defrauding 73yo man of $1.1m over six years"
   },
   "4be473b2048a": {
    "categories": [
@@ -6353,29 +6177,6 @@
    "times_seen": 1,
    "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want"
   },
-  "4d8aba9154c3": {
-   "categories": [
-    "Denmark",
-    "Environment",
-    "Climate crisis",
-    "Business",
-    "World news",
-    "Europe",
-    "Economics",
-    "Economic policy"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "4d8aba9154c3",
-   "last_seen": "2026-12-31T23:32:08Z",
-   "link": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-   "outlet": "Guardian",
-   "pool": "general",
-   "published": "2026-12-24T06:00:54Z",
-   "source": "Guardian - World",
-   "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding…",
-   "times_seen": 28,
-   "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister"
-  },
   "4daa774fe8da": {
    "categories": [
     "World / North America"
@@ -6487,14 +6288,14 @@
    "categories": [],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "4fdcf4788ea9",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-31T15:16:36Z",
    "source": "BBC - World",
    "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Why has the US banned Chinese cars?"
   },
   "5016b727c467": {
@@ -6510,6 +6311,20 @@
    "summary": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
    "times_seen": 13,
    "title": "Final supermoon of 2026 lights up sky across Scotland"
+  },
+  "504fad20672e": {
+   "categories": [],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "504fad20672e",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
+   "outlet": "BBC",
+   "pool": "general",
+   "published": "2027-01-01T01:08:55Z",
+   "source": "BBC - World",
+   "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+   "times_seen": 1,
+   "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver"
   },
   "509eff205f3c": {
    "categories": [],
@@ -6596,14 +6411,14 @@
    "categories": [],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "511f6a982e8f",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-31T06:32:41Z",
    "source": "BBC - World",
    "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan"
   },
   "51604d896f5d": {
@@ -6656,14 +6471,14 @@
    "categories": [],
    "first_seen": "2026-12-31T23:32:08Z",
    "id": "51e7d945427a",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-31T21:46:27Z",
    "source": "BBC - World",
    "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-   "times_seen": 1,
+   "times_seen": 2,
    "title": "Trump says US working to get stranded Americans out of Cuba"
   },
   "5222a687eb1b": {
@@ -6909,23 +6724,6 @@
    "times_seen": 1,
    "title": "Nathan Tinkler returns to coal industry, takes over mine with $315m debt"
   },
-  "56452f4bab48": {
-   "categories": [
-    "US news",
-    "Texas"
-   ],
-   "first_seen": "2026-12-24T00:17:15Z",
-   "id": "56452f4bab48",
-   "last_seen": "2026-12-24T08:47:58Z",
-   "link": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
-   "outlet": "Guardian",
-   "pool": "general",
-   "published": "2026-12-23T23:56:22Z",
-   "source": "Guardian - World",
-   "summary": "Collapse happened near Laredo, on the border with Mexico, and three additional people were injured A warehouse under construction in Texas collapsed on Wednesday, killing three people and injuring…",
-   "times_seen": 2,
-   "title": "Three people killed after warehouse under construction in Texas collapses"
-  },
   "565500cf94ea": {
    "categories": [
     "Women's Health",
@@ -6956,15 +6754,31 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "56d0ec3aec7e",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T11:00:49Z",
    "source": "Guardian - World",
    "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south…",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican"
+  },
+  "56d74e533303": {
+   "categories": [
+    "Business / Companies"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "56d74e533303",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.smh.com.au/business/companies/chemist-warehouse-confirms-4300-customers-impacted-by-breach-20270101-p61pnt.html?ref=rss",
+   "outlet": "SMH",
+   "pool": "general",
+   "published": "2027-01-01T05:30:00Z",
+   "source": "SMH - Latest",
+   "summary": "The pharmacy chain is the latest in a string of major retailers to suffer cybersecurity breaches, alongside Smiggle and Peter Alexander.",
+   "times_seen": 1,
+   "title": "Chemist Warehouse confirms 4300 customers impacted by breach"
   },
   "56fee2a72263": {
    "categories": [
@@ -7003,14 +6817,14 @@
    "categories": [],
    "first_seen": "2026-12-30T02:40:04Z",
    "id": "5766f4c12a78",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-30T02:07:18Z",
    "source": "BBC - World",
    "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "times_seen": 13,
+   "times_seen": 14,
    "title": "Google says cutting-edge AI code stolen in Christmas hack"
   },
   "5793da109cb2": {
@@ -7031,14 +6845,14 @@
    "categories": [],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "57fe0ed7d23c",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo",
    "outlet": "BBC",
    "pool": "science",
    "published": "2026-12-31T06:14:43Z",
    "source": "BBC - Science & Environment",
    "summary": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "Astronaut wants to inspire more girls into space"
   },
   "58643f215813": {
@@ -7084,14 +6898,14 @@
    ],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "58cb47aa7a8f",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T09:08:50Z",
    "source": "Guardian - World",
    "summary": "Official says many houses in Indian Kashmiri village Gund Gul Sheikh, cut off for a week, likely to have been buried About 60 people are believed to have ⁠been killed in an avalanche in Indian…",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "About 60 feared dead in Kashmir avalanche amid heaviest snowfall in decades"
   },
   "58d73c3a6a0f": {
@@ -7270,22 +7084,6 @@
    "times_seen": 1,
    "title": "Fed officials see further rate hikes amid US inflation concern, minutes show"
   },
-  "5a8083b7ebec": {
-   "categories": [
-    "Marine Incidents"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "5a8083b7ebec",
-   "last_seen": "2026-12-24T22:49:42Z",
-   "link": "https://www.abc.net.au/news/2026-12-24/three-bodies-located-in-search-for-recreational-crayfish-boat/107535318",
-   "outlet": "ABC",
-   "pool": "general",
-   "published": "2026-12-24T05:31:49Z",
-   "source": "ABC News - Top Stories",
-   "summary": "Rescuers have located the bodies of three children and a missing boat, with two adults still unaccounted for, in a search near Bicheno off Tasmania's east coast.",
-   "times_seen": 3,
-   "title": "Adults missing, three children found dead after 'absolute tragedy' off Tasmanian coast"
-  },
   "5a874ff2a6e6": {
    "categories": [
     "US weather",
@@ -7307,6 +7105,22 @@
    "summary": "Barrage of storms predicted to bring intense rain and snow across the state, raising the risk of flooding and mudslides California will get drenched again this week as a series of powerful storms are…",
    "times_seen": 1,
    "title": "Strong atmospheric rivers to pummel California with ‘relentless’ stormy weather"
+  },
+  "5acb828eef05": {
+   "categories": [
+    "World / Middle East"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "5acb828eef05",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.smh.com.au/world/middle-east/why-is-trump-threatening-iran-s-mysterious-pickaxe-mountain-site-20270101-p61pn5.html?ref=rss",
+   "outlet": "SMH",
+   "pool": "general",
+   "published": "2027-01-01T05:28:56Z",
+   "source": "SMH - Latest",
+   "summary": "Many former officials and analysts consider the site a daunting target that would be incredibly difficult to destroy from the air.",
+   "times_seen": 1,
+   "title": "Why is Trump threatening Iran’s mysterious Pickaxe Mountain site?"
   },
   "5ae0350420cd": {
    "categories": [
@@ -7380,14 +7194,14 @@
    ],
    "first_seen": "2026-12-28T06:18:07Z",
    "id": "5b82e2c45b7f",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.arnnet.com.au/article/4263624/the-lottery-corporation-strikes-gold-with-qpc-modernisation.html",
    "outlet": "ARN",
    "pool": "it",
    "published": "2026-12-28T06:07:08Z",
    "source": "ARN",
    "summary": "The Lottery Corporation has been on a years-long transformation journey with QPC to bring in new underlying infrastructure for its contact centre as well as make the most of its existing technology…",
-   "times_seen": 12,
+   "times_seen": 13,
    "title": "The Lottery Corporation strikes gold with QPC modernisation"
   },
   "5c175f6b88f4": {
@@ -7412,14 +7226,14 @@
    "categories": [],
    "first_seen": "2026-12-24T17:14:47Z",
    "id": "5c32cc1d2f9b",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-24T16:40:54Z",
    "source": "BBC - World",
    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "times_seen": 35,
+   "times_seen": 36,
    "title": "Sale of Meta smart glasses banned in Netherlands"
   },
   "5c46c1230664": {
@@ -7485,14 +7299,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "5cfc569d352c",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-31T12:00:50Z",
    "source": "Guardian - Technology",
    "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing…",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?"
   },
   "5d1eb018a93c": {
@@ -7503,14 +7317,14 @@
    ],
    "first_seen": "2026-12-26T23:38:40Z",
    "id": "5d1eb018a93c",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.abc.net.au/news/2026-12-27/nsw-shark-attack-water-safety-warning-amid-el-nino-weather/107518628",
    "outlet": "ABC",
    "pool": "general",
    "published": "2026-12-26T19:48:05Z",
    "source": "ABC News - Top Stories",
    "summary": "There is no evidence of an increase in overall shark numbers, but their behaviour has changed, a marine ecology professor says, as authorities ask beachgoers to take safety precautions.",
-   "times_seen": 21,
+   "times_seen": 22,
    "title": "Shark drone surveillance technology 'refined' as swimmers urged to stay safe"
   },
   "5d35c3f20efe": {
@@ -7533,6 +7347,27 @@
    "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school…",
    "times_seen": 7,
    "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz"
+  },
+  "5d9a8ddab743": {
+   "categories": [
+    "Cybercrime",
+    "Consumer affairs",
+    "Business",
+    "Technology",
+    "Australia news",
+    "Retail industry"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "5d9a8ddab743",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+   "outlet": "Guardian",
+   "pool": "general",
+   "published": "2027-01-01T04:54:27Z",
+   "source": "Guardian - Australia",
+   "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news…",
+   "times_seen": 2,
+   "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website"
   },
   "5de3265a467f": {
    "categories": [
@@ -7568,14 +7403,14 @@
    "categories": [],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "5de84ffff17f",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-30T16:12:12Z",
    "source": "BBC - World",
    "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-   "times_seen": 5,
+   "times_seen": 6,
    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says"
   },
   "5e7fc0f0fbb0": {
@@ -7774,6 +7609,20 @@
    "times_seen": 4,
    "title": "Soft plastics recycling 'crisis' as processors face raw material shortage"
   },
+  "616f10f19979": {
+   "categories": [],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "616f10f19979",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+   "outlet": "BBC",
+   "pool": "general",
+   "published": "2027-01-01T02:52:11Z",
+   "source": "BBC - World",
+   "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+   "times_seen": 2,
+   "title": "Tornado hits LA as powerful storm upends California New Year celebrations"
+  },
   "618d4a8a524c": {
    "categories": [
     "Avalanches",
@@ -7860,29 +7709,15 @@
    ],
    "first_seen": "2026-12-31T23:32:08Z",
    "id": "62572db98bfa",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T18:24:38Z",
    "source": "Guardian - World",
    "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this…",
-   "times_seen": 1,
+   "times_seen": 2,
    "title": "Cuba releases dissident arrested shortly after US attack on Havana base"
-  },
-  "628673f997a7": {
-   "categories": [],
-   "first_seen": "2026-12-24T00:17:15Z",
-   "id": "628673f997a7",
-   "last_seen": "2026-12-24T17:14:47Z",
-   "link": "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202",
-   "outlet": "ABC",
-   "pool": "general",
-   "published": "2026-12-23T23:39:20Z",
-   "source": "ABC News - Top Stories",
-   "summary": "Amazon has pulled AI chatbot toys from its Australian stores after an ABC investigation found two gave information about the ingredients for a chemical weapon and details about sexual roleplay.",
-   "times_seen": 3,
-   "title": "AI chatbot kids toy pulled from sale after inappropriate behaviour"
   },
   "62f4fe4472d5": {
    "categories": [
@@ -7983,14 +7818,14 @@
    ],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "63a22b3cf46b",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-30T11:46:55Z",
    "source": "Guardian - Technology",
    "summary": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with…",
-   "times_seen": 10,
+   "times_seen": 12,
    "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert"
   },
   "63df174ddedd": {
@@ -8002,14 +7837,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "63df174ddedd",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T13:05:50Z",
    "source": "Guardian - Australia",
    "summary": "Ministers in 2006 also considered ‘more radical’ options including streamlining of time zones across eastern and central states The Howard government considered using federal law to force holdout…",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show"
   },
   "647a591401b8": {
@@ -8023,14 +7858,14 @@
    ],
    "first_seen": "2026-12-31T23:32:08Z",
    "id": "647a591401b8",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T22:48:10Z",
    "source": "Guardian - World",
    "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection…",
-   "times_seen": 1,
+   "times_seen": 2,
    "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN"
   },
   "64a48d556f46": {
@@ -8156,28 +7991,51 @@
    "categories": [],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "673a3daa9391",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-30T19:17:46Z",
    "source": "BBC - World",
    "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-   "times_seen": 5,
+   "times_seen": 6,
    "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join"
+  },
+  "674a4eda4597": {
+   "categories": [
+    "Uncategorized",
+    "AC",
+    "electricity demand",
+    "EVs",
+    "gas power",
+    "heat waves",
+    "Solar power",
+    "UK electricity"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "674a4eda4597",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+   "outlet": "Carbon Brief",
+   "pool": "green",
+   "published": "2027-01-01T06:00:00Z",
+   "source": "Carbon Brief",
+   "summary": "UK electricity demand rose for the third year in a row in 2026, after electric vehicle (EV) use surged, data… The post Analysis: EVs, data centres and summer heat lifts UK electricity use again in…",
+   "times_seen": 1,
+   "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026"
   },
   "67797e8ff040": {
    "categories": [],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "67797e8ff040",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo",
    "outlet": "BBC",
    "pool": "science",
    "published": "2026-12-31T11:20:21Z",
    "source": "BBC - Science & Environment",
    "summary": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Yellow weather warning for icy surfaces across NI on NYE"
   },
   "6795f32abb82": {
@@ -8222,20 +8080,6 @@
    "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack Why has the US attacked Cuba, and what might happen next? US attacks Cuba – live…",
    "times_seen": 1,
    "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island"
-  },
-  "67aaa3a9ec88": {
-   "categories": [],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "67aaa3a9ec88",
-   "last_seen": "2026-12-25T19:48:51Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o",
-   "outlet": "BBC",
-   "pool": "general",
-   "published": "2026-12-24T04:06:39Z",
-   "source": "BBC - World",
-   "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-   "times_seen": 6,
-   "title": "Singapore bus driver shot dead by police after dramatic expressway chase"
   },
   "68209bad16ee": {
    "categories": [
@@ -8474,14 +8318,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "6ad1c26528a4",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T13:41:41Z",
    "source": "Guardian - World",
    "summary": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after…",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed"
   },
   "6ad26c305e52": {
@@ -8526,14 +8370,14 @@
    "categories": [],
    "first_seen": "2026-12-25T13:40:05Z",
    "id": "6b2f25790700",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
    "outlet": "BBC",
    "pool": "tech",
    "published": "2026-12-25T12:50:42Z",
    "source": "BBC - Technology",
    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-   "times_seen": 31,
+   "times_seen": 32,
    "title": "China threatens reprisals as Trump says he'll sign chip controls law"
   },
   "6b563946bf00": {
@@ -8558,6 +8402,29 @@
    "summary": "Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereignty Full report: Cuban president vows never to surrender Kemi Badenoch and Nigel Farage have been…",
    "times_seen": 2,
    "title": "Badenoch and Farage criticised for silence over US attack on Cuba"
+  },
+  "6b5927eb010c": {
+   "categories": [
+    "Energy industry",
+    "Business",
+    "Electric, hybrid and low-emission cars",
+    "Environment",
+    "Motoring",
+    "Technology",
+    "Energy bills",
+    "Money"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "6b5927eb010c",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+   "outlet": "Guardian",
+   "pool": "general",
+   "published": "2027-01-01T06:00:13Z",
+   "source": "Guardian - World",
+   "summary": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Decades of falling electricity use have come to an end in Great Britain after the growing…",
+   "times_seen": 1,
+   "title": "EVs cause electricity use in Great Britain to climb for third year in a row"
   },
   "6b60508d8e81": {
    "categories": [
@@ -8611,14 +8478,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "6bf75247522c",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T13:05:51Z",
    "source": "Guardian - Australia",
    "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Get our breaking…",
-   "times_seen": 4,
+   "times_seen": 6,
    "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show"
   },
   "6bfb4a624838": {
@@ -8796,14 +8663,14 @@
    "categories": [],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "6eb2efe83018",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-31T11:08:35Z",
    "source": "BBC - World",
    "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Tour bus crashes in Turkey, killing 23 and injuring 25"
   },
   "6ec7fd077849": {
@@ -8904,14 +8771,14 @@
    ],
    "first_seen": "2026-12-26T12:56:39Z",
    "id": "6f9bd6c8e316",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-26T10:00:19Z",
    "source": "Guardian - World",
    "summary": "Designated area over glens and munros would protect ‘darkest skies in Europe that are accessible’ from light pollution It is so dark at Whiteadder reservoir on the edge of Edinburgh that is hard to…",
-   "times_seen": 20,
+   "times_seen": 21,
    "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands"
   },
   "6fb007e68411": {
@@ -8938,14 +8805,14 @@
    "categories": [],
    "first_seen": "2026-12-29T02:55:55Z",
    "id": "7028087f2d36",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno",
    "outlet": "BBC",
    "pool": "tech",
    "published": "2026-12-29T01:44:59Z",
    "source": "BBC - Technology",
    "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
-   "times_seen": 10,
+   "times_seen": 11,
    "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027"
   },
   "704f1133c670": {
@@ -8958,14 +8825,14 @@
    ],
    "first_seen": "2026-12-28T06:18:07Z",
    "id": "704f1133c670",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-28T06:00:12Z",
    "source": "Guardian - Technology",
    "summary": "This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon • More…",
-   "times_seen": 12,
+   "times_seen": 13,
    "title": "The 10 most anticipated video games of 2027"
   },
   "70622fe4c345": {
@@ -9029,14 +8896,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "714003aa1d72",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T13:05:50Z",
    "source": "Guardian - Australia",
    "summary": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Get our daily political email , free app or daily news podcast…",
-   "times_seen": 4,
+   "times_seen": 5,
    "title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says"
   },
   "716fb665e9b6": {
@@ -9086,14 +8953,14 @@
    ],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "7205cbc5c81f",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T05:00:42Z",
    "source": "Guardian - World",
    "summary": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country…",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order"
   },
   "724a433c314f": {
@@ -9102,14 +8969,14 @@
    ],
    "first_seen": "2026-12-30T11:50:03Z",
    "id": "724a433c314f",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.carexpert.com.au/car-news/ford-mustang-recalled-9",
    "outlet": "CarExpert",
    "pool": "cars",
    "published": "2026-12-30T05:47:00Z",
    "source": "CarExpert",
    "summary": "Ford Australia has recalled 15,839 examples of its Mustang sports car due to a fault that could cause one of the front airbags to deploy incorrectly.",
-   "times_seen": 6,
+   "times_seen": 7,
    "title": "Ford Mustang recalled"
   },
   "725ace4b48eb": {
@@ -9140,22 +9007,21 @@
    "times_seen": 4,
    "title": "Why young Australians are drinking less"
   },
-  "735cd44718ab": {
+  "73940fd7c0fd": {
    "categories": [
-    "Singapore",
-    "Asia Pacific"
+    "World / North America"
    ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "735cd44718ab",
-   "last_seen": "2026-12-30T02:40:04Z",
-   "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
-   "outlet": "Guardian",
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "73940fd7c0fd",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.smh.com.au/world/north-america/from-iran-to-cuba-trump-s-taste-for-blood-is-replacing-diplomacy-with-war-20270101-p61phs.html?ref=rss",
+   "outlet": "SMH",
    "pool": "general",
-   "published": "2026-12-24T04:17:18Z",
-   "source": "Guardian - World",
-   "summary": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety Singapore police fatally shot a driver who ploughed his employer’s empty bus…",
-   "times_seen": 21,
-   "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people"
+   "published": "2027-01-01T02:59:05Z",
+   "source": "SMH - Latest",
+   "summary": "Trump’s dangerous missteps mean we are living with unfinished wars in Gaza, Lebanon, Iran and Ukraine.",
+   "times_seen": 1,
+   "title": "From Iran to Cuba, Trump’s taste for blood is replacing diplomacy with war"
   },
   "739d3b97f148": {
    "categories": [
@@ -9278,6 +9144,25 @@
    "times_seen": 2,
    "title": "Christmas Day king tide inundates Brisbane bayside and coastal streets"
   },
+  "74d84433be8b": {
+   "categories": [
+    "Black Deaths In Custody",
+    "Indigenous Australians",
+    "Police",
+    "State and Territory Government"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "74d84433be8b",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.abc.net.au/news/2027-01-01/sa-premier-says-mile-end-death-in-custody-footage-confronting/107549548",
+   "outlet": "ABC",
+   "pool": "general",
+   "published": "2027-01-01T04:25:17Z",
+   "source": "ABC News - Top Stories",
+   "summary": "Footage of an arrest in Adelaide's west in which an Aboriginal man died in custody on Saturday has been described by the SA premier as \"confronting\", with Peter Malinauskas saying the incident has to…",
+   "times_seen": 1,
+   "title": "Death-in-custody arrest footage 'confronting', SA premier says"
+  },
   "753c2b5a1fd7": {
    "categories": [
     "National"
@@ -9347,6 +9232,28 @@
    "times_seen": 3,
    "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl"
   },
+  "75bea70008d1": {
+   "categories": [
+    "Donald Trump",
+    "US news",
+    "Cuba",
+    "World news",
+    "Caribbean",
+    "Americas",
+    "US foreign policy"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "75bea70008d1",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+   "outlet": "Guardian",
+   "pool": "general",
+   "published": "2027-01-01T01:02:27Z",
+   "source": "Guardian - World",
+   "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or…",
+   "times_seen": 1,
+   "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government"
+  },
   "762137993d86": {
    "categories": [
     "Cuba",
@@ -9399,14 +9306,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "770f3a03487f",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T14:49:08Z",
    "source": "Guardian - World",
    "summary": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops. The…",
-   "times_seen": 4,
+   "times_seen": 6,
    "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops"
   },
   "776b7d770d2c": {
@@ -9475,14 +9382,14 @@
    ],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "782e88b45adc",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-30T12:00:20Z",
    "source": "Guardian - Technology",
    "summary": "The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks…",
-   "times_seen": 5,
+   "times_seen": 6,
    "title": "Gigs, AI and the hellish job hunt in today’s San Francisco"
   },
   "7844f8ebf506": {
@@ -9598,14 +9505,14 @@
    ],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "79952f417817",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T06:00:43Z",
    "source": "Guardian - World",
    "summary": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial…",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "Greek cabinet ministers barred from testifying in Predator spyware trial"
   },
   "79b036407008": {
@@ -9671,20 +9578,6 @@
    "times_seen": 2,
    "title": "How to slash your bills and curb your cost of living"
   },
-  "7a51f6173457": {
-   "categories": [],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "7a51f6173457",
-   "last_seen": "2026-12-25T13:40:05Z",
-   "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
-   "outlet": "BBC",
-   "pool": "general",
-   "published": "2026-12-24T03:38:18Z",
-   "source": "BBC - World",
-   "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-   "times_seen": 5,
-   "title": "Peru landslide death toll jumps as rescue efforts continue"
-  },
   "7a930ec922c1": {
    "categories": [
     "Australia news",
@@ -9703,6 +9596,20 @@
    "times_seen": 4,
    "title": "One million brave the rain for Sydney’s New Year celebrations"
   },
+  "7ad7649029cc": {
+   "categories": [],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "7ad7649029cc",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.abc.net.au/news/2027-01-01/in-person-hobbies-social-connections-to-escape-doomscrolling/107523156",
+   "outlet": "ABC",
+   "pool": "general",
+   "published": "2026-12-31T21:14:39Z",
+   "source": "ABC News - Top Stories",
+   "summary": "Looking to escape addictive social media algorithms, Australians are increasingly ditching their screens and embracing in-person hobbies like crafts and sports to foster more meaningful connections…",
+   "times_seen": 1,
+   "title": "'Resurgence of interest' in group activities helping to curb phone addiction"
+  },
   "7af4faf54ad9": {
    "categories": [
     "Games",
@@ -9711,14 +9618,14 @@
    ],
    "first_seen": "2026-12-25T13:40:05Z",
    "id": "7af4faf54ad9",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-25T10:00:49Z",
    "source": "Guardian - Technology",
    "summary": "Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapse It’s been strange writing this year’s…",
-   "times_seen": 23,
+   "times_seen": 24,
    "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026"
   },
   "7af80a143c0f": {
@@ -9771,14 +9678,14 @@
    "categories": [],
    "first_seen": "2026-12-29T21:10:58Z",
    "id": "7bbadd7e1591",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.carexpert.com.au/opinion/the-cars-axed-in-2026-that-well-miss-the-most",
    "outlet": "CarExpert",
    "pool": "cars",
    "published": "2026-12-29T20:00:00Z",
    "source": "CarExpert",
    "summary": "In a year when so many new models were axed, two of these discontinuations are particularly depressing.",
-   "times_seen": 8,
+   "times_seen": 9,
    "title": "The cars axed in 2026 that we'll miss the most"
   },
   "7beae0942e7d": {
@@ -10272,6 +10179,29 @@
    "times_seen": 9,
    "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?"
   },
+  "8020f86b46e2": {
+   "categories": [
+    "Canada",
+    "Trump tariffs",
+    "Automotive industry",
+    "Donald Trump",
+    "Trump administration",
+    "Tariffs",
+    "Business",
+    "International trade"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "8020f86b46e2",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "outlet": "Guardian",
+   "pool": "general",
+   "published": "2026-12-31T23:20:27Z",
+   "source": "Guardian - World",
+   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts…",
+   "times_seen": 1,
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war"
+  },
   "81abcb9af7c1": {
    "categories": [
     "Crime"
@@ -10350,6 +10280,24 @@
    "times_seen": 1,
    "title": "Superquiz, Monday, December 28"
   },
+  "823e2d0cca0d": {
+   "categories": [
+    "Cyber Security",
+    "Cyber Crime",
+    "Retail Industry"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "823e2d0cca0d",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748",
+   "outlet": "ABC",
+   "pool": "general",
+   "published": "2027-01-01T04:01:08Z",
+   "source": "ABC News - Top Stories",
+   "summary": "mycar says partial credit card information for customers who booked services online may have been accessed, while Peter Alexander and Smiggle say the breach of their systems was limited to names…",
+   "times_seen": 1,
+   "title": "Data stolen from mycar, Peter Alexander and Smiggle in latest cyber breaches"
+  },
   "8253e7c0a9ec": {
    "categories": [
     "Ukraine",
@@ -10359,14 +10307,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "8253e7c0a9ec",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T15:55:50Z",
    "source": "Guardian - World",
    "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with…",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends"
   },
   "827bcfbf48cc": {
@@ -10782,14 +10730,14 @@
    "categories": [],
    "first_seen": "2026-12-30T11:50:03Z",
    "id": "88faa732657f",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-30T10:28:38Z",
    "source": "BBC - World",
    "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
-   "times_seen": 6,
+   "times_seen": 7,
    "title": "Co-pilot who survived Nigeria plane crash dies in hospital"
   },
   "892c94afba62": {
@@ -10841,14 +10789,14 @@
    ],
    "first_seen": "2026-12-28T18:58:16Z",
    "id": "893f210d41dd",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-28T09:56:40Z",
    "source": "Guardian - World",
    "summary": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the…",
-   "times_seen": 9,
+   "times_seen": 10,
    "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather"
   },
   "894805bcfe20": {
@@ -10918,6 +10866,25 @@
    "times_seen": 1,
    "title": "US claims Cuba had capability to strike US"
   },
+  "8a11b109af76": {
+   "categories": [
+    "Homicide",
+    "LGBTQIA+",
+    "Missing Person",
+    "Discrimination"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "8a11b109af76",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.abc.net.au/news/2027-01-01/police-renew-appeal-over-death-of-newcastle-teen-michael-swaczak/107549360",
+   "outlet": "ABC",
+   "pool": "general",
+   "published": "2027-01-01T01:23:38Z",
+   "source": "ABC News - Top Stories",
+   "summary": "It was on this day, 37 years ago, that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later, but his death has never been solved.",
+   "times_seen": 1,
+   "title": "Police renew plea for information over suspected 1990 gay hate murder"
+  },
   "8a2522d33846": {
    "categories": [
     "Melbourne",
@@ -10977,14 +10944,14 @@
    ],
    "first_seen": "2026-12-24T17:14:47Z",
    "id": "8a3b702287f0",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/thefilter/2024/dec/27/best-electric-blankets-heated-throws",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-24T10:00:15Z",
    "source": "Guardian - Technology",
    "summary": "Whether you’re looking to cut energy bills or simply cosy up on the sofa, we put 36 warming blankets to the test • The best heated clothes airers Aside from hugging a fluffy hot-water bottle…",
-   "times_seen": 16,
+   "times_seen": 17,
    "title": "‘Like cuddling an oversized fluffy teddy bear’: the best electric blankets and heated throws in the UK – tested"
   },
   "8a80fcb1bd9c": {
@@ -11079,14 +11046,14 @@
    ],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "8b31d36d2646",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
    "outlet": "Guardian",
    "pool": "science",
    "published": "2026-12-30T23:30:34Z",
    "source": "Guardian - Science",
    "summary": "Exclusive: UK researchers find disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Black and Asian women are significantly less likely to have…",
-   "times_seen": 6,
+   "times_seen": 7,
    "title": "Black and Asian women significantly less likely to have successful IVF, study finds"
   },
   "8ba91605f830": {
@@ -11138,6 +11105,29 @@
    "summary": "High pressure building in Canada and Greenland expected to push polar air mass south across the UK by Thursday Heavy snow and ice are expected to trigger travel disruption across much of Scotland on…",
    "times_seen": 2,
    "title": "Heavy snow and ice across Scotland forecast to cause travel disruption"
+  },
+  "8c7d81125f5f": {
+   "categories": [
+    "Datacentres - UK",
+    "Planning policy",
+    "Labour",
+    "Politics",
+    "England",
+    "UK news",
+    "National Grid",
+    "Business"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "8c7d81125f5f",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+   "outlet": "Guardian",
+   "pool": "general",
+   "published": "2027-01-01T06:00:11Z",
+   "source": "Guardian - World",
+   "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if…",
+   "times_seen": 2,
+   "title": "Risks for economy and environment if datacentre rollout bungled, MP warns"
   },
   "8c8dfac8e361": {
    "categories": [],
@@ -11260,14 +11250,14 @@
    ],
    "first_seen": "2026-12-31T23:32:08Z",
    "id": "8dd571177b26",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T20:27:00Z",
    "source": "Guardian - World",
    "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba…",
-   "times_seen": 1,
+   "times_seen": 2,
    "title": "Trump says US working to get stranded Americans out of Cuba"
   },
   "8de813bfee83": {
@@ -11502,14 +11492,14 @@
    "categories": [],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "92639ef865f6",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-30T16:27:31Z",
    "source": "BBC - World",
    "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "times_seen": 5,
+   "times_seen": 6,
    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows"
   },
   "92e5b5915102": {
@@ -11678,14 +11668,14 @@
    ],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "95394d75cb3a",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.carexpert.com.au/car-news/how-carexperts-2026-australian-car-market-predictions-held-up",
    "outlet": "CarExpert",
    "pool": "cars",
    "published": "2026-12-30T21:00:00Z",
    "source": "CarExpert",
    "summary": "How wrong or right were our predictions for 2026? Here’s what was spot-on and a bit spotty from our crystal balling 12 months ago.",
-   "times_seen": 5,
+   "times_seen": 6,
    "title": "How CarExpert’s 2026 Australian car market predictions held up"
   },
   "954ea34c542f": {
@@ -11730,14 +11720,14 @@
    "categories": [],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "959c4f03e123",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-31T01:52:39Z",
    "source": "BBC - World",
    "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-   "times_seen": 6,
+   "times_seen": 8,
    "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
   },
   "95e76b943686": {
@@ -11797,14 +11787,14 @@
    "categories": [],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "9619b3356de8",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-31T12:33:17Z",
    "source": "BBC - World",
    "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes"
   },
   "9634a699faa0": {
@@ -11909,29 +11899,6 @@
    "summary": "Revered by First Nation's people, celebrated by monks and researched by scientists, the secrets of the sacred banyan tree could unlock a cooler future for one of the nation's warmest cities.",
    "times_seen": 3,
    "title": "Nature's air-con and a spiritual guide: Inside the secret life of banyan trees"
-  },
-  "98d99373573e": {
-   "categories": [
-    "Homelessness",
-    "Andy Burnham",
-    "Poverty",
-    "Society",
-    "Politics",
-    "England",
-    "UK news",
-    "Labour"
-   ],
-   "first_seen": "2026-12-24T00:17:15Z",
-   "id": "98d99373573e",
-   "last_seen": "2026-12-24T08:47:58Z",
-   "link": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
-   "outlet": "Guardian",
-   "pool": "general",
-   "published": "2026-12-24T00:01:46Z",
-   "source": "Guardian - World",
-   "summary": "Prime minister reiterates promise to offer every rough sleeper in England a route off the streets by 25 December Andy Burnham has reiterated his promise to offer every rough sleeper in England a…",
-   "times_seen": 2,
-   "title": "Burnham puts homelessness pledge at heart of first Christmas message"
   },
   "98e727b26944": {
    "categories": [
@@ -12050,14 +12017,14 @@
    "categories": [],
    "first_seen": "2026-12-26T18:50:23Z",
    "id": "9bb8b6f8d0a4",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.carexpert.com.au/car-reviews/2027-subaru-forester-review",
    "outlet": "CarExpert",
    "pool": "cars",
    "published": "2026-12-26T13:00:00Z",
    "source": "CarExpert",
    "summary": "The Subaru Forester has long been synonymous with fuss-free family motoring, but a few modern frustrations lessen the appeal of the latest iteration.",
-   "times_seen": 18,
+   "times_seen": 19,
    "title": "2027 Subaru Forester review"
   },
   "9bc655e69cab": {
@@ -12253,14 +12220,14 @@
    "categories": [],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "9ea9f280dbfb",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo",
    "outlet": "BBC",
    "pool": "science",
    "published": "2026-12-31T16:30:59Z",
    "source": "BBC - Science & Environment",
    "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Wildcats breed in England for first time in a century"
   },
   "9f8eedb2a9ca": {
@@ -12350,14 +12317,14 @@
    ],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "9fd67145a1d6",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/games/2026/dec/29/from-gta-to-gamer-brain-to-retro-c64s-our-most-popular-gaming-articles-of-the-year",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-30T15:00:24Z",
    "source": "Guardian - Technology",
    "summary": "​The gaming stories that captured your imagination in 2026 were often as surprising as the games themselves • Don’t get Pushing Buttons delivered to your inbox? Sign up here Happy new year, Pushing…",
-   "times_seen": 5,
+   "times_seen": 6,
    "title": "From GTA to gamer brain to retro C64s: our most popular gaming articles of the year"
   },
   "a03ae2823fe6": {
@@ -12422,6 +12389,29 @@
    "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning…",
    "times_seen": 13,
    "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI"
+  },
+  "a127aa2c7eab": {
+   "categories": [
+    "One Nation",
+    "Gina Rinehart",
+    "Datacentres - Australia",
+    "NSW election 2027",
+    "New South Wales",
+    "New South Wales politics",
+    "Australian politics",
+    "Australia news"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "a127aa2c7eab",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
+   "outlet": "Guardian",
+   "pool": "general",
+   "published": "2027-01-01T04:49:47Z",
+   "source": "Guardian - Australia",
+   "summary": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email , free app or daily news podcast…",
+   "times_seen": 2,
+   "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart"
   },
   "a15269f5d0ed": {
    "categories": [],
@@ -12523,14 +12513,14 @@
    "categories": [],
    "first_seen": "2026-12-24T22:49:42Z",
    "id": "a3bfcb489d53",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.carexpert.com.au/opinion/the-carexpert-teams-favourite-cars-of-2026",
    "outlet": "CarExpert",
    "pool": "cars",
    "published": "2026-12-24T20:00:00Z",
    "source": "CarExpert",
    "summary": "From diesel off-roaders to high-end sports cars, these were our favourite vehicles to drive in 2026.",
-   "times_seen": 25,
+   "times_seen": 26,
    "title": "The CarExpert team's favourite cars of 2026"
   },
   "a45268f062d2": {
@@ -12560,14 +12550,14 @@
    "categories": [],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "a4596e44aa19",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o",
    "outlet": "BBC",
    "pool": "science",
    "published": "2026-12-31T06:52:41Z",
    "source": "BBC - Science & Environment",
    "summary": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "Record rainfall and summer heatwaves, NI's weather in 2026"
   },
   "a49003d2e9a7": {
@@ -12583,20 +12573,6 @@
    "summary": "Australian Talia Gibson rockets to number 36 in the world by the end of 2026 and the young gun is just getting started.",
    "times_seen": 2,
    "title": "Rising star Gibson just getting started after breakout year"
-  },
-  "a4b3be182b78": {
-   "categories": [],
-   "first_seen": "2026-12-24T00:17:15Z",
-   "id": "a4b3be182b78",
-   "last_seen": "2026-12-29T02:55:55Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
-   "outlet": "BBC",
-   "pool": "general",
-   "published": "2026-12-23T23:35:36Z",
-   "source": "BBC - World",
-   "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-   "times_seen": 21,
-   "title": "Severe weather sweeps across US on busiest travel day before Christmas"
   },
   "a4b549095ea3": {
    "categories": [
@@ -12724,14 +12700,14 @@
    ],
    "first_seen": "2026-12-24T17:14:47Z",
    "id": "a5389621ee4d",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-24T17:00:28Z",
    "source": "Guardian - World",
    "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a…",
-   "times_seen": 31,
+   "times_seen": 32,
    "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind"
   },
   "a5a3787fea7d": {
@@ -12806,14 +12782,14 @@
    ],
    "first_seen": "2026-12-28T18:58:16Z",
    "id": "a671312055e4",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
    "outlet": "Guardian",
    "pool": "science",
    "published": "2026-12-28T11:00:18Z",
    "source": "Guardian - Science",
    "summary": "Studies in animals show GLP-1s have effect on life expectancy independent of their ability to cut body mass Weight-loss drugs have revolutionised health, from type 2 diabetes to obesity and…",
-   "times_seen": 11,
+   "times_seen": 12,
    "title": "Weight-loss drugs could slow ageing process, say scientists"
   },
   "a69340c925b2": {
@@ -12880,6 +12856,20 @@
    "summary": "As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing.",
    "times_seen": 3,
    "title": "At least 115 people killed in Congo during days of flooding"
+  },
+  "a7749593784f": {
+   "categories": [],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "a7749593784f",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+   "outlet": "BBC",
+   "pool": "general",
+   "published": "2027-01-01T01:43:18Z",
+   "source": "BBC - World",
+   "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+   "times_seen": 2,
+   "title": "At least 60 dead after avalanche buries Kashmir village"
   },
   "a78279eb29f4": {
    "categories": [],
@@ -12975,14 +12965,14 @@
    "categories": [],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "a882937a3df6",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-30T18:49:24Z",
    "source": "BBC - World",
    "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-   "times_seen": 5,
+   "times_seen": 6,
    "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack"
   },
   "a8d5b90d8250": {
@@ -13028,14 +13018,14 @@
    ],
    "first_seen": "2026-12-26T12:56:39Z",
    "id": "a98f0b290c93",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-26T11:00:22Z",
    "source": "Guardian - Technology",
    "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have…",
-   "times_seen": 15,
+   "times_seen": 16,
    "title": "Cash for cachet: tech bros are buying their way into fashion and film"
   },
   "a9bbd018ed5d": {
@@ -13107,6 +13097,23 @@
    "times_seen": 1,
    "title": "Banned in the harbour, booming in the bay: The Sydney postcodes where jet-ski numbers have soared"
   },
+  "aa4c64d80638": {
+   "categories": [
+    "Crime",
+    "Accidents and Emergency Incidents"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "aa4c64d80638",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250",
+   "outlet": "ABC",
+   "pool": "general",
+   "published": "2027-01-01T05:49:12Z",
+   "source": "ABC News - Top Stories",
+   "summary": "Significant police resources are being sent to a \"serious incident\" in the Western Australian towns of Wagin and Dumbleyung, 230 kilometres south-east of Perth.",
+   "times_seen": 1,
+   "title": "Breaking: Person dead, major police response to 'serious incident' in WA town"
+  },
   "aaf19e001166": {
    "categories": [
     "AI (artificial intelligence)",
@@ -13119,14 +13126,14 @@
    ],
    "first_seen": "2026-12-30T11:50:03Z",
    "id": "aaf19e001166",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-30T08:00:16Z",
    "source": "Guardian - Technology",
    "summary": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and…",
-   "times_seen": 6,
+   "times_seen": 7,
    "title": "AI agents could be tasked with running disinformation drives, experts warn"
   },
   "ab01dbf7d2dc": {
@@ -13177,6 +13184,22 @@
    "times_seen": 1,
    "title": "Mongolia enthrones 11-year-old boy as its new spiritual leader"
   },
+  "aba43b140d68": {
+   "categories": [
+    "Storms"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "aba43b140d68",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.abc.net.au/news/2027-01-01/wingham-taree-storm-damage-leaves-many-without-power/107549518",
+   "outlet": "ABC",
+   "pool": "general",
+   "published": "2027-01-01T04:17:55Z",
+   "source": "ABC News - Top Stories",
+   "summary": "Residents on the NSW Mid North Coast were still cleaning up storm damage when another violent weather front lashed the area.",
+   "times_seen": 1,
+   "title": "Thousands without power as back-to-back storms wreak havoc in NSW"
+  },
   "abaef0a13e09": {
    "categories": [],
    "first_seen": "2026-12-29T21:10:58Z",
@@ -13195,14 +13218,14 @@
    "categories": [],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "abe04bb9b570",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo",
    "outlet": "BBC",
    "pool": "science",
    "published": "2026-12-31T06:13:34Z",
    "source": "BBC - Science & Environment",
    "summary": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026.",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "What hit the headlines in Sussex this year?"
   },
   "abf61cdc7697": {
@@ -13228,14 +13251,14 @@
    "categories": [],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "ac0bc466c3b7",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-31T07:20:23Z",
    "source": "BBC - World",
    "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-   "times_seen": 6,
+   "times_seen": 8,
    "title": "Trump signs legislation to ban Chinese cars from US market"
   },
   "ac3e0fdf9813": {
@@ -13277,14 +13300,14 @@
    "categories": [],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "ac830e0e2fc3",
-   "last_seen": "2026-12-31T17:52:10Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.itnews.com.au/news/woolworths-restores-sap-and-cloud-infrastructure-after-cyberattacks-631298",
    "outlet": "iTnews",
    "pool": "it",
    "published": "2026-12-31T04:30:00Z",
    "source": "iTnews",
    "summary": "Lays out a roadmap for full system recovery.",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Woolworths restores SAP and cloud infrastructure after cyberattacks"
   },
   "acc008dd7428": {
@@ -13355,6 +13378,20 @@
    "times_seen": 3,
    "title": "Queen Camilla to miss Christmas Day church service as she recovers from flu"
   },
+  "ae70b97cb62f": {
+   "categories": [],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "ae70b97cb62f",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo",
+   "outlet": "BBC",
+   "pool": "general",
+   "published": "2027-01-01T00:38:44Z",
+   "source": "BBC - World",
+   "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+   "times_seen": 1,
+   "title": "South Africans turn to drones to help tackle sky-high crime rate"
+  },
   "ae7151846d47": {
    "categories": [
     "New York",
@@ -13388,15 +13425,29 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "aecf05f941d0",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/environment/2026/dec/31/challenging-states-datacentres-fossil-fuel-offenders-climate-court-wins-2026",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T13:30:45Z",
    "source": "Guardian - Australia",
    "summary": "With Cop31 stalled, legal action is proving more effective in holding polluters to account The Cop31 climate talks in Antalya collapsed in November after an impasse over the mention of fossil fuels…",
-   "times_seen": 4,
+   "times_seen": 5,
    "title": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins"
+  },
+  "af3cd407547b": {
+   "categories": [],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "af3cd407547b",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.abc.net.au/news/2027-01-01/motorcyclist-allegedly-passes-police-car-at-double-speed-limit/107549612",
+   "outlet": "ABC",
+   "pool": "general",
+   "published": "2027-01-01T02:02:28Z",
+   "source": "ABC News - Top Stories",
+   "summary": "Police charge a 72-year-old man who was filmed allegedly overtaking a police car in the Perth Hills while doing 70 kilometres per hour above the speed limit, as WA's road toll hits an 18-year high.",
+   "times_seen": 1,
+   "title": "'Bloody idiot' motorcyclist allegedly overtakes police at double the speed limit"
   },
   "af5193ed3e34": {
    "categories": [
@@ -13774,14 +13825,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "b4221301dabd",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T14:43:00Z",
    "source": "Guardian - World",
    "summary": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the return of a stable…",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Conservationists optimistic Florida flamingos can flourish after long absence"
   },
   "b423b959175c": {
@@ -13959,33 +14010,15 @@
    ],
    "first_seen": "2026-12-26T23:38:40Z",
    "id": "b605d9b686c9",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.abc.net.au/news/2026-12-27/el-ni%C3%B1o-is-an-unreliable-predictor-when-it-comes-to-sa-weather/107521252",
    "outlet": "ABC",
    "pool": "green",
    "published": "2026-12-26T20:59:01Z",
    "source": "ABC - Climate change",
    "summary": "While El Niño is a reliable rainfall predictor for the eastern states, it's an unreliable barometer when it comes to South Australia.",
-   "times_seen": 17,
+   "times_seen": 18,
    "title": "El Niño is an unreliable weather predictor when it comes to SA weather"
-  },
-  "b61e6a6523f2": {
-   "categories": [
-    "Wind Energy",
-    "State and Territory Government",
-    "Regional Communities"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "b61e6a6523f2",
-   "last_seen": "2026-12-24T17:14:47Z",
-   "link": "https://www.abc.net.au/news/2026-12-24/darkan-wind-farm-latest-wa-renewable-project-approved/107533054",
-   "outlet": "ABC",
-   "pool": "general",
-   "published": "2026-12-24T02:48:54Z",
-   "source": "ABC News - Top Stories",
-   "summary": "A West Australian energy developer gets the go-ahead for a 92-turbine wind farm in the state's Wheatbelt, with farmers who have signed on to the project confident it will help their properties.",
-   "times_seen": 2,
-   "title": "Green light for $2b wind farm despite concerns over 'underdone' planning"
   },
   "b625c9577ea4": {
    "categories": [
@@ -14041,14 +14074,14 @@
    "categories": [],
    "first_seen": "2026-12-24T22:49:42Z",
    "id": "b680ba7b527b",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo",
    "outlet": "BBC",
    "pool": "science",
    "published": "2026-12-24T22:02:12Z",
    "source": "BBC - Science & Environment",
    "summary": "A Scots-based scientist is spending her Christmas Day working on Christmas Island.",
-   "times_seen": 44,
+   "times_seen": 45,
    "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs"
   },
   "b6a0d45a729f": {
@@ -14111,14 +14144,14 @@
    ],
    "first_seen": "2026-12-28T18:58:16Z",
    "id": "b76c32aa7bee",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-27T07:00:45Z",
    "source": "Guardian - Technology",
    "summary": "We round up the big developments of the year, from better laptops and mobiles to batteries that users can replace themselves It has been an interesting year for consumer electronics. Almost…",
-   "times_seen": 11,
+   "times_seen": 12,
    "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor"
   },
   "b76df9564765": {
@@ -14259,14 +14292,14 @@
    ],
    "first_seen": "2026-12-24T08:47:58Z",
    "id": "b9f025166d5c",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-24T07:00:54Z",
    "source": "Guardian - Technology",
    "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to…",
-   "times_seen": 27,
+   "times_seen": 28,
    "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives"
   },
   "ba9bcdb9d09d": {
@@ -14317,14 +14350,14 @@
    ],
    "first_seen": "2026-12-29T12:27:05Z",
    "id": "bae43cbc4ba5",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-29T06:00:42Z",
    "source": "Guardian - World",
    "summary": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in any year since…",
-   "times_seen": 17,
+   "times_seen": 18,
    "title": "Ukraine on track to connect most renewable energy in almost five years"
   },
   "bb02baa5276d": {
@@ -14351,14 +14384,14 @@
    ],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "bb9e67362f9b",
-   "last_seen": "2026-12-31T17:52:10Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T06:18:30Z",
    "source": "Guardian - Australia",
    "summary": "Australian leader Joel Jammal denies claims it was never an official chapter of US organisation founded by the late Charlie Kirk, as accusations fly over Israel Get our breaking news email , free app…",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country"
   },
   "bbbedf5730ba": {
@@ -14378,20 +14411,36 @@
    "times_seen": 2,
    "title": "Powerful storm poised to hit US east coast amid busy holiday travel season"
   },
+  "bbe5097f40b1": {
+   "categories": [
+    "Business / Companies"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "bbe5097f40b1",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.smh.com.au/business/companies/the-gucci-boss-might-have-started-something-truth-in-marketing-20270101-p61pjd.html?ref=rss",
+   "outlet": "SMH",
+   "pool": "general",
+   "published": "2027-01-01T06:00:00Z",
+   "source": "SMH - Latest",
+   "summary": "What if our CEOs and political leaders adopted the same frank analysis: the customer is always ripe.",
+   "times_seen": 1,
+   "title": "The Gucci boss might have started something: Truth in marketing"
+  },
   "bc8a6bd4a51b": {
    "categories": [
     "Mental Health"
    ],
    "first_seen": "2026-12-31T23:32:08Z",
    "id": "bc8a6bd4a51b",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.abc.net.au/news/2027-01-01/east-arnhem-nt-yolngu-aboriginal-mental-health-solutions/107537732",
    "outlet": "ABC",
    "pool": "general",
    "published": "2026-12-31T21:53:31Z",
    "source": "ABC News - Top Stories",
    "summary": "As the Northern Territory grapples with high mental illness and suicide rates, the East Arnhem region is embracing Yolŋu-led solutions.",
-   "times_seen": 1,
+   "times_seen": 2,
    "title": "Woman makes history as first Yolŋu mental health first aid instructor"
   },
   "bcdaeef5ddf0": {
@@ -14414,14 +14463,14 @@
    "categories": [],
    "first_seen": "2026-12-31T23:32:08Z",
    "id": "bd20e4c41ce6",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.carexpert.com.au/opinion/the-new-models-the-carexpert-team-is-most-excited-for-in-2027",
    "outlet": "CarExpert",
    "pool": "cars",
    "published": "2026-12-31T20:00:00Z",
    "source": "CarExpert",
    "summary": "We're excited for a number of new electric and electrified models coming to Australia in 2027... plus one wild petrol-powered hot hatch.",
-   "times_seen": 1,
+   "times_seen": 2,
    "title": "The new models the CarExpert team is most excited for in 2027"
   },
   "bd2d2838c9d1": {
@@ -14541,15 +14590,31 @@
    ],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "be472458df72",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T05:00:40Z",
    "source": "Guardian - World",
    "summary": "President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it At face value, it’s just a number. But the discrepancy between 47 and 51 may reveal…",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted"
+  },
+  "be8d8c5f6383": {
+   "categories": [
+    "National / WA"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "be8d8c5f6383",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.smh.com.au/national/western-australia/police-respond-to-serious-incident-in-wa-s-south-urgently-seeking-toyota-hilux-20270101-p61po6.html?ref=rss",
+   "outlet": "SMH",
+   "pool": "general",
+   "published": "2027-01-01T05:44:37Z",
+   "source": "SMH - Latest",
+   "summary": "The public safety alert went out about the Toyota on Friday for those in the Wagin-Dumbleyung area.",
+   "times_seen": 1,
+   "title": "Man wanted over holding up WA roadhouse, alleged death of woman"
   },
   "bea7d6216f2b": {
    "categories": [],
@@ -14787,14 +14852,14 @@
    "categories": [],
    "first_seen": "2026-12-26T05:48:10Z",
    "id": "c19c8191276f",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
    "outlet": "BBC",
    "pool": "tech",
    "published": "2026-12-26T00:15:05Z",
    "source": "BBC - Technology",
    "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-   "times_seen": 20,
+   "times_seen": 21,
    "title": "German voice actors who fear being dubbed out of existence by AI"
   },
   "c1ed2df52c5d": {
@@ -14826,14 +14891,14 @@
    ],
    "first_seen": "2026-12-29T21:10:58Z",
    "id": "c20203384b27",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki",
    "outlet": "Guardian",
    "pool": "green",
    "published": "2026-12-29T14:29:51Z",
    "source": "Guardian - Renewable energy",
    "summary": "With air pollution killing about 300,000 EU residents every year, Copenhagen, Stockholm and Helsinki are leading the way in improving air quality It is a form of death that exacts a far greater toll…",
-   "times_seen": 8,
+   "times_seen": 9,
    "title": "‘It’s easy to take clean air for granted here’: how three Nordic capitals became the envy of Europe"
   },
   "c23233ef7fba": {
@@ -14920,14 +14985,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "c2b0ad074917",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T17:05:15Z",
    "source": "Guardian - World",
    "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting…",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran"
   },
   "c32a6697894c": {
@@ -14936,14 +15001,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "c32a6697894c",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.smh.com.au/world/oceania/see-how-the-world-s-biggest-cities-rang-in-the-new-year-20270101-p61pic.html?ref=rss",
    "outlet": "SMH",
    "pool": "general",
    "published": "2026-12-31T17:50:15Z",
    "source": "SMH - Latest",
    "summary": "From Beijing to Berlin, London to Los Angeles, revellers around the world are welcoming 2027 with fireworks and, in the case of Ukraine and Russia, a new year ceasefire.",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "See how the world’s biggest cities rang in the new year"
   },
   "c34e4fdbc449": {
@@ -15152,14 +15217,14 @@
    ],
    "first_seen": "2026-12-26T18:50:23Z",
    "id": "c60a91566066",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-26T15:00:25Z",
    "source": "Guardian - Technology",
    "summary": "From 2026’s future classics such as GTA VI and 007: First Light to family fun with Mario and Rayman – plus some epic quests – here’s all the gaming guaranteed to keep you going till reality bites ●…",
-   "times_seen": 18,
+   "times_seen": 19,
    "title": "Massive missions and family play-alongs: 15 great games to binge on into next year"
   },
   "c60e22c320a4": {
@@ -15187,14 +15252,14 @@
    "categories": [],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "c6437b9e2df5",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-31T08:35:33Z",
    "source": "BBC - World",
    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "Exhausted Cubans want lives to improve but question whether US strikes will help"
   },
   "c675803d59c5": {
@@ -15272,14 +15337,14 @@
    ],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "c7773449803b",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-30T22:30:00Z",
    "source": "Guardian - World",
    "summary": "British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast Yemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they…",
-   "times_seen": 5,
+   "times_seen": 6,
    "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station"
   },
   "c79075ea2126": {
@@ -15303,14 +15368,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "c7ac0fd39cb8",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.abc.net.au/news/2027-01-01/nick-minchin-questions-september-11-pentagon-attack/107511332",
    "outlet": "ABC",
    "pool": "general",
    "published": "2026-12-31T13:56:57Z",
    "source": "ABC News - Top Stories",
    "summary": "Nick Minchin, a former Australian consul-general in New York, uses a speech marking the latest release of cabinet papers to air his doubts about the \"alleged\" Flight 77 crash into the Pentagon during…",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "Howard cabinet minister Minchin questions 9/11 Pentagon terror attack"
   },
   "c7d918c1d25f": {
@@ -15488,14 +15553,14 @@
    "categories": [],
    "first_seen": "2026-12-29T21:10:58Z",
    "id": "cc49136c7c5d",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-29T18:33:55Z",
    "source": "BBC - World",
    "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-   "times_seen": 11,
+   "times_seen": 12,
    "title": "Three dead after storms in US northeast as West Coast braces for more severe weather"
   },
   "cc6093735216": {
@@ -15557,6 +15622,41 @@
    "times_seen": 21,
    "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood"
   },
+  "cd0241f9fcbd": {
+   "categories": [
+    "New South Wales",
+    "Australia news",
+    "Rural and regional Australia"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "cd0241f9fcbd",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
+   "outlet": "Guardian",
+   "pool": "general",
+   "published": "2027-01-01T04:55:18Z",
+   "source": "Guardian - Australia",
+   "summary": "Karen Maree Richardson, 56, who was allegedly entrusted to pay old friend’s bills, charged with 18 counts of fraud and denied bail Get our breaking news email , free app or daily news podcast A…",
+   "times_seen": 2,
+   "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts"
+  },
+  "cd2e11b376d6": {
+   "categories": [
+    "Weather Warnings",
+    "Cyclones"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "cd2e11b376d6",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.abc.net.au/news/2027-01-01/nt-bom-tropical-low-moderate-chance-cyclone/107549724",
+   "outlet": "ABC",
+   "pool": "general",
+   "published": "2027-01-01T04:05:45Z",
+   "source": "ABC News - Top Stories",
+   "summary": "The BOM forecasts a tropical low will bring heavy rainfall and storms to the NT's north east Arnhem Land region, with a moderate chance the weather system will develop into a cyclone on Sunday.",
+   "times_seen": 1,
+   "title": "Tropical low developing with heavy rainfall forecast for NT, Qld"
+  },
   "cd7139682539": {
    "categories": [
     "Coffee",
@@ -15569,14 +15669,14 @@
    ],
    "first_seen": "2026-12-27T13:09:07Z",
    "id": "cd7139682539",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/thefilter/2026/dec/27/delonghi-stilosa-ec230-coffee-espresso-machine-review",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-27T10:00:49Z",
    "source": "Guardian - Technology",
    "summary": "An affordable, compact and capable model that’s the perfect first step towards manual espresso obsession • The best espresso machines for your home, tested Stilosa is Italian for stylish or elegant…",
-   "times_seen": 12,
+   "times_seen": 13,
    "title": "Outrageously good, ludicrously cheap: De’Longhi Stilosa EC230 coffee machine review"
   },
   "cdbc5468d285": {
@@ -15613,14 +15713,14 @@
    "categories": [],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "cdf7ddde83f1",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-30T15:32:19Z",
    "source": "BBC - World",
    "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-   "times_seen": 10,
+   "times_seen": 12,
    "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio"
   },
   "ce042d733476": {
@@ -15647,14 +15747,14 @@
    ],
    "first_seen": "2026-12-25T13:40:05Z",
    "id": "ce44b299597a",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-25T08:50:57Z",
    "source": "Guardian - Australia",
    "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia…",
-   "times_seen": 33,
+   "times_seen": 34,
    "title": "Mainland Australia experiences rare Christmas snow in midst of summer"
   },
   "ceb6a2011b98": {
@@ -15867,14 +15967,14 @@
    ],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "d16f68aadb2d",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T08:00:45Z",
    "source": "Guardian - World",
    "summary": "Search for extraterrestrial life has largely relied on scanning for radio signals but experts now look for unusual events Staring at a tree stump surrounded by litter, a small boy and his stuffed…",
-   "times_seen": 4,
+   "times_seen": 5,
    "title": "Scientists taking ingenious steps in search for aliens"
   },
   "d17a077e6951": {
@@ -15932,46 +16032,29 @@
    "categories": [],
    "first_seen": "2026-12-31T23:32:08Z",
    "id": "d1fe6642cddd",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-31T17:09:13Z",
    "source": "BBC - World",
    "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-   "times_seen": 1,
+   "times_seen": 2,
    "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him"
   },
   "d217b3631147": {
    "categories": [],
    "first_seen": "2026-12-30T11:50:03Z",
    "id": "d217b3631147",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-30T06:05:25Z",
    "source": "BBC - World",
    "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-   "times_seen": 15,
+   "times_seen": 16,
    "title": "'The space mission that's kept me awake at night'"
-  },
-  "d28f2ebc1eef": {
-   "categories": [
-    "State and Territory Parliament",
-    "Laws"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "d28f2ebc1eef",
-   "last_seen": "2026-12-24T17:14:47Z",
-   "link": "https://www.abc.net.au/news/2026-12-24/victoria-parliament-passes-adult-crime-adult-time-laws/107534420",
-   "outlet": "ABC",
-   "pool": "general",
-   "published": "2026-12-24T00:40:04Z",
-   "source": "ABC News - Top Stories",
-   "summary": "The Victorian government's much-anticipated youth justice law changes have passed, but efforts from the Greens, Labor and One Nation have delayed multiple bills the Coalition had hoped to pass before…",
-   "times_seen": 2,
-   "title": "One Nation, Greens and Labor delay Jess Wilson's Christmas reform rush"
   },
   "d299b0234e43": {
    "categories": [
@@ -15980,14 +16063,14 @@
    ],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "d299b0234e43",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T06:57:46Z",
    "source": "Guardian - World",
    "summary": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate…",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey"
   },
   "d2a11d8dc79d": {
@@ -16046,14 +16129,14 @@
    "categories": [],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "d2b470348b1f",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-31T10:11:44Z",
    "source": "BBC - World",
    "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-   "times_seen": 2,
+   "times_seen": 3,
    "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges"
   },
   "d2c489824b00": {
@@ -16108,14 +16191,14 @@
    ],
    "first_seen": "2026-12-28T18:58:16Z",
    "id": "d2ed8e25ba7e",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-28T13:06:30Z",
    "source": "Guardian - World",
    "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at…",
-   "times_seen": 11,
+   "times_seen": 12,
    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh"
   },
   "d2ee7ba43512": {
@@ -16585,6 +16668,22 @@
    "times_seen": 2,
    "title": "Man charged after decorated police officer dies in foot chase"
   },
+  "d77aeea51de2": {
+   "categories": [
+    "National / Queensland"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "d77aeea51de2",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.smh.com.au/national/queensland/suspected-homemade-fireworks-kill-queensland-man-on-nye-20270101-p61pnw.html?ref=rss",
+   "outlet": "SMH",
+   "pool": "general",
+   "published": "2027-01-01T04:44:56Z",
+   "source": "SMH - Latest",
+   "summary": "The 55-year-old man was declared dead at the scene.",
+   "times_seen": 1,
+   "title": "Suspected homemade fireworks kill Queensland man on NYE"
+  },
   "d7b972dc25c6": {
    "categories": [],
    "first_seen": "2026-12-30T11:50:03Z",
@@ -16614,29 +16713,6 @@
    "summary": "Even if your banking or credit card details haven’t been compromised, credit reporting bodies warn you could be targeted in months to come.",
    "times_seen": 1,
    "title": "‘Not in the clear’: The biggest mistake Australians could make after being hacked"
-  },
-  "d7ec118a3f34": {
-   "categories": [
-    "Energy",
-    "Gas",
-    "Victoria",
-    "Victorian politics",
-    "Jess Wilson",
-    "Coalition",
-    "Australia news",
-    "Australian politics"
-   ],
-   "first_seen": "2026-12-24T17:14:47Z",
-   "id": "d7ec118a3f34",
-   "last_seen": "2026-12-29T02:55:55Z",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
-   "outlet": "Guardian",
-   "pool": "general",
-   "published": "2026-12-24T01:07:00Z",
-   "source": "Guardian - Australia",
-   "summary": "The Wilson government says it will allow more gas exploration but experts say that won’t address the shortage and household bills will be higher Sign up for climate and environment editor Adam…",
-   "times_seen": 11,
-   "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem"
   },
   "d7fd03b18ee5": {
    "categories": [
@@ -16861,6 +16937,20 @@
    "times_seen": 1,
    "title": "Mother and son fighting for life after Queensland fire"
   },
+  "db6a45f9a1b1": {
+   "categories": [],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "db6a45f9a1b1",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.abc.net.au/news/2027-01-01/australia-men-and-women-qualify-cricket-la-olympics/107550078",
+   "outlet": "ABC",
+   "pool": "general",
+   "published": "2027-01-01T04:36:02Z",
+   "source": "ABC News - Top Stories",
+   "summary": "There was never much doubt that the men's and women's teams would feature as the sport returns to the Olympics after more than a century's absence, but they will nevertheless be pleased to have it…",
+   "times_seen": 1,
+   "title": "Aussie cricketers confirm spot in LA 2028 Olympic Games"
+  },
   "db6d05954cc2": {
    "categories": [
     "Biodiversity",
@@ -16945,14 +17035,14 @@
    ],
    "first_seen": "2026-12-31T23:32:08Z",
    "id": "dbfb4cd50757",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.abc.net.au/news/2027-01-01/childhood-dementia-among-conditions-causing-kids-to-lose-skills/107545052",
    "outlet": "ABC",
    "pool": "general",
    "published": "2026-12-31T18:07:26Z",
    "source": "ABC News - Top Stories",
    "summary": "Hux's parents Liska and Kel Bendon soon learned their son was experiencing what is known as developmental regression, estimated to affect at least one child a day in Australia.",
-   "times_seen": 1,
+   "times_seen": 2,
    "title": "Experts push for greater awareness around childhood developmental regression"
   },
   "dc30a24d099c": {
@@ -16973,6 +17063,20 @@
    "summary": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight more as Moscow and…",
    "times_seen": 5,
    "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations"
+  },
+  "dc5a38395143": {
+   "categories": [],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "dc5a38395143",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.abc.net.au/news/2027-01-01/how-the-world-welcomed-2027/107548846",
+   "outlet": "ABC",
+   "pool": "general",
+   "published": "2026-12-31T20:26:05Z",
+   "source": "ABC News - Top Stories",
+   "summary": "From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.",
+   "times_seen": 1,
+   "title": "Landmarks light up around the world to welcome 2027"
   },
   "dc81833d5f2e": {
    "categories": [
@@ -17025,14 +17129,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "dd041fd1ce5a",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T15:45:21Z",
    "source": "Guardian - World",
    "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row Business live – latest updates The FTSE 100 has equalled its longest run of annual gains, rising by more…",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "FTSE 100 ends the year 10% up despite war and rising interest rates"
   },
   "dd4fa10823a3": {
@@ -17055,14 +17159,14 @@
    "categories": [],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "dd701e58f1a0",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-30T18:02:06Z",
    "source": "BBC - World",
    "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-   "times_seen": 10,
+   "times_seen": 12,
    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement"
   },
   "ddc2c7368a94": {
@@ -17164,14 +17268,14 @@
    "categories": [],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "dec84be320f6",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o",
    "outlet": "BBC",
    "pool": "science",
    "published": "2026-12-30T14:14:11Z",
    "source": "BBC - Science & Environment",
    "summary": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
-   "times_seen": 5,
+   "times_seen": 6,
    "title": "Butterfly numbers booming in an 'unlikely spot'"
   },
   "df22c479ed36": {
@@ -17190,20 +17294,6 @@
    "times_seen": 1,
    "title": "Christmas Eve cocaine haul worth $60 million, police say"
   },
-  "df63810c882a": {
-   "categories": [],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "df63810c882a",
-   "last_seen": "2026-12-25T19:48:51Z",
-   "link": "https://www.abc.net.au/news/2026-12-24/pm-and-opposition-leader-wish-australians-merry-christmas/107534934",
-   "outlet": "ABC",
-   "pool": "general",
-   "published": "2026-12-24T05:11:16Z",
-   "source": "ABC News - Top Stories",
-   "summary": "Prime Minister Anthony Albanese offers Christmas cheer, while Opposition Leader Angus Taylor turns to cost-of-living pressures.",
-   "times_seen": 6,
-   "title": "A tale of two Christmas messages as Albanese and Taylor strike very different notes"
-  },
   "dfae56851528": {
    "categories": [
     "China",
@@ -17214,14 +17304,14 @@
    ],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "dfae56851528",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T05:15:51Z",
    "source": "Guardian - World",
    "summary": "Lawmakers and automotive giants had sounded ​the alarm over national security and job concerns President Donald Trump has signed legislation to ban Chinese ⁠car sales in the US until at least 2042…",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "Trump signs bill banning Chinese car sales in US until at least 2042"
   },
   "dff6480d05dc": {
@@ -17257,14 +17347,14 @@
    ],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "e05ecd6830d4",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-30T19:53:28Z",
    "source": "Guardian - World",
    "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is…",
-   "times_seen": 7,
+   "times_seen": 8,
    "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur"
   },
   "e0673e17422f": {
@@ -17399,14 +17489,14 @@
    ],
    "first_seen": "2026-12-31T23:32:08Z",
    "id": "e178f3d9bbef",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.abc.net.au/news/2027-01-01/gadi-eisenkot-faces-first-test-in-anti-arab-protests/107540758",
    "outlet": "ABC",
    "pool": "general",
    "published": "2026-12-31T18:42:58Z",
    "source": "ABC News - Top Stories",
    "summary": "Violence has spiralled in Israel on Saturday nights over the past three weeks as right-wing supporters protest the new Eisenkot government.",
-   "times_seen": 1,
+   "times_seen": 2,
    "title": "Eisenkot faces first test as anti-Arab protests grip Israel"
   },
   "e194a2f183b9": {
@@ -17563,14 +17653,14 @@
    "categories": [],
    "first_seen": "2026-12-28T18:58:16Z",
    "id": "e397878c0ef6",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.carexpert.com.au/car-reviews/2027-gwm-haval-jolion-review",
    "outlet": "CarExpert",
    "pool": "cars",
    "published": "2026-12-28T13:00:00Z",
    "source": "CarExpert",
    "summary": "The Haval Jolion is one of the most popular cars on sale in the country, but what is the entry-level variant of the cheapest GWM really like?",
-   "times_seen": 11,
+   "times_seen": 12,
    "title": "2027 GWM Haval Jolion review"
   },
   "e3ba6cebc83d": {
@@ -17784,14 +17874,14 @@
    "categories": [],
    "first_seen": "2026-12-30T02:40:04Z",
    "id": "e627483e7c68",
-   "last_seen": "2026-12-31T17:52:10Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291",
    "outlet": "iTnews",
    "pool": "it",
    "published": "2026-12-29T23:13:00Z",
    "source": "iTnews",
    "summary": "In data breach.",
-   "times_seen": 6,
+   "times_seen": 7,
    "title": "Google says hacker stole code of two Gemini AI models"
   },
   "e6aebc9e7adc": {
@@ -17839,14 +17929,14 @@
    ],
    "first_seen": "2026-12-31T17:52:10Z",
    "id": "e6dfd82bb15b",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T15:38:06Z",
    "source": "Guardian - World",
    "summary": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out…",
-   "times_seen": 4,
+   "times_seen": 6,
    "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low"
   },
   "e756b5a8600a": {
@@ -17980,31 +18070,15 @@
    ],
    "first_seen": "2026-12-28T06:18:07Z",
    "id": "e936db2c7d9e",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/science/2026/dec/28/starwatch-jupiter-mars-star-regulus",
    "outlet": "Guardian",
    "pool": "science",
    "published": "2026-12-28T06:00:14Z",
    "source": "Guardian - Science",
    "summary": "star in Leo constellation offers useful reference point for tracking movements of the two planets Track down two bright planets with a brilliant star in between this week. The planets are Jupiter and…",
-   "times_seen": 12,
+   "times_seen": 13,
    "title": "Starwatch: Jupiter and Mars flank bright star Regulus"
-  },
-  "e94adcca4977": {
-   "categories": [
-    "Courts"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "e94adcca4977",
-   "last_seen": "2026-12-24T17:14:47Z",
-   "link": "https://www.abc.net.au/news/2026-12-24/marat-ganiev-guilty-plea-isla-bell-death/107534820",
-   "outlet": "ABC",
-   "pool": "general",
-   "published": "2026-12-24T01:37:36Z",
-   "source": "ABC News - Top Stories",
-   "summary": "Marat Ganiev, 55, has pleaded guilty to charges relating to the death of 19-year-old Melbourne woman Isla Bell, whose remains were discovered at a tip in 2024.",
-   "times_seen": 2,
-   "title": "Man linked to Isla Bell's death pleads guilty to charges"
   },
   "e94fa85281ab": {
    "categories": [
@@ -18068,27 +18142,6 @@
    "times_seen": 3,
    "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories"
   },
-  "ea034e7bba6a": {
-   "categories": [
-    "Texas",
-    "US immigration",
-    "US news",
-    "Trump administration",
-    "ICE (US Immigration and Customs Enforcement)",
-    "US politics"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "ea034e7bba6a",
-   "last_seen": "2026-12-24T08:47:58Z",
-   "link": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
-   "outlet": "Guardian",
-   "pool": "general",
-   "published": "2026-12-24T00:56:48Z",
-   "source": "Guardian - World",
-   "summary": "Shooting of Wilber Rafael Garcés Pérez during September traffic stop became flashpoint in US immigration debate Federal authorities have released a Venezuelan man who was shot by an ICE agent during…",
-   "times_seen": 1,
-   "title": "Venezuelan man shot by ICE in Texas released from federal custody"
-  },
   "ea286b85350a": {
    "categories": [
     "National"
@@ -18141,14 +18194,14 @@
    "categories": [],
    "first_seen": "2026-12-30T23:36:05Z",
    "id": "ead0b52b3537",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.carexpert.com.au/car-reviews/2027-mazda-3-review",
    "outlet": "CarExpert",
    "pool": "cars",
    "published": "2026-12-30T13:00:00Z",
    "source": "CarExpert",
    "summary": "There's little left to learn about Mazda's seasoned small car, though its strengths and weaknesses are more apparent than ever heading into 2027.",
-   "times_seen": 5,
+   "times_seen": 6,
    "title": "2027 Mazda 3 review"
   },
   "eb0486088e42": {
@@ -18311,14 +18364,14 @@
    ],
    "first_seen": "2026-12-29T02:55:55Z",
    "id": "ec9232891ade",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.abc.net.au/news/2026-12-29/scientists-protect-tiny-rare-mountain-top-nursery-frogs/107474574",
    "outlet": "ABC",
    "pool": "green",
    "published": "2026-12-28T21:06:10Z",
    "source": "ABC - Climate change",
    "summary": "Scattered across the tips of Far North Queensland's tallest mountains live rare frog species that scientists are hoping to protect.",
-   "times_seen": 10,
+   "times_seen": 11,
    "title": "Scientists rush to protect endangered frogs isolated on mountains"
   },
   "ec9385e9ef60": {
@@ -18463,14 +18516,14 @@
    ],
    "first_seen": "2026-12-30T11:50:03Z",
    "id": "edcbd8dd4225",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-30T09:33:30Z",
    "source": "Guardian - World",
    "summary": "Britons with goal of slimming down urged to resist opting for potentially dangerous, cut-price options While many Britons will start the new year with plans to lose weight, they could be putting…",
-   "times_seen": 7,
+   "times_seen": 8,
    "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers"
   },
   "ee4ff631e54d": {
@@ -18488,23 +18541,6 @@
    "summary": "One of Australia’s largest non-bank loan providers was targeted by fraudsters who used a global credit reporting agency to get information.",
    "times_seen": 1,
    "title": "Three-day window: Fraudsters gain access to non-bank customers’ credit data"
-  },
-  "ee515536d75f": {
-   "categories": [
-    "Travel Preparation",
-    "Cyber Security"
-   ],
-   "first_seen": "2026-12-24T00:17:15Z",
-   "id": "ee515536d75f",
-   "last_seen": "2026-12-24T17:14:47Z",
-   "link": "https://www.abc.net.au/news/2026-12-24/christmas-cyber-attack-warning-for-australian-travellers/107534222",
-   "outlet": "ABC",
-   "pool": "general",
-   "published": "2026-12-24T00:00:50Z",
-   "source": "ABC News - Top Stories",
-   "summary": "As cyber attacks disrupt Australians' Christmas plans, the government issues a host of new travel warnings for the festive season.",
-   "times_seen": 3,
-   "title": "Australians told to carry cash, avoid public wi-fi in new travel warnings"
   },
   "ee97f61262fe": {
    "categories": [
@@ -18605,28 +18641,28 @@
    "categories": [],
    "first_seen": "2026-12-29T12:27:05Z",
    "id": "ef911ef8fde0",
-   "last_seen": "2026-12-31T17:52:10Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.itnews.com.au/news/nextdc-rebuffs-goodman-digital-realty-proposal-631278",
    "outlet": "iTnews",
    "pool": "it",
    "published": "2026-12-29T05:53:00Z",
    "source": "iTnews",
    "summary": "Tells them to pay up for control.",
-   "times_seen": 8,
+   "times_seen": 9,
    "title": "NEXTDC rebuffs Goodman-Digital Realty proposal"
   },
   "ef9f4ac83fe9": {
    "categories": [],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "ef9f4ac83fe9",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo",
    "outlet": "BBC",
    "pool": "general",
    "published": "2026-12-31T06:48:52Z",
    "source": "BBC - World",
    "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-   "times_seen": 3,
+   "times_seen": 4,
    "title": "Former Liberia vice-president ordered back to prison over drug charges"
   },
   "efa90e9c349c": {
@@ -18877,14 +18913,14 @@
    ],
    "first_seen": "2026-12-27T18:51:04Z",
    "id": "f2bf01a00936",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
    "outlet": "Guardian",
    "pool": "tech",
    "published": "2026-12-27T14:00:53Z",
    "source": "Guardian - Technology",
    "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction…",
-   "times_seen": 10,
+   "times_seen": 11,
    "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness"
   },
   "f2c77c35c20b": {
@@ -19167,14 +19203,14 @@
    "categories": [],
    "first_seen": "2026-12-29T02:55:55Z",
    "id": "f5f4be98c64d",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.carexpert.com.au/car-news/every-car-discontinued-in-australia-in-2026",
    "outlet": "CarExpert",
    "pool": "cars",
    "published": "2026-12-28T20:00:00Z",
    "source": "CarExpert",
    "summary": "From affordable hatches and sedans through to luxurious grand tourers, these are the passenger cars discontinued in 2026.",
-   "times_seen": 10,
+   "times_seen": 11,
    "title": "Every car discontinued in Australia in 2026"
   },
   "f5fd289000c9": {
@@ -19273,15 +19309,38 @@
    ],
    "first_seen": "2026-12-31T09:21:23Z",
    "id": "f67c61625a5c",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-31T07:00:45Z",
    "source": "Guardian - World",
    "summary": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild Wildcats have bred freely in the English countryside for the first time since they…",
-   "times_seen": 4,
+   "times_seen": 5,
    "title": "Wildcats breed in English countryside for first time in more than a century"
+  },
+  "f694dd97d749": {
+   "categories": [
+    "Smoking",
+    "Health",
+    "Society",
+    "Tobacco industry",
+    "NHS",
+    "UK news",
+    "Politics",
+    "Law"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "f694dd97d749",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+   "outlet": "Guardian",
+   "pool": "general",
+   "published": "2027-01-01T05:00:10Z",
+   "source": "Guardian - World",
+   "summary": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generation The UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in a…",
+   "times_seen": 1,
+   "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008"
   },
   "f702dc526f7b": {
    "categories": [
@@ -19737,33 +19796,15 @@
    ],
    "first_seen": "2026-12-31T23:32:08Z",
    "id": "fcd3da9ebbe4",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.abc.net.au/news/2027-01-01/nsw-from-now-program-accommodation-for-pregnant-women-in-custody/107489490",
    "outlet": "ABC",
    "pool": "general",
    "published": "2026-12-31T19:26:47Z",
    "source": "ABC News - Top Stories",
    "summary": "Pregnant and in custody, Sydney mother Sarah wondered how she would build a positive future for her family without a permanent address.",
-   "times_seen": 1,
-   "title": "Post-custody program for women aims to tackle 'dirty little secret'"
-  },
-  "fd1fca016444": {
-   "categories": [
-    "COVID-19",
-    "Infectious Diseases",
-    "Health"
-   ],
-   "first_seen": "2026-12-24T08:47:58Z",
-   "id": "fd1fca016444",
-   "last_seen": "2026-12-24T17:14:47Z",
-   "link": "https://www.abc.net.au/news/2026-12-24/summer-covid-uptick-new-variant-warnings/107535336",
-   "outlet": "ABC",
-   "pool": "general",
-   "published": "2026-12-24T04:41:27Z",
-   "source": "ABC News - Top Stories",
-   "summary": "The latest data shows a 51.3 per cent uptick in COVID cases from October to November, but health authorities say there is no need to be alarmed.",
    "times_seen": 2,
-   "title": "New COVID variant 'a little more transmissable'"
+   "title": "Post-custody program for women aims to tackle 'dirty little secret'"
   },
   "fd61c4476750": {
    "categories": [
@@ -19919,14 +19960,14 @@
    ],
    "first_seen": "2026-12-29T12:27:05Z",
    "id": "fe90026f42a5",
-   "last_seen": "2026-12-31T23:32:08Z",
+   "last_seen": "2027-01-01T06:47:32Z",
    "link": "https://www.theguardian.com/environment/2026/dec/29/songs-midwifery-chat-technology-understanding-whales-cetaceans-conservation",
    "outlet": "Guardian",
    "pool": "general",
    "published": "2026-12-29T11:00:51Z",
    "source": "Guardian - Australia",
    "summary": "Sentient mammals with an age-old culture, 21st-century technology has shown how whales feel grief, share songs and work together A “super-group” of humpback whales, sperm whales helping a mother give…",
-   "times_seen": 11,
+   "times_seen": 12,
    "title": "The secret world of whales: how science is revealing the truth about these extraordinary creatures"
   },
   "febdabda6745": {
@@ -19962,6 +20003,22 @@
    "summary": "Royal commission is just the beginning for some, who want to tougher action on protests, universities and ABC and SBS Israel-Palestine coverage Get our breaking news email , free app or daily news…",
    "times_seen": 11,
    "title": "Tackling antisemitism after the Bondi terror attack is a delicate balance. How will Australia achieve it in 2027?"
+  },
+  "ff11afd44637": {
+   "categories": [
+    "Politics / Federal"
+   ],
+   "first_seen": "2027-01-01T06:47:32Z",
+   "id": "ff11afd44637",
+   "last_seen": "2027-01-01T06:47:32Z",
+   "link": "https://www.smh.com.au/politics/federal/howard-s-empty-promise-and-the-perils-of-political-power-transition-20270101-p61pmd.html?ref=rss",
+   "outlet": "SMH",
+   "pool": "general",
+   "published": "2027-01-01T05:16:44Z",
+   "source": "SMH - Latest",
+   "summary": "Australian prime ministers have increasingly failed to realise their time in the top job is up.",
+   "times_seen": 1,
+   "title": "Howard’s empty promise and the perils of political power transition"
   },
   "ff15e1e5482d": {
    "categories": [
@@ -20044,5 +20101,5 @@
    "title": "‘Wound up without delay’: The Sydney accountant who owes investors $182 million"
   }
  },
- "updated": "2026-12-31T23:32:08Z"
+ "updated": "2027-01-01T06:47:32Z"
 }
